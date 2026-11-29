@@ -705,56 +705,57 @@
 
 
 
+
 <!-- BEGIN VID -->
 <table align="center">
   <tr>
     <td valign="top">
       <a href="https://www.youtube.com/watch?v=6esLwYuP-3Y" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=6esLwYuP-3Y&title=Can+Humanity+Survive+What+Just+Happened+In+AI+Without+Immediate+Action%3F&lang=en&timestamp=1795876611&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=3117">
-          <img src="https://ytcards.demolab.com/?id=6esLwYuP-3Y&title=Can+Humanity+Survive+What+Just+Happened+In+AI+Without+Immediate+Action%3F&lang=en&timestamp=1795876611&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=3117" alt="Can Humanity Survive What Just Happened In AI Without Immediate Action?" title="Can Humanity Survive What Just Happened In AI Without Immediate Action?">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=6esLwYuP-3Y&title=Can+Humanity+Survive+What+Just+Happened+In+AI+Without+Immediate+Action%3F&lang=en&timestamp=1795896036&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=3117">
+          <img src="https://ytcards.demolab.com/?id=6esLwYuP-3Y&title=Can+Humanity+Survive+What+Just+Happened+In+AI+Without+Immediate+Action%3F&lang=en&timestamp=1795896036&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=3117" alt="Can Humanity Survive What Just Happened In AI Without Immediate Action?" title="Can Humanity Survive What Just Happened In AI Without Immediate Action?">
         </picture>
       </a>
     </td>
     <td valign="top">
       <a href="https://www.youtube.com/watch?v=T3HI3a0BTCA" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=T3HI3a0BTCA&title=Autonomous+weapons+are+here.+Can+we+control+them%3F+%7C+BBC+News&lang=en&timestamp=1795869411&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=929">
-          <img src="https://ytcards.demolab.com/?id=T3HI3a0BTCA&title=Autonomous+weapons+are+here.+Can+we+control+them%3F+%7C+BBC+News&lang=en&timestamp=1795869411&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=929" alt="Autonomous weapons are here. Can we control them? | BBC News" title="Autonomous weapons are here. Can we control them? | BBC News">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=T3HI3a0BTCA&title=Autonomous+weapons+are+here.+Can+we+control+them%3F+%7C+BBC+News&lang=en&timestamp=1795896036&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=929">
+          <img src="https://ytcards.demolab.com/?id=T3HI3a0BTCA&title=Autonomous+weapons+are+here.+Can+we+control+them%3F+%7C+BBC+News&lang=en&timestamp=1795896036&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=929" alt="Autonomous weapons are here. Can we control them? | BBC News" title="Autonomous weapons are here. Can we control them? | BBC News">
         </picture>
       </a>
     </td>
     <td valign="top">
       <a href="https://www.youtube.com/watch?v=oxSix8fTWfk" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=oxSix8fTWfk&title=While+Everyone%27s+Concerned+About+AI%2C+Something+Worse+Has+Already+Begun..&lang=en&timestamp=1795923411&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=1655">
-          <img src="https://ytcards.demolab.com/?id=oxSix8fTWfk&title=While+Everyone%27s+Concerned+About+AI%2C+Something+Worse+Has+Already+Begun..&lang=en&timestamp=1795923411&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=1655" alt="While Everyone's Concerned About AI, Something Worse Has Already Begun.." title="While Everyone's Concerned About AI, Something Worse Has Already Begun..">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=oxSix8fTWfk&title=While+Everyone%27s+Concerned+About+AI%2C+Something+Worse+Has+Already+Begun..&lang=en&timestamp=1795924836&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=1655">
+          <img src="https://ytcards.demolab.com/?id=oxSix8fTWfk&title=While+Everyone%27s+Concerned+About+AI%2C+Something+Worse+Has+Already+Begun..&lang=en&timestamp=1795924836&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=1655" alt="While Everyone's Concerned About AI, Something Worse Has Already Begun.." title="While Everyone's Concerned About AI, Something Worse Has Already Begun..">
         </picture>
       </a>
     </td>
   </tr>
   <tr>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=0AvwrGYlG_M" target="_blank">
+      <a href="https://www.youtube.com/watch?v=VQSUiBmQkOY" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=0AvwrGYlG_M&title=Anthropic+to+%27CURE+EVERYTHING%27+in+5+to+10+Years&lang=en&timestamp=1795891011&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=1576">
-          <img src="https://ytcards.demolab.com/?id=0AvwrGYlG_M&title=Anthropic+to+%27CURE+EVERYTHING%27+in+5+to+10+Years&lang=en&timestamp=1795891011&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=1576" alt="Anthropic to 'CURE EVERYTHING' in 5 to 10 Years" title="Anthropic to 'CURE EVERYTHING' in 5 to 10 Years">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=VQSUiBmQkOY&title=Why+Scientists+Want+AI+to+Fear+Death+and+Why+That+Could+Backfire&lang=en&timestamp=1795953636&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=323">
+          <img src="https://ytcards.demolab.com/?id=VQSUiBmQkOY&title=Why+Scientists+Want+AI+to+Fear+Death+and+Why+That+Could+Backfire&lang=en&timestamp=1795953636&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=323" alt="Why Scientists Want AI to Fear Death and Why That Could Backfire" title="Why Scientists Want AI to Fear Death and Why That Could Backfire">
+        </picture>
+      </a>
+    </td>
+    <td valign="top">
+      <a href="https://www.youtube.com/watch?v=a4R6Rvhi_s0" target="_blank">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=a4R6Rvhi_s0&title=2027+Could+Bring+Major+AI+Disruption+%7C+World+Business+Watch&lang=en&timestamp=1795932036&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=210">
+          <img src="https://ytcards.demolab.com/?id=a4R6Rvhi_s0&title=2027+Could+Bring+Major+AI+Disruption+%7C+World+Business+Watch&lang=en&timestamp=1795932036&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=210" alt="2027 Could Bring Major AI Disruption | World Business Watch" title="2027 Could Bring Major AI Disruption | World Business Watch">
         </picture>
       </a>
     </td>
     <td valign="top">
       <a href="https://www.youtube.com/watch?v=svdww-tW3Ys" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=svdww-tW3Ys&title=Longevity+Update%3A+Aging+Reversed+in+3+Humans%2C+%2486T+Economy%2C+Cancer+Cure+w%2F+David+Sinclair+%7C+EP+317&lang=en&timestamp=1795883811&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=7406">
-          <img src="https://ytcards.demolab.com/?id=svdww-tW3Ys&title=Longevity+Update%3A+Aging+Reversed+in+3+Humans%2C+%2486T+Economy%2C+Cancer+Cure+w%2F+David+Sinclair+%7C+EP+317&lang=en&timestamp=1795883811&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=7406" alt="Longevity Update: Aging Reversed in 3 Humans, $86T Economy, Cancer Cure w/ David Sinclair | EP 317" title="Longevity Update: Aging Reversed in 3 Humans, $86T Economy, Cancer Cure w/ David Sinclair | EP 317">
-        </picture>
-      </a>
-    </td>
-    <td valign="top">
-      <a href="https://www.youtube.com/watch?v=Ed0B3PQ9pP0" target="_blank">
-        <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=Ed0B3PQ9pP0&title=AI+Predictions+That+Became+Disturbingly+Accurate&lang=en&timestamp=1795883811&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=536">
-          <img src="https://ytcards.demolab.com/?id=Ed0B3PQ9pP0&title=AI+Predictions+That+Became+Disturbingly+Accurate&lang=en&timestamp=1795883811&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=536" alt="AI Predictions That Became Disturbingly Accurate" title="AI Predictions That Became Disturbingly Accurate">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=svdww-tW3Ys&title=Longevity+Update%3A+Age+Reversal+Timelines%2C+First+Human+Trials%2C+and+Reaching+LEV+%7C+David+Sinclair+%23317&lang=en&timestamp=1795896036&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=7406">
+          <img src="https://ytcards.demolab.com/?id=svdww-tW3Ys&title=Longevity+Update%3A+Age+Reversal+Timelines%2C+First+Human+Trials%2C+and+Reaching+LEV+%7C+David+Sinclair+%23317&lang=en&timestamp=1795896036&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=7406" alt="Longevity Update: Age Reversal Timelines, First Human Trials, and Reaching LEV | David Sinclair #317" title="Longevity Update: Age Reversal Timelines, First Human Trials, and Reaching LEV | David Sinclair #317">
         </picture>
       </a>
     </td>
