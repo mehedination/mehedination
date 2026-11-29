@@ -703,56 +703,57 @@
 
 
 
+
 <!-- BEGIN VID -->
 <table align="center">
   <tr>
     <td valign="top">
+      <a href="https://www.youtube.com/watch?v=T3HI3a0BTCA" target="_blank">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=T3HI3a0BTCA&title=Autonomous+weapons+are+here.+Can+we+control+them%3F+%7C+BBC+News&lang=en&timestamp=1795870306&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=929">
+          <img src="https://ytcards.demolab.com/?id=T3HI3a0BTCA&title=Autonomous+weapons+are+here.+Can+we+control+them%3F+%7C+BBC+News&lang=en&timestamp=1795870306&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=929" alt="Autonomous weapons are here. Can we control them? | BBC News" title="Autonomous weapons are here. Can we control them? | BBC News">
+        </picture>
+      </a>
+    </td>
+    <td valign="top">
       <a href="https://www.youtube.com/watch?v=6esLwYuP-3Y" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=6esLwYuP-3Y&title=Can+Humanity+Survive+What+Just+Happened+In+AI+Without+Immediate+Action%3F&lang=en&timestamp=1795876607&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=3117">
-          <img src="https://ytcards.demolab.com/?id=6esLwYuP-3Y&title=Can+Humanity+Survive+What+Just+Happened+In+AI+Without+Immediate+Action%3F&lang=en&timestamp=1795876607&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=3117" alt="Can Humanity Survive What Just Happened In AI Without Immediate Action?" title="Can Humanity Survive What Just Happened In AI Without Immediate Action?">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=6esLwYuP-3Y&title=Can+Humanity+Survive+What+Just+Happened+In+AI+Without+Immediate+Action%3F&lang=en&timestamp=1795877506&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=3117">
+          <img src="https://ytcards.demolab.com/?id=6esLwYuP-3Y&title=Can+Humanity+Survive+What+Just+Happened+In+AI+Without+Immediate+Action%3F&lang=en&timestamp=1795877506&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=3117" alt="Can Humanity Survive What Just Happened In AI Without Immediate Action?" title="Can Humanity Survive What Just Happened In AI Without Immediate Action?">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=erCUnpWAWcM" target="_blank">
+      <a href="https://www.youtube.com/watch?v=0AvwrGYlG_M" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=erCUnpWAWcM&title=Movies+Where+AI+Secretly+Controlled+Everything&lang=en&timestamp=1795869407&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=1585">
-          <img src="https://ytcards.demolab.com/?id=erCUnpWAWcM&title=Movies+Where+AI+Secretly+Controlled+Everything&lang=en&timestamp=1795869407&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=1585" alt="Movies Where AI Secretly Controlled Everything" title="Movies Where AI Secretly Controlled Everything">
-        </picture>
-      </a>
-    </td>
-    <td valign="top">
-      <a href="https://www.youtube.com/watch?v=5PBGnASz_DQ" target="_blank">
-        <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=5PBGnASz_DQ&title=The+AI+Singularity+May+Have+Already+Started%E2%80%A6&lang=en&timestamp=1795815407&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=612">
-          <img src="https://ytcards.demolab.com/?id=5PBGnASz_DQ&title=The+AI+Singularity+May+Have+Already+Started%E2%80%A6&lang=en&timestamp=1795815407&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=612" alt="The AI Singularity May Have Already Started…" title="The AI Singularity May Have Already Started…">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=0AvwrGYlG_M&title=Anthropic+to+%27CURE+EVERYTHING%27+in+5+to+10+Years&lang=en&timestamp=1795891906&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=1576">
+          <img src="https://ytcards.demolab.com/?id=0AvwrGYlG_M&title=Anthropic+to+%27CURE+EVERYTHING%27+in+5+to+10+Years&lang=en&timestamp=1795891906&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=1576" alt="Anthropic to 'CURE EVERYTHING' in 5 to 10 Years" title="Anthropic to 'CURE EVERYTHING' in 5 to 10 Years">
         </picture>
       </a>
     </td>
   </tr>
   <tr>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=An_3yUfufT0" target="_blank">
+      <a href="https://www.youtube.com/watch?v=AxGVFK1yZCc" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=An_3yUfufT0&title=Why+AI+Can%27t+Prove+It%27s+Conscious&lang=en&timestamp=1795815407&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=5639">
-          <img src="https://ytcards.demolab.com/?id=An_3yUfufT0&title=Why+AI+Can%27t+Prove+It%27s+Conscious&lang=en&timestamp=1795815407&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=5639" alt="Why AI Can't Prove It's Conscious" title="Why AI Can't Prove It's Conscious">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=AxGVFK1yZCc&title=Anthropic+Just+Got+Exposed+For+Sabotaging+Claude...+It%27s+Far+More+Powerful&lang=en&timestamp=1795906306&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=900">
+          <img src="https://ytcards.demolab.com/?id=AxGVFK1yZCc&title=Anthropic+Just+Got+Exposed+For+Sabotaging+Claude...+It%27s+Far+More+Powerful&lang=en&timestamp=1795906306&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=900" alt="Anthropic Just Got Exposed For Sabotaging Claude... It's Far More Powerful" title="Anthropic Just Got Exposed For Sabotaging Claude... It's Far More Powerful">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=9y-w1JNwkro" target="_blank">
+      <a href="https://www.youtube.com/watch?v=svdww-tW3Ys" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=9y-w1JNwkro&title=How+Scary+Is+AI%3F+%7C+%E0%A4%B9%E0%A4%BF%E0%A4%82%E0%A4%A6%E0%A5%80&lang=en&timestamp=1795869407&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=720">
-          <img src="https://ytcards.demolab.com/?id=9y-w1JNwkro&title=How+Scary+Is+AI%3F+%7C+%E0%A4%B9%E0%A4%BF%E0%A4%82%E0%A4%A6%E0%A5%80&lang=en&timestamp=1795869407&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=720" alt="How Scary Is AI? | हिंदी" title="How Scary Is AI? | हिंदी">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=svdww-tW3Ys&title=Longevity+Update%3A+Aging+Reversed+in+3+Humans%2C+%2486T+Economy%2C+Cancer+Cure+w%2F+David+Sinclair+%7C+EP+317&lang=en&timestamp=1795884706&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=7406">
+          <img src="https://ytcards.demolab.com/?id=svdww-tW3Ys&title=Longevity+Update%3A+Aging+Reversed+in+3+Humans%2C+%2486T+Economy%2C+Cancer+Cure+w%2F+David+Sinclair+%7C+EP+317&lang=en&timestamp=1795884706&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=7406" alt="Longevity Update: Aging Reversed in 3 Humans, $86T Economy, Cancer Cure w/ David Sinclair | EP 317" title="Longevity Update: Aging Reversed in 3 Humans, $86T Economy, Cancer Cure w/ David Sinclair | EP 317">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=6yvCVBGIWD0" target="_blank">
+      <a href="https://www.youtube.com/watch?v=Ed0B3PQ9pP0" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=6yvCVBGIWD0&title=16+Year+Old+Indian+AI+Prodigy+Raul+John+Aju+Impresses+Putin+At+Moscow%27s+AI+Journey+2026&lang=en&timestamp=1795815407&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=188">
-          <img src="https://ytcards.demolab.com/?id=6yvCVBGIWD0&title=16+Year+Old+Indian+AI+Prodigy+Raul+John+Aju+Impresses+Putin+At+Moscow%27s+AI+Journey+2026&lang=en&timestamp=1795815407&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=188" alt="16 Year Old Indian AI Prodigy Raul John Aju Impresses Putin At Moscow's AI Journey 2026" title="16 Year Old Indian AI Prodigy Raul John Aju Impresses Putin At Moscow's AI Journey 2026">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=Ed0B3PQ9pP0&title=AI+Predictions+That+Became+Disturbingly+Accurate&lang=en&timestamp=1795884706&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=536">
+          <img src="https://ytcards.demolab.com/?id=Ed0B3PQ9pP0&title=AI+Predictions+That+Became+Disturbingly+Accurate&lang=en&timestamp=1795884706&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=536" alt="AI Predictions That Became Disturbingly Accurate" title="AI Predictions That Became Disturbingly Accurate">
         </picture>
       </a>
     </td>
