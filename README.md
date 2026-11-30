@@ -706,56 +706,57 @@
 
 
 
+
 <!-- BEGIN VID -->
 <table align="center">
   <tr>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=6esLwYuP-3Y" target="_blank">
+      <a href="https://www.youtube.com/watch?v=YrnFimwe84I" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=6esLwYuP-3Y&title=Can+Humanity+Survive+What+Just+Happened+In+AI+Without+Immediate+Action%3F&lang=en&timestamp=1795896036&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=3117">
-          <img src="https://ytcards.demolab.com/?id=6esLwYuP-3Y&title=Can+Humanity+Survive+What+Just+Happened+In+AI+Without+Immediate+Action%3F&lang=en&timestamp=1795896036&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=3117" alt="Can Humanity Survive What Just Happened In AI Without Immediate Action?" title="Can Humanity Survive What Just Happened In AI Without Immediate Action?">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=YrnFimwe84I&title=Did+AI+Just+Solve+Physics%27+Biggest+Problem%3F&lang=en&timestamp=1795969771&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=360">
+          <img src="https://ytcards.demolab.com/?id=YrnFimwe84I&title=Did+AI+Just+Solve+Physics%27+Biggest+Problem%3F&lang=en&timestamp=1795969771&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=360" alt="Did AI Just Solve Physics' Biggest Problem?" title="Did AI Just Solve Physics' Biggest Problem?">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=T3HI3a0BTCA" target="_blank">
+      <a href="https://www.youtube.com/watch?v=LwDDgeSQbkw" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=T3HI3a0BTCA&title=Autonomous+weapons+are+here.+Can+we+control+them%3F+%7C+BBC+News&lang=en&timestamp=1795896036&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=929">
-          <img src="https://ytcards.demolab.com/?id=T3HI3a0BTCA&title=Autonomous+weapons+are+here.+Can+we+control+them%3F+%7C+BBC+News&lang=en&timestamp=1795896036&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=929" alt="Autonomous weapons are here. Can we control them? | BBC News" title="Autonomous weapons are here. Can we control them? | BBC News">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=LwDDgeSQbkw&title=AI+Expert+Stuart+Russell+Explains+Basics+Of+Artificial+Intelligence+and+AGI+%7C+HTLS+2026&lang=en&timestamp=1795966171&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=323">
+          <img src="https://ytcards.demolab.com/?id=LwDDgeSQbkw&title=AI+Expert+Stuart+Russell+Explains+Basics+Of+Artificial+Intelligence+and+AGI+%7C+HTLS+2026&lang=en&timestamp=1795966171&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=323" alt="AI Expert Stuart Russell Explains Basics Of Artificial Intelligence and AGI | HTLS 2026" title="AI Expert Stuart Russell Explains Basics Of Artificial Intelligence and AGI | HTLS 2026">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=oxSix8fTWfk" target="_blank">
+      <a href="https://www.youtube.com/watch?v=VQSUiBmQkOY" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=oxSix8fTWfk&title=While+Everyone%27s+Concerned+About+AI%2C+Something+Worse+Has+Already+Begun..&lang=en&timestamp=1795924836&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=1655">
-          <img src="https://ytcards.demolab.com/?id=oxSix8fTWfk&title=While+Everyone%27s+Concerned+About+AI%2C+Something+Worse+Has+Already+Begun..&lang=en&timestamp=1795924836&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=1655" alt="While Everyone's Concerned About AI, Something Worse Has Already Begun.." title="While Everyone's Concerned About AI, Something Worse Has Already Begun..">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=VQSUiBmQkOY&title=Why+Scientists+Want+AI+to+Fear+Death+and+Why+That+Could+Backfire&lang=en&timestamp=1795951771&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=323">
+          <img src="https://ytcards.demolab.com/?id=VQSUiBmQkOY&title=Why+Scientists+Want+AI+to+Fear+Death+and+Why+That+Could+Backfire&lang=en&timestamp=1795951771&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=323" alt="Why Scientists Want AI to Fear Death and Why That Could Backfire" title="Why Scientists Want AI to Fear Death and Why That Could Backfire">
         </picture>
       </a>
     </td>
   </tr>
   <tr>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=VQSUiBmQkOY" target="_blank">
+      <a href="https://www.youtube.com/watch?v=kLsU3rybPro" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=VQSUiBmQkOY&title=Why+Scientists+Want+AI+to+Fear+Death+and+Why+That+Could+Backfire&lang=en&timestamp=1795953636&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=323">
-          <img src="https://ytcards.demolab.com/?id=VQSUiBmQkOY&title=Why+Scientists+Want+AI+to+Fear+Death+and+Why+That+Could+Backfire&lang=en&timestamp=1795953636&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=323" alt="Why Scientists Want AI to Fear Death and Why That Could Backfire" title="Why Scientists Want AI to Fear Death and Why That Could Backfire">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=kLsU3rybPro&title=Trump+is+LOSING+it%21%21+%E2%80%94+more+evidence&lang=en&timestamp=1795966171&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=640">
+          <img src="https://ytcards.demolab.com/?id=kLsU3rybPro&title=Trump+is+LOSING+it%21%21+%E2%80%94+more+evidence&lang=en&timestamp=1795966171&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=640" alt="Trump is LOSING it!! — more evidence" title="Trump is LOSING it!! — more evidence">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=a4R6Rvhi_s0" target="_blank">
+      <a href="https://www.youtube.com/watch?v=MzJrgoy-yvg" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=a4R6Rvhi_s0&title=2027+Could+Bring+Major+AI+Disruption+%7C+World+Business+Watch&lang=en&timestamp=1795932036&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=210">
-          <img src="https://ytcards.demolab.com/?id=a4R6Rvhi_s0&title=2027+Could+Bring+Major+AI+Disruption+%7C+World+Business+Watch&lang=en&timestamp=1795932036&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=210" alt="2027 Could Bring Major AI Disruption | World Business Watch" title="2027 Could Bring Major AI Disruption | World Business Watch">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=MzJrgoy-yvg&title=Bank+of+England+Financial+Crisis+Warning&lang=en&timestamp=1795966171&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=792">
+          <img src="https://ytcards.demolab.com/?id=MzJrgoy-yvg&title=Bank+of+England+Financial+Crisis+Warning&lang=en&timestamp=1795966171&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=792" alt="Bank of England Financial Crisis Warning" title="Bank of England Financial Crisis Warning">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=svdww-tW3Ys" target="_blank">
+      <a href="https://www.youtube.com/watch?v=V6yVZbr5794" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=svdww-tW3Ys&title=Longevity+Update%3A+Age+Reversal+Timelines%2C+First+Human+Trials%2C+and+Reaching+LEV+%7C+David+Sinclair+%23317&lang=en&timestamp=1795896036&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=7406">
-          <img src="https://ytcards.demolab.com/?id=svdww-tW3Ys&title=Longevity+Update%3A+Age+Reversal+Timelines%2C+First+Human+Trials%2C+and+Reaching+LEV+%7C+David+Sinclair+%23317&lang=en&timestamp=1795896036&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=7406" alt="Longevity Update: Age Reversal Timelines, First Human Trials, and Reaching LEV | David Sinclair #317" title="Longevity Update: Age Reversal Timelines, First Human Trials, and Reaching LEV | David Sinclair #317">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=V6yVZbr5794&title=Current+AI+Models+are+Unfixable&lang=en&timestamp=1795948171&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=773">
+          <img src="https://ytcards.demolab.com/?id=V6yVZbr5794&title=Current+AI+Models+are+Unfixable&lang=en&timestamp=1795948171&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=773" alt="Current AI Models are Unfixable" title="Current AI Models are Unfixable">
         </picture>
       </a>
     </td>
