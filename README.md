@@ -709,56 +709,57 @@
 
 
 
+
 <!-- BEGIN VID -->
 <table align="center">
   <tr>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=ivRHfOZ6soM" target="_blank">
+      <a href="https://www.youtube.com/watch?v=9VyHPrtuLkg" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=ivRHfOZ6soM&title=AI+Expert+WARNS%3A+%2290%25+Chance+This+Kills+Everybody%22&lang=en&timestamp=1796156984&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=1157">
-          <img src="https://ytcards.demolab.com/?id=ivRHfOZ6soM&title=AI+Expert+WARNS%3A+%2290%25+Chance+This+Kills+Everybody%22&lang=en&timestamp=1796156984&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=1157" alt="AI Expert WARNS: &quot;90% Chance This Kills Everybody&quot;" title="AI Expert WARNS: &quot;90% Chance This Kills Everybody&quot;">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=9VyHPrtuLkg&title=Superintelligence+Is+Impossible%2C+Scientists+Claim&lang=en&timestamp=1796244814&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=415">
+          <img src="https://ytcards.demolab.com/?id=9VyHPrtuLkg&title=Superintelligence+Is+Impossible%2C+Scientists+Claim&lang=en&timestamp=1796244814&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=415" alt="Superintelligence Is Impossible, Scientists Claim" title="Superintelligence Is Impossible, Scientists Claim">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=69lmLakvDdE" target="_blank">
+      <a href="https://www.youtube.com/watch?v=I6gf3jmWk2A" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=69lmLakvDdE&title=Danger+of+Superintelligent+AI+%7C+Lex+Fridman+Podcast+%23506&lang=en&timestamp=1796160584&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=13202">
-          <img src="https://ytcards.demolab.com/?id=69lmLakvDdE&title=Danger+of+Superintelligent+AI+%7C+Lex+Fridman+Podcast+%23506&lang=en&timestamp=1796160584&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=13202" alt="Danger of Superintelligent AI | Lex Fridman Podcast #506" title="Danger of Superintelligent AI | Lex Fridman Podcast #506">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=I6gf3jmWk2A&title=AI+Isn%27t+Killing+Entry-Level+Jobs.+Remote+Work+Is.&lang=en&timestamp=1796244814&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=1195">
+          <img src="https://ytcards.demolab.com/?id=I6gf3jmWk2A&title=AI+Isn%27t+Killing+Entry-Level+Jobs.+Remote+Work+Is.&lang=en&timestamp=1796244814&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=1195" alt="AI Isn't Killing Entry-Level Jobs. Remote Work Is." title="AI Isn't Killing Entry-Level Jobs. Remote Work Is.">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=UllKnzhjBo4" target="_blank">
+      <a href="https://www.youtube.com/watch?v=UTthw2qxBRM" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=UllKnzhjBo4&title=Is+AI+REALLY+Going+Rogue%3F+%7C+Future+Curious+with+Joseph+Gordon-Levitt&lang=en&timestamp=1796156984&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=3210">
-          <img src="https://ytcards.demolab.com/?id=UllKnzhjBo4&title=Is+AI+REALLY+Going+Rogue%3F+%7C+Future+Curious+with+Joseph+Gordon-Levitt&lang=en&timestamp=1796156984&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=3210" alt="Is AI REALLY Going Rogue? | Future Curious with Joseph Gordon-Levitt" title="Is AI REALLY Going Rogue? | Future Curious with Joseph Gordon-Levitt">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=UTthw2qxBRM&title=%22How+Artificial+Intelligence+Is+Improving+American+Lives+and+Advancing+Discovery%22&lang=en&timestamp=1796244814&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=9870">
+          <img src="https://ytcards.demolab.com/?id=UTthw2qxBRM&title=%22How+Artificial+Intelligence+Is+Improving+American+Lives+and+Advancing+Discovery%22&lang=en&timestamp=1796244814&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=9870" alt="&quot;How Artificial Intelligence Is Improving American Lives and Advancing Discovery&quot;" title="&quot;How Artificial Intelligence Is Improving American Lives and Advancing Discovery&quot;">
         </picture>
       </a>
     </td>
   </tr>
   <tr>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=CknrEFt8j9M" target="_blank">
+      <a href="https://www.youtube.com/watch?v=STNH9agPchc" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=CknrEFt8j9M&title=Anthropic+Just+STOPPED+All+Training%E2%80%A6+OpenAI+Too%3F&lang=en&timestamp=1796228984&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=680">
-          <img src="https://ytcards.demolab.com/?id=CknrEFt8j9M&title=Anthropic+Just+STOPPED+All+Training%E2%80%A6+OpenAI+Too%3F&lang=en&timestamp=1796228984&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=680" alt="Anthropic Just STOPPED All Training… OpenAI Too?" title="Anthropic Just STOPPED All Training… OpenAI Too?">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=STNH9agPchc&title=AI+Can+Develop+Mental+Illness%3A+An+Inevitable+Consequence+of+Intelligence%3F&lang=en&timestamp=1796291614&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=543">
+          <img src="https://ytcards.demolab.com/?id=STNH9agPchc&title=AI+Can+Develop+Mental+Illness%3A+An+Inevitable+Consequence+of+Intelligence%3F&lang=en&timestamp=1796291614&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=543" alt="AI Can Develop Mental Illness: An Inevitable Consequence of Intelligence?" title="AI Can Develop Mental Illness: An Inevitable Consequence of Intelligence?">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=a4ATpkLfNpY" target="_blank">
+      <a href="https://www.youtube.com/watch?v=8T6mEOKrQls" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=a4ATpkLfNpY&title=AI+Is+WORSE+Than+We+Thought&lang=en&timestamp=1796156984&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=1437">
-          <img src="https://ytcards.demolab.com/?id=a4ATpkLfNpY&title=AI+Is+WORSE+Than+We+Thought&lang=en&timestamp=1796156984&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=1437" alt="AI Is WORSE Than We Thought" title="AI Is WORSE Than We Thought">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=8T6mEOKrQls&title=XPENG+AI+Day+2026%3A+Intelligence+Meets+Reality&lang=en&timestamp=1796244814&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=253">
+          <img src="https://ytcards.demolab.com/?id=8T6mEOKrQls&title=XPENG+AI+Day+2026%3A+Intelligence+Meets+Reality&lang=en&timestamp=1796244814&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=253" alt="XPENG AI Day 2026: Intelligence Meets Reality" title="XPENG AI Day 2026: Intelligence Meets Reality">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=tzKZ0GBqbNU" target="_blank">
+      <a href="https://www.youtube.com/watch?v=m8bQJ0ZzqO4" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=tzKZ0GBqbNU&title=AI+Czar+Jay+Clayton+speaks+on+responsible+development+of+artificial+intelligence+%E2%80%94+12%2F2%2F26&lang=en&timestamp=1796221784&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=1660">
-          <img src="https://ytcards.demolab.com/?id=tzKZ0GBqbNU&title=AI+Czar+Jay+Clayton+speaks+on+responsible+development+of+artificial+intelligence+%E2%80%94+12%2F2%2F26&lang=en&timestamp=1796221784&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=1660" alt="AI Czar Jay Clayton speaks on responsible development of artificial intelligence — 12/2/26" title="AI Czar Jay Clayton speaks on responsible development of artificial intelligence — 12/2/26">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=m8bQJ0ZzqO4&title=Chat+GPT+Schools+Us+On+DRAG+RACING+-+Artificial+Intelligence+Shows+Us+The+Way&lang=en&timestamp=1796255614&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=766">
+          <img src="https://ytcards.demolab.com/?id=m8bQJ0ZzqO4&title=Chat+GPT+Schools+Us+On+DRAG+RACING+-+Artificial+Intelligence+Shows+Us+The+Way&lang=en&timestamp=1796255614&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=766" alt="Chat GPT Schools Us On DRAG RACING - Artificial Intelligence Shows Us The Way" title="Chat GPT Schools Us On DRAG RACING - Artificial Intelligence Shows Us The Way">
         </picture>
       </a>
     </td>
