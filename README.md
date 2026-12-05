@@ -710,56 +710,57 @@
 
 
 
+
 <!-- BEGIN VID -->
 <table align="center">
   <tr>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=9VyHPrtuLkg" target="_blank">
+      <a href="https://www.youtube.com/watch?v=mjE5aI_2_HY" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=9VyHPrtuLkg&title=Superintelligence+Is+Impossible%2C+Scientists+Claim&lang=en&timestamp=1796244814&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=415">
-          <img src="https://ytcards.demolab.com/?id=9VyHPrtuLkg&title=Superintelligence+Is+Impossible%2C+Scientists+Claim&lang=en&timestamp=1796244814&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=415" alt="Superintelligence Is Impossible, Scientists Claim" title="Superintelligence Is Impossible, Scientists Claim">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=mjE5aI_2_HY&title=Can+new+principles+keep+the+world%E2%80%99s+AI+giants+in+check%3F&lang=en&timestamp=1796415460&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=452">
+          <img src="https://ytcards.demolab.com/?id=mjE5aI_2_HY&title=Can+new+principles+keep+the+world%E2%80%99s+AI+giants+in+check%3F&lang=en&timestamp=1796415460&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=452" alt="Can new principles keep the world’s AI giants in check?" title="Can new principles keep the world’s AI giants in check?">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=I6gf3jmWk2A" target="_blank">
+      <a href="https://www.youtube.com/watch?v=ZWkoJ-f8VSw" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=I6gf3jmWk2A&title=AI+Isn%27t+Killing+Entry-Level+Jobs.+Remote+Work+Is.&lang=en&timestamp=1796244814&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=1195">
-          <img src="https://ytcards.demolab.com/?id=I6gf3jmWk2A&title=AI+Isn%27t+Killing+Entry-Level+Jobs.+Remote+Work+Is.&lang=en&timestamp=1796244814&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=1195" alt="AI Isn't Killing Entry-Level Jobs. Remote Work Is." title="AI Isn't Killing Entry-Level Jobs. Remote Work Is.">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=ZWkoJ-f8VSw&title=Nvidia+CEO+Jensen+Huang+Grilled+by+Congress+%E2%80%94+Artificial+Intelligence%2C+China+and+National+Security&lang=en&timestamp=1796429860&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=763">
+          <img src="https://ytcards.demolab.com/?id=ZWkoJ-f8VSw&title=Nvidia+CEO+Jensen+Huang+Grilled+by+Congress+%E2%80%94+Artificial+Intelligence%2C+China+and+National+Security&lang=en&timestamp=1796429860&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=763" alt="Nvidia CEO Jensen Huang Grilled by Congress — Artificial Intelligence, China and National Security" title="Nvidia CEO Jensen Huang Grilled by Congress — Artificial Intelligence, China and National Security">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=UTthw2qxBRM" target="_blank">
+      <a href="https://www.youtube.com/watch?v=gwUbiMFhkok" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=UTthw2qxBRM&title=%22How+Artificial+Intelligence+Is+Improving+American+Lives+and+Advancing+Discovery%22&lang=en&timestamp=1796244814&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=9870">
-          <img src="https://ytcards.demolab.com/?id=UTthw2qxBRM&title=%22How+Artificial+Intelligence+Is+Improving+American+Lives+and+Advancing+Discovery%22&lang=en&timestamp=1796244814&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=9870" alt="&quot;How Artificial Intelligence Is Improving American Lives and Advancing Discovery&quot;" title="&quot;How Artificial Intelligence Is Improving American Lives and Advancing Discovery&quot;">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=gwUbiMFhkok&title=The+AI+Bubble+is+FINALLY+Bursting%3F%21&lang=en&timestamp=1796375860&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=828">
+          <img src="https://ytcards.demolab.com/?id=gwUbiMFhkok&title=The+AI+Bubble+is+FINALLY+Bursting%3F%21&lang=en&timestamp=1796375860&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=828" alt="The AI Bubble is FINALLY Bursting?!" title="The AI Bubble is FINALLY Bursting?!">
         </picture>
       </a>
     </td>
   </tr>
   <tr>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=STNH9agPchc" target="_blank">
+      <a href="https://www.youtube.com/watch?v=6tpK1xpp8OE" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=STNH9agPchc&title=AI+Can+Develop+Mental+Illness%3A+An+Inevitable+Consequence+of+Intelligence%3F&lang=en&timestamp=1796291614&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=543">
-          <img src="https://ytcards.demolab.com/?id=STNH9agPchc&title=AI+Can+Develop+Mental+Illness%3A+An+Inevitable+Consequence+of+Intelligence%3F&lang=en&timestamp=1796291614&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=543" alt="AI Can Develop Mental Illness: An Inevitable Consequence of Intelligence?" title="AI Can Develop Mental Illness: An Inevitable Consequence of Intelligence?">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=6tpK1xpp8OE&title=Using+AI+to+Jail+Break+the+%24100m+Harley+Motorcycle%2C+it+got+Strange&lang=en&timestamp=1796390260&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=3526">
+          <img src="https://ytcards.demolab.com/?id=6tpK1xpp8OE&title=Using+AI+to+Jail+Break+the+%24100m+Harley+Motorcycle%2C+it+got+Strange&lang=en&timestamp=1796390260&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=3526" alt="Using AI to Jail Break the $100m Harley Motorcycle, it got Strange" title="Using AI to Jail Break the $100m Harley Motorcycle, it got Strange">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=8T6mEOKrQls" target="_blank">
+      <a href="https://www.youtube.com/watch?v=cbxhlHpkL1Q" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=8T6mEOKrQls&title=XPENG+AI+Day+2026%3A+Intelligence+Meets+Reality&lang=en&timestamp=1796244814&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=253">
-          <img src="https://ytcards.demolab.com/?id=8T6mEOKrQls&title=XPENG+AI+Day+2026%3A+Intelligence+Meets+Reality&lang=en&timestamp=1796244814&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=253" alt="XPENG AI Day 2026: Intelligence Meets Reality" title="XPENG AI Day 2026: Intelligence Meets Reality">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=cbxhlHpkL1Q&title=AGI+%26+ASI%3A+What+Happens+When+AI+Surpasses+Humanity%3F&lang=en&timestamp=1796408260&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=4326">
+          <img src="https://ytcards.demolab.com/?id=cbxhlHpkL1Q&title=AGI+%26+ASI%3A+What+Happens+When+AI+Surpasses+Humanity%3F&lang=en&timestamp=1796408260&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=4326" alt="AGI & ASI: What Happens When AI Surpasses Humanity?" title="AGI & ASI: What Happens When AI Surpasses Humanity?">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=m8bQJ0ZzqO4" target="_blank">
+      <a href="https://www.youtube.com/watch?v=XyJD123HOWg" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=m8bQJ0ZzqO4&title=Chat+GPT+Schools+Us+On+DRAG+RACING+-+Artificial+Intelligence+Shows+Us+The+Way&lang=en&timestamp=1796255614&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=766">
-          <img src="https://ytcards.demolab.com/?id=m8bQJ0ZzqO4&title=Chat+GPT+Schools+Us+On+DRAG+RACING+-+Artificial+Intelligence+Shows+Us+The+Way&lang=en&timestamp=1796255614&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=766" alt="Chat GPT Schools Us On DRAG RACING - Artificial Intelligence Shows Us The Way" title="Chat GPT Schools Us On DRAG RACING - Artificial Intelligence Shows Us The Way">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=XyJD123HOWg&title=Art+or+algorithm%3F+AI+movie+director+shares+thoughts+on+filmmaking&lang=en&timestamp=1796404660&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=203">
+          <img src="https://ytcards.demolab.com/?id=XyJD123HOWg&title=Art+or+algorithm%3F+AI+movie+director+shares+thoughts+on+filmmaking&lang=en&timestamp=1796404660&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=203" alt="Art or algorithm? AI movie director shares thoughts on filmmaking" title="Art or algorithm? AI movie director shares thoughts on filmmaking">
         </picture>
       </a>
     </td>
