@@ -711,56 +711,57 @@
 
 
 
+
 <!-- BEGIN VID -->
 <table align="center">
   <tr>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=mjE5aI_2_HY" target="_blank">
+      <a href="https://www.youtube.com/watch?v=6LlVrp5xq-4" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=mjE5aI_2_HY&title=Can+new+principles+keep+the+world%E2%80%99s+AI+giants+in+check%3F&lang=en&timestamp=1796415460&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=452">
-          <img src="https://ytcards.demolab.com/?id=mjE5aI_2_HY&title=Can+new+principles+keep+the+world%E2%80%99s+AI+giants+in+check%3F&lang=en&timestamp=1796415460&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=452" alt="Can new principles keep the world’s AI giants in check?" title="Can new principles keep the world’s AI giants in check?">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=6LlVrp5xq-4&title=NEW+Report+says+AI+has+BROKEN+Encryption&lang=en&timestamp=1796387681&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=643">
+          <img src="https://ytcards.demolab.com/?id=6LlVrp5xq-4&title=NEW+Report+says+AI+has+BROKEN+Encryption&lang=en&timestamp=1796387681&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=643" alt="NEW Report says AI has BROKEN Encryption" title="NEW Report says AI has BROKEN Encryption">
+        </picture>
+      </a>
+    </td>
+    <td valign="top">
+      <a href="https://www.youtube.com/watch?v=GSJzMTa8XbY" target="_blank">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=GSJzMTa8XbY&title=AI+News%3A+Beautiful+New+ChatGPT+App%2C+Huge+Grok+Bot+Update%2C+and+Anthropic+Slows+Down&lang=en&timestamp=1796394881&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=1778">
+          <img src="https://ytcards.demolab.com/?id=GSJzMTa8XbY&title=AI+News%3A+Beautiful+New+ChatGPT+App%2C+Huge+Grok+Bot+Update%2C+and+Anthropic+Slows+Down&lang=en&timestamp=1796394881&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=1778" alt="AI News: Beautiful New ChatGPT App, Huge Grok Bot Update, and Anthropic Slows Down" title="AI News: Beautiful New ChatGPT App, Huge Grok Bot Update, and Anthropic Slows Down">
         </picture>
       </a>
     </td>
     <td valign="top">
       <a href="https://www.youtube.com/watch?v=ZWkoJ-f8VSw" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=ZWkoJ-f8VSw&title=Nvidia+CEO+Jensen+Huang+Grilled+by+Congress+%E2%80%94+Artificial+Intelligence%2C+China+and+National+Security&lang=en&timestamp=1796429860&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=763">
-          <img src="https://ytcards.demolab.com/?id=ZWkoJ-f8VSw&title=Nvidia+CEO+Jensen+Huang+Grilled+by+Congress+%E2%80%94+Artificial+Intelligence%2C+China+and+National+Security&lang=en&timestamp=1796429860&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=763" alt="Nvidia CEO Jensen Huang Grilled by Congress — Artificial Intelligence, China and National Security" title="Nvidia CEO Jensen Huang Grilled by Congress — Artificial Intelligence, China and National Security">
-        </picture>
-      </a>
-    </td>
-    <td valign="top">
-      <a href="https://www.youtube.com/watch?v=gwUbiMFhkok" target="_blank">
-        <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=gwUbiMFhkok&title=The+AI+Bubble+is+FINALLY+Bursting%3F%21&lang=en&timestamp=1796375860&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=828">
-          <img src="https://ytcards.demolab.com/?id=gwUbiMFhkok&title=The+AI+Bubble+is+FINALLY+Bursting%3F%21&lang=en&timestamp=1796375860&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=828" alt="The AI Bubble is FINALLY Bursting?!" title="The AI Bubble is FINALLY Bursting?!">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=ZWkoJ-f8VSw&title=Nvidia+CEO+Jensen+Huang+Grilled+by+Congress+%E2%80%94+Artificial+Intelligence%2C+China+and+National+Security&lang=en&timestamp=1796430881&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=763">
+          <img src="https://ytcards.demolab.com/?id=ZWkoJ-f8VSw&title=Nvidia+CEO+Jensen+Huang+Grilled+by+Congress+%E2%80%94+Artificial+Intelligence%2C+China+and+National+Security&lang=en&timestamp=1796430881&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=763" alt="Nvidia CEO Jensen Huang Grilled by Congress — Artificial Intelligence, China and National Security" title="Nvidia CEO Jensen Huang Grilled by Congress — Artificial Intelligence, China and National Security">
         </picture>
       </a>
     </td>
   </tr>
   <tr>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=6tpK1xpp8OE" target="_blank">
+      <a href="https://www.youtube.com/watch?v=uCHDvYcCbRA" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=6tpK1xpp8OE&title=Using+AI+to+Jail+Break+the+%24100m+Harley+Motorcycle%2C+it+got+Strange&lang=en&timestamp=1796390260&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=3526">
-          <img src="https://ytcards.demolab.com/?id=6tpK1xpp8OE&title=Using+AI+to+Jail+Break+the+%24100m+Harley+Motorcycle%2C+it+got+Strange&lang=en&timestamp=1796390260&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=3526" alt="Using AI to Jail Break the $100m Harley Motorcycle, it got Strange" title="Using AI to Jail Break the $100m Harley Motorcycle, it got Strange">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=uCHDvYcCbRA&title=The+AI+Bubble%3A+Could+Artificial+Intelligence+Trigger+the+Next+Financial+Crisis%3F&lang=en&timestamp=1796463281&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=922">
+          <img src="https://ytcards.demolab.com/?id=uCHDvYcCbRA&title=The+AI+Bubble%3A+Could+Artificial+Intelligence+Trigger+the+Next+Financial+Crisis%3F&lang=en&timestamp=1796463281&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=922" alt="The AI Bubble: Could Artificial Intelligence Trigger the Next Financial Crisis?" title="The AI Bubble: Could Artificial Intelligence Trigger the Next Financial Crisis?">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=cbxhlHpkL1Q" target="_blank">
+      <a href="https://www.youtube.com/watch?v=RT_B2XCyUaA" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=cbxhlHpkL1Q&title=AGI+%26+ASI%3A+What+Happens+When+AI+Surpasses+Humanity%3F&lang=en&timestamp=1796408260&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=4326">
-          <img src="https://ytcards.demolab.com/?id=cbxhlHpkL1Q&title=AGI+%26+ASI%3A+What+Happens+When+AI+Surpasses+Humanity%3F&lang=en&timestamp=1796408260&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=4326" alt="AGI & ASI: What Happens When AI Surpasses Humanity?" title="AGI & ASI: What Happens When AI Surpasses Humanity?">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=RT_B2XCyUaA&title=I+Asked+Emma+AI+If+Artificial+Intelligence+Could+CONTROL+Humanity%21&lang=en&timestamp=1796423681&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=1122">
+          <img src="https://ytcards.demolab.com/?id=RT_B2XCyUaA&title=I+Asked+Emma+AI+If+Artificial+Intelligence+Could+CONTROL+Humanity%21&lang=en&timestamp=1796423681&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=1122" alt="I Asked Emma AI If Artificial Intelligence Could CONTROL Humanity!" title="I Asked Emma AI If Artificial Intelligence Could CONTROL Humanity!">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=XyJD123HOWg" target="_blank">
+      <a href="https://www.youtube.com/watch?v=9aOYthrurvo" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=XyJD123HOWg&title=Art+or+algorithm%3F+AI+movie+director+shares+thoughts+on+filmmaking&lang=en&timestamp=1796404660&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=203">
-          <img src="https://ytcards.demolab.com/?id=XyJD123HOWg&title=Art+or+algorithm%3F+AI+movie+director+shares+thoughts+on+filmmaking&lang=en&timestamp=1796404660&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=203" alt="Art or algorithm? AI movie director shares thoughts on filmmaking" title="Art or algorithm? AI movie director shares thoughts on filmmaking">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=9aOYthrurvo&title=OpenAI%2C+Anthropic%2C+Google+among+big+tech+companies+to+issue+warning+on+AI+security&lang=en&timestamp=1796412881&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=308">
+          <img src="https://ytcards.demolab.com/?id=9aOYthrurvo&title=OpenAI%2C+Anthropic%2C+Google+among+big+tech+companies+to+issue+warning+on+AI+security&lang=en&timestamp=1796412881&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=308" alt="OpenAI, Anthropic, Google among big tech companies to issue warning on AI security" title="OpenAI, Anthropic, Google among big tech companies to issue warning on AI security">
         </picture>
       </a>
     </td>
