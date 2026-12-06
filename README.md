@@ -714,56 +714,57 @@
 
 
 
+
 <!-- BEGIN VID -->
 <table align="center">
   <tr>
     <td valign="top">
       <a href="https://www.youtube.com/watch?v=mj8bAWEsiHc" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=mj8bAWEsiHc&title=Why+one+AI+investor+fears+human+extinction+%27within+years%27+%7C+BBC+News&lang=en&timestamp=1796493529&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=700">
-          <img src="https://ytcards.demolab.com/?id=mj8bAWEsiHc&title=Why+one+AI+investor+fears+human+extinction+%27within+years%27+%7C+BBC+News&lang=en&timestamp=1796493529&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=700" alt="Why one AI investor fears human extinction 'within years' | BBC News" title="Why one AI investor fears human extinction 'within years' | BBC News">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=mj8bAWEsiHc&title=Why+one+AI+investor+fears+human+extinction+%27within+years%27+%7C+BBC+News&lang=en&timestamp=1796495976&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=700">
+          <img src="https://ytcards.demolab.com/?id=mj8bAWEsiHc&title=Why+one+AI+investor+fears+human+extinction+%27within+years%27+%7C+BBC+News&lang=en&timestamp=1796495976&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=700" alt="Why one AI investor fears human extinction 'within years' | BBC News" title="Why one AI investor fears human extinction 'within years' | BBC News">
         </picture>
       </a>
     </td>
     <td valign="top">
       <a href="https://www.youtube.com/watch?v=TLtVoMH6ZIY" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=TLtVoMH6ZIY&title=Are+we+kidding+ourselves+to+think+we+can+control+AI%3F&lang=en&timestamp=1796489929&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=862">
-          <img src="https://ytcards.demolab.com/?id=TLtVoMH6ZIY&title=Are+we+kidding+ourselves+to+think+we+can+control+AI%3F&lang=en&timestamp=1796489929&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=862" alt="Are we kidding ourselves to think we can control AI?" title="Are we kidding ourselves to think we can control AI?">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=TLtVoMH6ZIY&title=MI6+chief+warns+of+%E2%80%98potentially+catastrophic%E2%80%99+impact+of+AI&lang=en&timestamp=1796495976&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=862">
+          <img src="https://ytcards.demolab.com/?id=TLtVoMH6ZIY&title=MI6+chief+warns+of+%E2%80%98potentially+catastrophic%E2%80%99+impact+of+AI&lang=en&timestamp=1796495976&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=862" alt="MI6 chief warns of ‘potentially catastrophic’ impact of AI" title="MI6 chief warns of ‘potentially catastrophic’ impact of AI">
         </picture>
       </a>
     </td>
     <td valign="top">
       <a href="https://www.youtube.com/watch?v=9CX6Sx_Z3ow" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=9CX6Sx_Z3ow&title=Adam+Savage+Tried+Using+AI+in+His+Art.+Here+Are+His+Thoughts&lang=en&timestamp=1796486329&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=666">
-          <img src="https://ytcards.demolab.com/?id=9CX6Sx_Z3ow&title=Adam+Savage+Tried+Using+AI+in+His+Art.+Here+Are+His+Thoughts&lang=en&timestamp=1796486329&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=666" alt="Adam Savage Tried Using AI in His Art. Here Are His Thoughts" title="Adam Savage Tried Using AI in His Art. Here Are His Thoughts">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=9CX6Sx_Z3ow&title=Adam+Savage+Tried+Using+AI+in+His+Art.+Here+Are+His+Thoughts&lang=en&timestamp=1796495976&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=666">
+          <img src="https://ytcards.demolab.com/?id=9CX6Sx_Z3ow&title=Adam+Savage+Tried+Using+AI+in+His+Art.+Here+Are+His+Thoughts&lang=en&timestamp=1796495976&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=666" alt="Adam Savage Tried Using AI in His Art. Here Are His Thoughts" title="Adam Savage Tried Using AI in His Art. Here Are His Thoughts">
         </picture>
       </a>
     </td>
   </tr>
   <tr>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=Pz7pl6d_1Do" target="_blank">
+      <a href="https://www.youtube.com/watch?v=nyJrFWq7xy0" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=Pz7pl6d_1Do&title=The+Next+10+Years+of+AI%2C+Year+By+Year&lang=en&timestamp=1796482729&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=1874">
-          <img src="https://ytcards.demolab.com/?id=Pz7pl6d_1Do&title=The+Next+10+Years+of+AI%2C+Year+By+Year&lang=en&timestamp=1796482729&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=1874" alt="The Next 10 Years of AI, Year By Year" title="The Next 10 Years of AI, Year By Year">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=nyJrFWq7xy0&title=MI6+chief+warns+of+%27potentially+catastrophic%27+AI+risks+and+cyber+threats&lang=en&timestamp=1796549976&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=61">
+          <img src="https://ytcards.demolab.com/?id=nyJrFWq7xy0&title=MI6+chief+warns+of+%27potentially+catastrophic%27+AI+risks+and+cyber+threats&lang=en&timestamp=1796549976&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=61" alt="MI6 chief warns of 'potentially catastrophic' AI risks and cyber threats" title="MI6 chief warns of 'potentially catastrophic' AI risks and cyber threats">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=ADOx7DgaeQM" target="_blank">
+      <a href="https://www.youtube.com/watch?v=lNhich9zwCI" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=ADOx7DgaeQM&title=The+NSA+%26+FBI+Just+Issued+More+Warnings+About+AI+%26+Encryption%E2%80%A6&lang=en&timestamp=1796515129&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=690">
-          <img src="https://ytcards.demolab.com/?id=ADOx7DgaeQM&title=The+NSA+%26+FBI+Just+Issued+More+Warnings+About+AI+%26+Encryption%E2%80%A6&lang=en&timestamp=1796515129&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=690" alt="The NSA & FBI Just Issued More Warnings About AI & Encryption…" title="The NSA & FBI Just Issued More Warnings About AI & Encryption…">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=lNhich9zwCI&title=%E0%AC%86%E0%AC%B8%E0%AC%BF%E0%AC%97%E0%AC%B2%E0%AC%BE+AI+%E0%AC%AA%E0%AD%8D%E0%AC%B0%E0%AC%B6%E0%AD%8D%E0%AC%A8+%E0%AC%AA%E0%AC%A4%E0%AD%8D%E0%AC%B0%7C%2B3+5th+Semester+VAC+Artificial+Intelligence+2026+Question%7CKalahandi+University&lang=en&timestamp=1796560776&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=693">
+          <img src="https://ytcards.demolab.com/?id=lNhich9zwCI&title=%E0%AC%86%E0%AC%B8%E0%AC%BF%E0%AC%97%E0%AC%B2%E0%AC%BE+AI+%E0%AC%AA%E0%AD%8D%E0%AC%B0%E0%AC%B6%E0%AD%8D%E0%AC%A8+%E0%AC%AA%E0%AC%A4%E0%AD%8D%E0%AC%B0%7C%2B3+5th+Semester+VAC+Artificial+Intelligence+2026+Question%7CKalahandi+University&lang=en&timestamp=1796560776&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=693" alt="ଆସିଗଲା AI ପ୍ରଶ୍ନ ପତ୍ର|+3 5th Semester VAC Artificial Intelligence 2026 Question|Kalahandi University" title="ଆସିଗଲା AI ପ୍ରଶ୍ନ ପତ୍ର|+3 5th Semester VAC Artificial Intelligence 2026 Question|Kalahandi University">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=FwUgET_NRjA" target="_blank">
+      <a href="https://www.youtube.com/watch?v=K5jWOpPEL3w" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=FwUgET_NRjA&title=The+NSA+and+Big+Tech+Just+Issued+an+Urgent+AI+Warning&lang=en&timestamp=1796482729&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=426">
-          <img src="https://ytcards.demolab.com/?id=FwUgET_NRjA&title=The+NSA+and+Big+Tech+Just+Issued+an+Urgent+AI+Warning&lang=en&timestamp=1796482729&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=426" alt="The NSA and Big Tech Just Issued an Urgent AI Warning" title="The NSA and Big Tech Just Issued an Urgent AI Warning">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=K5jWOpPEL3w&title=%27You+Could+Call+It+Toilet+Intelligence%27%3A+Juan+Vargas+Blasts+Trump+Renaming+Of+AI+To+%27SI%27&lang=en&timestamp=1796517576&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=310">
+          <img src="https://ytcards.demolab.com/?id=K5jWOpPEL3w&title=%27You+Could+Call+It+Toilet+Intelligence%27%3A+Juan+Vargas+Blasts+Trump+Renaming+Of+AI+To+%27SI%27&lang=en&timestamp=1796517576&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=310" alt="'You Could Call It Toilet Intelligence': Juan Vargas Blasts Trump Renaming Of AI To 'SI'" title="'You Could Call It Toilet Intelligence': Juan Vargas Blasts Trump Renaming Of AI To 'SI'">
         </picture>
       </a>
     </td>
