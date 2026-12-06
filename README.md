@@ -712,56 +712,57 @@
 
 
 
+
 <!-- BEGIN VID -->
 <table align="center">
   <tr>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=6LlVrp5xq-4" target="_blank">
+      <a href="https://www.youtube.com/watch?v=mj8bAWEsiHc" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=6LlVrp5xq-4&title=NEW+Report+says+AI+has+BROKEN+Encryption&lang=en&timestamp=1796387681&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=643">
-          <img src="https://ytcards.demolab.com/?id=6LlVrp5xq-4&title=NEW+Report+says+AI+has+BROKEN+Encryption&lang=en&timestamp=1796387681&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=643" alt="NEW Report says AI has BROKEN Encryption" title="NEW Report says AI has BROKEN Encryption">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=mj8bAWEsiHc&title=Why+one+AI+investor+fears+human+extinction+%27within+years%27+%7C+BBC+News&lang=en&timestamp=1796492156&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=700">
+          <img src="https://ytcards.demolab.com/?id=mj8bAWEsiHc&title=Why+one+AI+investor+fears+human+extinction+%27within+years%27+%7C+BBC+News&lang=en&timestamp=1796492156&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=700" alt="Why one AI investor fears human extinction 'within years' | BBC News" title="Why one AI investor fears human extinction 'within years' | BBC News">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=GSJzMTa8XbY" target="_blank">
+      <a href="https://www.youtube.com/watch?v=HObNbNKusfU" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=GSJzMTa8XbY&title=AI+News%3A+Beautiful+New+ChatGPT+App%2C+Huge+Grok+Bot+Update%2C+and+Anthropic+Slows+Down&lang=en&timestamp=1796394881&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=1778">
-          <img src="https://ytcards.demolab.com/?id=GSJzMTa8XbY&title=AI+News%3A+Beautiful+New+ChatGPT+App%2C+Huge+Grok+Bot+Update%2C+and+Anthropic+Slows+Down&lang=en&timestamp=1796394881&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=1778" alt="AI News: Beautiful New ChatGPT App, Huge Grok Bot Update, and Anthropic Slows Down" title="AI News: Beautiful New ChatGPT App, Huge Grok Bot Update, and Anthropic Slows Down">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=HObNbNKusfU&title=Amazon+Just+Dropped+A+Free+AI.+Here%27s+How+To+Use+It+%28%2B12+AI+Updates%29&lang=en&timestamp=1796488556&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=1130">
+          <img src="https://ytcards.demolab.com/?id=HObNbNKusfU&title=Amazon+Just+Dropped+A+Free+AI.+Here%27s+How+To+Use+It+%28%2B12+AI+Updates%29&lang=en&timestamp=1796488556&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=1130" alt="Amazon Just Dropped A Free AI. Here's How To Use It (+12 AI Updates)" title="Amazon Just Dropped A Free AI. Here's How To Use It (+12 AI Updates)">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=ZWkoJ-f8VSw" target="_blank">
+      <a href="https://www.youtube.com/watch?v=TLtVoMH6ZIY" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=ZWkoJ-f8VSw&title=Nvidia+CEO+Jensen+Huang+Grilled+by+Congress+%E2%80%94+Artificial+Intelligence%2C+China+and+National+Security&lang=en&timestamp=1796430881&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=763">
-          <img src="https://ytcards.demolab.com/?id=ZWkoJ-f8VSw&title=Nvidia+CEO+Jensen+Huang+Grilled+by+Congress+%E2%80%94+Artificial+Intelligence%2C+China+and+National+Security&lang=en&timestamp=1796430881&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=763" alt="Nvidia CEO Jensen Huang Grilled by Congress — Artificial Intelligence, China and National Security" title="Nvidia CEO Jensen Huang Grilled by Congress — Artificial Intelligence, China and National Security">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=TLtVoMH6ZIY&title=MI6+chief+warns+of+%E2%80%98potentially+catastrophic%E2%80%99+impact+of+AI&lang=en&timestamp=1796488556&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=862">
+          <img src="https://ytcards.demolab.com/?id=TLtVoMH6ZIY&title=MI6+chief+warns+of+%E2%80%98potentially+catastrophic%E2%80%99+impact+of+AI&lang=en&timestamp=1796488556&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=862" alt="MI6 chief warns of ‘potentially catastrophic’ impact of AI" title="MI6 chief warns of ‘potentially catastrophic’ impact of AI">
         </picture>
       </a>
     </td>
   </tr>
   <tr>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=uCHDvYcCbRA" target="_blank">
+      <a href="https://www.youtube.com/watch?v=TjhOxpT9K8E" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=uCHDvYcCbRA&title=The+AI+Bubble%3A+Could+Artificial+Intelligence+Trigger+the+Next+Financial+Crisis%3F&lang=en&timestamp=1796463281&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=922">
-          <img src="https://ytcards.demolab.com/?id=uCHDvYcCbRA&title=The+AI+Bubble%3A+Could+Artificial+Intelligence+Trigger+the+Next+Financial+Crisis%3F&lang=en&timestamp=1796463281&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=922" alt="The AI Bubble: Could Artificial Intelligence Trigger the Next Financial Crisis?" title="The AI Bubble: Could Artificial Intelligence Trigger the Next Financial Crisis?">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=TjhOxpT9K8E&title=AI+Current+Affairs+2026+%7C+Science+and+Tech+2026+%7C+Artificial+Intelligence+2026+%7C+ssc+railway+exam&lang=en&timestamp=1796459756&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=2711">
+          <img src="https://ytcards.demolab.com/?id=TjhOxpT9K8E&title=AI+Current+Affairs+2026+%7C+Science+and+Tech+2026+%7C+Artificial+Intelligence+2026+%7C+ssc+railway+exam&lang=en&timestamp=1796459756&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=2711" alt="AI Current Affairs 2026 | Science and Tech 2026 | Artificial Intelligence 2026 | ssc railway exam" title="AI Current Affairs 2026 | Science and Tech 2026 | Artificial Intelligence 2026 | ssc railway exam">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=RT_B2XCyUaA" target="_blank">
+      <a href="https://www.youtube.com/watch?v=0WAAXRfTLyE" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=RT_B2XCyUaA&title=I+Asked+Emma+AI+If+Artificial+Intelligence+Could+CONTROL+Humanity%21&lang=en&timestamp=1796423681&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=1122">
-          <img src="https://ytcards.demolab.com/?id=RT_B2XCyUaA&title=I+Asked+Emma+AI+If+Artificial+Intelligence+Could+CONTROL+Humanity%21&lang=en&timestamp=1796423681&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=1122" alt="I Asked Emma AI If Artificial Intelligence Could CONTROL Humanity!" title="I Asked Emma AI If Artificial Intelligence Could CONTROL Humanity!">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=0WAAXRfTLyE&title=%22Technology+will+accelerate+even+faster+in+the+coming+year+2027%22%3A+Ray+Kurzweil+on+exponential+cha...&lang=en&timestamp=1796466956&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=2530">
+          <img src="https://ytcards.demolab.com/?id=0WAAXRfTLyE&title=%22Technology+will+accelerate+even+faster+in+the+coming+year+2027%22%3A+Ray+Kurzweil+on+exponential+cha...&lang=en&timestamp=1796466956&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=2530" alt="&quot;Technology will accelerate even faster in the coming year 2027&quot;: Ray Kurzweil on exponential cha..." title="&quot;Technology will accelerate even faster in the coming year 2027&quot;: Ray Kurzweil on exponential cha...">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=9aOYthrurvo" target="_blank">
+      <a href="https://www.youtube.com/watch?v=9CX6Sx_Z3ow" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=9aOYthrurvo&title=OpenAI%2C+Anthropic%2C+Google+among+big+tech+companies+to+issue+warning+on+AI+security&lang=en&timestamp=1796412881&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=308">
-          <img src="https://ytcards.demolab.com/?id=9aOYthrurvo&title=OpenAI%2C+Anthropic%2C+Google+among+big+tech+companies+to+issue+warning+on+AI+security&lang=en&timestamp=1796412881&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=308" alt="OpenAI, Anthropic, Google among big tech companies to issue warning on AI security" title="OpenAI, Anthropic, Google among big tech companies to issue warning on AI security">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=9CX6Sx_Z3ow&title=Adam+Savage+Tried+Using+AI+in+His+Art.+Here+Are+His+Thoughts&lang=en&timestamp=1796484956&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=666">
+          <img src="https://ytcards.demolab.com/?id=9CX6Sx_Z3ow&title=Adam+Savage+Tried+Using+AI+in+His+Art.+Here+Are+His+Thoughts&lang=en&timestamp=1796484956&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=666" alt="Adam Savage Tried Using AI in His Art. Here Are His Thoughts" title="Adam Savage Tried Using AI in His Art. Here Are His Thoughts">
         </picture>
       </a>
     </td>
