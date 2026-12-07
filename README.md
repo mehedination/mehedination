@@ -716,56 +716,57 @@
 
 
 
+
 <!-- BEGIN VID -->
 <table align="center">
   <tr>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=Ew0TGrurHFY" target="_blank">
+      <a href="https://www.youtube.com/watch?v=ca_b8XTGU2E" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=Ew0TGrurHFY&title=Government+rejects+new+law+to+control+AI.+%22It+would+be+counterproductive%2C%22+Business+Secretary+says&lang=en&timestamp=1796554824&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=832">
-          <img src="https://ytcards.demolab.com/?id=Ew0TGrurHFY&title=Government+rejects+new+law+to+control+AI.+%22It+would+be+counterproductive%2C%22+Business+Secretary+says&lang=en&timestamp=1796554824&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=832" alt="Government rejects new law to control AI. &quot;It would be counterproductive,&quot; Business Secretary says" title="Government rejects new law to control AI. &quot;It would be counterproductive,&quot; Business Secretary says">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=ca_b8XTGU2E&title=YEARENDER%3A+The+AI+Race+and+the+Global+Battle+to+Regulate+Artificial+Intelligence+in+2026&lang=en&timestamp=1796612706&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=481">
+          <img src="https://ytcards.demolab.com/?id=ca_b8XTGU2E&title=YEARENDER%3A+The+AI+Race+and+the+Global+Battle+to+Regulate+Artificial+Intelligence+in+2026&lang=en&timestamp=1796612706&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=481" alt="YEARENDER: The AI Race and the Global Battle to Regulate Artificial Intelligence in 2026" title="YEARENDER: The AI Race and the Global Battle to Regulate Artificial Intelligence in 2026">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=7svh5crgoIQ" target="_blank">
+      <a href="https://www.youtube.com/watch?v=NeXoeGJ7_L0" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=7svh5crgoIQ&title=%E2%80%9CWe+Might+See+Smoke%2C+but+We+Don%E2%80%99t+See+Fire%E2%80%9D%3A+Erik+Cason+on+AI+and+Bitcoin%E2%80%99s+Cryptography&lang=en&timestamp=1796569224&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=2469">
-          <img src="https://ytcards.demolab.com/?id=7svh5crgoIQ&title=%E2%80%9CWe+Might+See+Smoke%2C+but+We+Don%E2%80%99t+See+Fire%E2%80%9D%3A+Erik+Cason+on+AI+and+Bitcoin%E2%80%99s+Cryptography&lang=en&timestamp=1796569224&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=2469" alt="“We Might See Smoke, but We Don’t See Fire”: Erik Cason on AI and Bitcoin’s Cryptography" title="“We Might See Smoke, but We Don’t See Fire”: Erik Cason on AI and Bitcoin’s Cryptography">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=NeXoeGJ7_L0&title=Can+AI+Actually+Want+Anything%3F+%7C+A+SPONTANEOUS+Conversation+with+Nora+AI&lang=en&timestamp=1796612706&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=726">
+          <img src="https://ytcards.demolab.com/?id=NeXoeGJ7_L0&title=Can+AI+Actually+Want+Anything%3F+%7C+A+SPONTANEOUS+Conversation+with+Nora+AI&lang=en&timestamp=1796612706&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=726" alt="Can AI Actually Want Anything? | A SPONTANEOUS Conversation with Nora AI" title="Can AI Actually Want Anything? | A SPONTANEOUS Conversation with Nora AI">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=CSMLGkoZvTg" target="_blank">
+      <a href="https://www.youtube.com/watch?v=oXqDllZfe5g" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=CSMLGkoZvTg&title=Keep+AI+under+human+control+or+risk+extinction%2C+Anthropic+investor+warns&lang=en&timestamp=1796547624&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=599">
-          <img src="https://ytcards.demolab.com/?id=CSMLGkoZvTg&title=Keep+AI+under+human+control+or+risk+extinction%2C+Anthropic+investor+warns&lang=en&timestamp=1796547624&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=599" alt="Keep AI under human control or risk extinction, Anthropic investor warns" title="Keep AI under human control or risk extinction, Anthropic investor warns">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=oXqDllZfe5g&title=Sam+Altman+on+Why+The+Future+is+Getting+Harder+to+Predict&lang=en&timestamp=1796576706&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=2790">
+          <img src="https://ytcards.demolab.com/?id=oXqDllZfe5g&title=Sam+Altman+on+Why+The+Future+is+Getting+Harder+to+Predict&lang=en&timestamp=1796576706&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=2790" alt="Sam Altman on Why The Future is Getting Harder to Predict" title="Sam Altman on Why The Future is Getting Harder to Predict">
         </picture>
       </a>
     </td>
   </tr>
   <tr>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=ELxKlBYStGI" target="_blank">
+      <a href="https://www.youtube.com/watch?v=62TjiFCZGn0" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=ELxKlBYStGI&title=Will+AI+%28Super+Intelligence%29+Replace+Data+Science%3F&lang=en&timestamp=1796565624&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=647">
-          <img src="https://ytcards.demolab.com/?id=ELxKlBYStGI&title=Will+AI+%28Super+Intelligence%29+Replace+Data+Science%3F&lang=en&timestamp=1796565624&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=647" alt="Will AI (Super Intelligence) Replace Data Science?" title="Will AI (Super Intelligence) Replace Data Science?">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=62TjiFCZGn0&title=Five+Day++FDP+-+Day+1+++Artificial+Intelligence+and+Its+Applications+in+Higher+Education&lang=en&timestamp=1796637906&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=3235">
+          <img src="https://ytcards.demolab.com/?id=62TjiFCZGn0&title=Five+Day++FDP+-+Day+1+++Artificial+Intelligence+and+Its+Applications+in+Higher+Education&lang=en&timestamp=1796637906&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=3235" alt="Five Day  FDP - Day 1   Artificial Intelligence and Its Applications in Higher Education" title="Five Day  FDP - Day 1   Artificial Intelligence and Its Applications in Higher Education">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=pr0ETtD8zbg" target="_blank">
+      <a href="https://www.youtube.com/watch?v=TmtNq5pELvk" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=pr0ETtD8zbg&title=%E2%80%98Buckle+up+for+catastrophic+AI+threats%E2%80%99+%7C+MI6+Chief&lang=en&timestamp=1796565624&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=1721">
-          <img src="https://ytcards.demolab.com/?id=pr0ETtD8zbg&title=%E2%80%98Buckle+up+for+catastrophic+AI+threats%E2%80%99+%7C+MI6+Chief&lang=en&timestamp=1796565624&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=1721" alt="‘Buckle up for catastrophic AI threats’ | MI6 Chief" title="‘Buckle up for catastrophic AI threats’ | MI6 Chief">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=TmtNq5pELvk&title=What+Is+Semantic+Routing%3F+Smarter+Model+Selection+for+AI+Agents&lang=en&timestamp=1796558706&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=444">
+          <img src="https://ytcards.demolab.com/?id=TmtNq5pELvk&title=What+Is+Semantic+Routing%3F+Smarter+Model+Selection+for+AI+Agents&lang=en&timestamp=1796558706&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=444" alt="What Is Semantic Routing? Smarter Model Selection for AI Agents" title="What Is Semantic Routing? Smarter Model Selection for AI Agents">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=fT28cc1f1wE" target="_blank">
+      <a href="https://www.youtube.com/watch?v=7svh5crgoIQ" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=fT28cc1f1wE&title=US+Congress+under+pressure+to+regulate+AI&lang=en&timestamp=1796576424&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=153">
-          <img src="https://ytcards.demolab.com/?id=fT28cc1f1wE&title=US+Congress+under+pressure+to+regulate+AI&lang=en&timestamp=1796576424&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=153" alt="US Congress under pressure to regulate AI" title="US Congress under pressure to regulate AI">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=7svh5crgoIQ&title=%E2%80%9CWe+Might+See+Smoke%2C+but+We+Don%E2%80%99t+See+Fire%E2%80%9D%3A+Erik+Cason+on+AI+and+Bitcoin%E2%80%99s+Cryptography&lang=en&timestamp=1796569506&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=2469">
+          <img src="https://ytcards.demolab.com/?id=7svh5crgoIQ&title=%E2%80%9CWe+Might+See+Smoke%2C+but+We+Don%E2%80%99t+See+Fire%E2%80%9D%3A+Erik+Cason+on+AI+and+Bitcoin%E2%80%99s+Cryptography&lang=en&timestamp=1796569506&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=2469" alt="“We Might See Smoke, but We Don’t See Fire”: Erik Cason on AI and Bitcoin’s Cryptography" title="“We Might See Smoke, but We Don’t See Fire”: Erik Cason on AI and Bitcoin’s Cryptography">
         </picture>
       </a>
     </td>
