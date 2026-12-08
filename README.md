@@ -717,56 +717,57 @@
 
 
 
+
 <!-- BEGIN VID -->
 <table align="center">
   <tr>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=ca_b8XTGU2E" target="_blank">
+      <a href="https://www.youtube.com/watch?v=KGltoKdWSic" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=ca_b8XTGU2E&title=YEARENDER%3A+The+AI+Race+and+the+Global+Battle+to+Regulate+Artificial+Intelligence+in+2026&lang=en&timestamp=1796612706&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=481">
-          <img src="https://ytcards.demolab.com/?id=ca_b8XTGU2E&title=YEARENDER%3A+The+AI+Race+and+the+Global+Battle+to+Regulate+Artificial+Intelligence+in+2026&lang=en&timestamp=1796612706&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=481" alt="YEARENDER: The AI Race and the Global Battle to Regulate Artificial Intelligence in 2026" title="YEARENDER: The AI Race and the Global Battle to Regulate Artificial Intelligence in 2026">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=KGltoKdWSic&title=The+AI+Singularity+Is+Suddenly+A+LOT+Closer%E2%80%A6&lang=en&timestamp=1796657226&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=1254">
+          <img src="https://ytcards.demolab.com/?id=KGltoKdWSic&title=The+AI+Singularity+Is+Suddenly+A+LOT+Closer%E2%80%A6&lang=en&timestamp=1796657226&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=1254" alt="The AI Singularity Is Suddenly A LOT Closer…" title="The AI Singularity Is Suddenly A LOT Closer…">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=NeXoeGJ7_L0" target="_blank">
+      <a href="https://www.youtube.com/watch?v=196oOAAfduM" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=NeXoeGJ7_L0&title=Can+AI+Actually+Want+Anything%3F+%7C+A+SPONTANEOUS+Conversation+with+Nora+AI&lang=en&timestamp=1796612706&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=726">
-          <img src="https://ytcards.demolab.com/?id=NeXoeGJ7_L0&title=Can+AI+Actually+Want+Anything%3F+%7C+A+SPONTANEOUS+Conversation+with+Nora+AI&lang=en&timestamp=1796612706&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=726" alt="Can AI Actually Want Anything? | A SPONTANEOUS Conversation with Nora AI" title="Can AI Actually Want Anything? | A SPONTANEOUS Conversation with Nora AI">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=196oOAAfduM&title=Anthropic+investor+expects+human+extinction+%27in+the+next+few+years%27&lang=en&timestamp=1796671626&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=647">
+          <img src="https://ytcards.demolab.com/?id=196oOAAfduM&title=Anthropic+investor+expects+human+extinction+%27in+the+next+few+years%27&lang=en&timestamp=1796671626&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=647" alt="Anthropic investor expects human extinction 'in the next few years'" title="Anthropic investor expects human extinction 'in the next few years'">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=oXqDllZfe5g" target="_blank">
+      <a href="https://www.youtube.com/watch?v=KDmd1L5YBX0" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=oXqDllZfe5g&title=Sam+Altman+on+Why+The+Future+is+Getting+Harder+to+Predict&lang=en&timestamp=1796576706&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=2790">
-          <img src="https://ytcards.demolab.com/?id=oXqDllZfe5g&title=Sam+Altman+on+Why+The+Future+is+Getting+Harder+to+Predict&lang=en&timestamp=1796576706&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=2790" alt="Sam Altman on Why The Future is Getting Harder to Predict" title="Sam Altman on Why The Future is Getting Harder to Predict">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=KDmd1L5YBX0&title=%E2%80%98Expect+More+Waffle%E2%80%99+From+Sam+Altman%3A+He%E2%80%99s+Only+Trying+To+Sell+%E2%80%98Sizzle%E2%80%99+AI+%7C+Will+Guyatt&lang=en&timestamp=1796635626&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=508">
+          <img src="https://ytcards.demolab.com/?id=KDmd1L5YBX0&title=%E2%80%98Expect+More+Waffle%E2%80%99+From+Sam+Altman%3A+He%E2%80%99s+Only+Trying+To+Sell+%E2%80%98Sizzle%E2%80%99+AI+%7C+Will+Guyatt&lang=en&timestamp=1796635626&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=508" alt="‘Expect More Waffle’ From Sam Altman: He’s Only Trying To Sell ‘Sizzle’ AI | Will Guyatt" title="‘Expect More Waffle’ From Sam Altman: He’s Only Trying To Sell ‘Sizzle’ AI | Will Guyatt">
         </picture>
       </a>
     </td>
   </tr>
   <tr>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=62TjiFCZGn0" target="_blank">
+      <a href="https://www.youtube.com/watch?v=wFPjQ0QD6bw" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=62TjiFCZGn0&title=Five+Day++FDP+-+Day+1+++Artificial+Intelligence+and+Its+Applications+in+Higher+Education&lang=en&timestamp=1796637906&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=3235">
-          <img src="https://ytcards.demolab.com/?id=62TjiFCZGn0&title=Five+Day++FDP+-+Day+1+++Artificial+Intelligence+and+Its+Applications+in+Higher+Education&lang=en&timestamp=1796637906&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=3235" alt="Five Day  FDP - Day 1   Artificial Intelligence and Its Applications in Higher Education" title="Five Day  FDP - Day 1   Artificial Intelligence and Its Applications in Higher Education">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=wFPjQ0QD6bw&title=The+spiritual+and+moral+challenge+of+AI+%7C+The+Gray+Area&lang=en&timestamp=1796650026&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=3087">
+          <img src="https://ytcards.demolab.com/?id=wFPjQ0QD6bw&title=The+spiritual+and+moral+challenge+of+AI+%7C+The+Gray+Area&lang=en&timestamp=1796650026&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=3087" alt="The spiritual and moral challenge of AI | The Gray Area" title="The spiritual and moral challenge of AI | The Gray Area">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=TmtNq5pELvk" target="_blank">
+      <a href="https://www.youtube.com/watch?v=jef-wGx_-mc" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=TmtNq5pELvk&title=What+Is+Semantic+Routing%3F+Smarter+Model+Selection+for+AI+Agents&lang=en&timestamp=1796558706&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=444">
-          <img src="https://ytcards.demolab.com/?id=TmtNq5pELvk&title=What+Is+Semantic+Routing%3F+Smarter+Model+Selection+for+AI+Agents&lang=en&timestamp=1796558706&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=444" alt="What Is Semantic Routing? Smarter Model Selection for AI Agents" title="What Is Semantic Routing? Smarter Model Selection for AI Agents">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=jef-wGx_-mc&title=Dark+Predictions+For+When+Ai+Escapes+The+Lab&lang=en&timestamp=1796657226&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=1092">
+          <img src="https://ytcards.demolab.com/?id=jef-wGx_-mc&title=Dark+Predictions+For+When+Ai+Escapes+The+Lab&lang=en&timestamp=1796657226&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=1092" alt="Dark Predictions For When Ai Escapes The Lab" title="Dark Predictions For When Ai Escapes The Lab">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=7svh5crgoIQ" target="_blank">
+      <a href="https://www.youtube.com/watch?v=7yvK_YGLgWA" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=7svh5crgoIQ&title=%E2%80%9CWe+Might+See+Smoke%2C+but+We+Don%E2%80%99t+See+Fire%E2%80%9D%3A+Erik+Cason+on+AI+and+Bitcoin%E2%80%99s+Cryptography&lang=en&timestamp=1796569506&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=2469">
-          <img src="https://ytcards.demolab.com/?id=7svh5crgoIQ&title=%E2%80%9CWe+Might+See+Smoke%2C+but+We+Don%E2%80%99t+See+Fire%E2%80%9D%3A+Erik+Cason+on+AI+and+Bitcoin%E2%80%99s+Cryptography&lang=en&timestamp=1796569506&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=2469" alt="“We Might See Smoke, but We Don’t See Fire”: Erik Cason on AI and Bitcoin’s Cryptography" title="“We Might See Smoke, but We Don’t See Fire”: Erik Cason on AI and Bitcoin’s Cryptography">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=7yvK_YGLgWA&title=Sam+Altman+Backs+Government+Oversight+Of+Encryption+Research+As+NSA+Reportedly+Eyes+Restrictions&lang=en&timestamp=1796660826&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=183">
+          <img src="https://ytcards.demolab.com/?id=7yvK_YGLgWA&title=Sam+Altman+Backs+Government+Oversight+Of+Encryption+Research+As+NSA+Reportedly+Eyes+Restrictions&lang=en&timestamp=1796660826&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=183" alt="Sam Altman Backs Government Oversight Of Encryption Research As NSA Reportedly Eyes Restrictions" title="Sam Altman Backs Government Oversight Of Encryption Research As NSA Reportedly Eyes Restrictions">
         </picture>
       </a>
     </td>
