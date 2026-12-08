@@ -718,56 +718,57 @@
 
 
 
+
 <!-- BEGIN VID -->
 <table align="center">
   <tr>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=KGltoKdWSic" target="_blank">
-        <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=KGltoKdWSic&title=The+AI+Singularity+Is+Suddenly+A+LOT+Closer%E2%80%A6&lang=en&timestamp=1796657226&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=1254">
-          <img src="https://ytcards.demolab.com/?id=KGltoKdWSic&title=The+AI+Singularity+Is+Suddenly+A+LOT+Closer%E2%80%A6&lang=en&timestamp=1796657226&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=1254" alt="The AI Singularity Is Suddenly A LOT Closer…" title="The AI Singularity Is Suddenly A LOT Closer…">
-        </picture>
-      </a>
-    </td>
-    <td valign="top">
       <a href="https://www.youtube.com/watch?v=196oOAAfduM" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=196oOAAfduM&title=Anthropic+investor+expects+human+extinction+%27in+the+next+few+years%27&lang=en&timestamp=1796671626&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=647">
-          <img src="https://ytcards.demolab.com/?id=196oOAAfduM&title=Anthropic+investor+expects+human+extinction+%27in+the+next+few+years%27&lang=en&timestamp=1796671626&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=647" alt="Anthropic investor expects human extinction 'in the next few years'" title="Anthropic investor expects human extinction 'in the next few years'">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=196oOAAfduM&title=Anthropic+investor+expects+human+extinction+%27in+the+next+few+years%27&lang=en&timestamp=1796673234&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=647">
+          <img src="https://ytcards.demolab.com/?id=196oOAAfduM&title=Anthropic+investor+expects+human+extinction+%27in+the+next+few+years%27&lang=en&timestamp=1796673234&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=647" alt="Anthropic investor expects human extinction 'in the next few years'" title="Anthropic investor expects human extinction 'in the next few years'">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=KDmd1L5YBX0" target="_blank">
+      <a href="https://www.youtube.com/watch?v=KGltoKdWSic" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=KDmd1L5YBX0&title=%E2%80%98Expect+More+Waffle%E2%80%99+From+Sam+Altman%3A+He%E2%80%99s+Only+Trying+To+Sell+%E2%80%98Sizzle%E2%80%99+AI+%7C+Will+Guyatt&lang=en&timestamp=1796635626&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=508">
-          <img src="https://ytcards.demolab.com/?id=KDmd1L5YBX0&title=%E2%80%98Expect+More+Waffle%E2%80%99+From+Sam+Altman%3A+He%E2%80%99s+Only+Trying+To+Sell+%E2%80%98Sizzle%E2%80%99+AI+%7C+Will+Guyatt&lang=en&timestamp=1796635626&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=508" alt="‘Expect More Waffle’ From Sam Altman: He’s Only Trying To Sell ‘Sizzle’ AI | Will Guyatt" title="‘Expect More Waffle’ From Sam Altman: He’s Only Trying To Sell ‘Sizzle’ AI | Will Guyatt">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=KGltoKdWSic&title=The+AI+Singularity+Is+Suddenly+A+LOT+Closer%E2%80%A6&lang=en&timestamp=1796658834&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=1254">
+          <img src="https://ytcards.demolab.com/?id=KGltoKdWSic&title=The+AI+Singularity+Is+Suddenly+A+LOT+Closer%E2%80%A6&lang=en&timestamp=1796658834&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=1254" alt="The AI Singularity Is Suddenly A LOT Closer…" title="The AI Singularity Is Suddenly A LOT Closer…">
+        </picture>
+      </a>
+    </td>
+    <td valign="top">
+      <a href="https://www.youtube.com/watch?v=HKsATNCRN2E" target="_blank">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=HKsATNCRN2E&title=AI+in+Data+Analysis%3A+How+Artificial+Intelligence+Is+Changing+Everything%21&lang=en&timestamp=1796731614&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=5595">
+          <img src="https://ytcards.demolab.com/?id=HKsATNCRN2E&title=AI+in+Data+Analysis%3A+How+Artificial+Intelligence+Is+Changing+Everything%21&lang=en&timestamp=1796731614&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=5595" alt="AI in Data Analysis: How Artificial Intelligence Is Changing Everything!" title="AI in Data Analysis: How Artificial Intelligence Is Changing Everything!">
         </picture>
       </a>
     </td>
   </tr>
   <tr>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=wFPjQ0QD6bw" target="_blank">
+      <a href="https://www.youtube.com/watch?v=zPCnu1aEiB4" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=wFPjQ0QD6bw&title=The+spiritual+and+moral+challenge+of+AI+%7C+The+Gray+Area&lang=en&timestamp=1796650026&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=3087">
-          <img src="https://ytcards.demolab.com/?id=wFPjQ0QD6bw&title=The+spiritual+and+moral+challenge+of+AI+%7C+The+Gray+Area&lang=en&timestamp=1796650026&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=3087" alt="The spiritual and moral challenge of AI | The Gray Area" title="The spiritual and moral challenge of AI | The Gray Area">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=zPCnu1aEiB4&title=Does+This+AI+Know+Something%27s+Coming%3F&lang=en&timestamp=1796669634&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=1508">
+          <img src="https://ytcards.demolab.com/?id=zPCnu1aEiB4&title=Does+This+AI+Know+Something%27s+Coming%3F&lang=en&timestamp=1796669634&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=1508" alt="Does This AI Know Something's Coming?" title="Does This AI Know Something's Coming?">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=jef-wGx_-mc" target="_blank">
+      <a href="https://www.youtube.com/watch?v=tgGW0Gwen-E" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=jef-wGx_-mc&title=Dark+Predictions+For+When+Ai+Escapes+The+Lab&lang=en&timestamp=1796657226&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=1092">
-          <img src="https://ytcards.demolab.com/?id=jef-wGx_-mc&title=Dark+Predictions+For+When+Ai+Escapes+The+Lab&lang=en&timestamp=1796657226&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=1092" alt="Dark Predictions For When Ai Escapes The Lab" title="Dark Predictions For When Ai Escapes The Lab">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=tgGW0Gwen-E&title=Has+AI+Cracked+Encryption%3F+%7C+World+Science+Festival&lang=en&timestamp=1796680434&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=647">
+          <img src="https://ytcards.demolab.com/?id=tgGW0Gwen-E&title=Has+AI+Cracked+Encryption%3F+%7C+World+Science+Festival&lang=en&timestamp=1796680434&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=647" alt="Has AI Cracked Encryption? | World Science Festival" title="Has AI Cracked Encryption? | World Science Festival">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=7yvK_YGLgWA" target="_blank">
+      <a href="https://www.youtube.com/watch?v=UZVl12MAjso" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=7yvK_YGLgWA&title=Sam+Altman+Backs+Government+Oversight+Of+Encryption+Research+As+NSA+Reportedly+Eyes+Restrictions&lang=en&timestamp=1796660826&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=183">
-          <img src="https://ytcards.demolab.com/?id=7yvK_YGLgWA&title=Sam+Altman+Backs+Government+Oversight+Of+Encryption+Research+As+NSA+Reportedly+Eyes+Restrictions&lang=en&timestamp=1796660826&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=183" alt="Sam Altman Backs Government Oversight Of Encryption Research As NSA Reportedly Eyes Restrictions" title="Sam Altman Backs Government Oversight Of Encryption Research As NSA Reportedly Eyes Restrictions">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=UZVl12MAjso&title=London+AI+Protest%3A+March+Against+The+Machines+Targets+Downing+Street&lang=en&timestamp=1796651634&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=251">
+          <img src="https://ytcards.demolab.com/?id=UZVl12MAjso&title=London+AI+Protest%3A+March+Against+The+Machines+Targets+Downing+Street&lang=en&timestamp=1796651634&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=251" alt="London AI Protest: March Against The Machines Targets Downing Street" title="London AI Protest: March Against The Machines Targets Downing Street">
         </picture>
       </a>
     </td>
