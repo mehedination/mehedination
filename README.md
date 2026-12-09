@@ -720,56 +720,57 @@
 
 
 
+
 <!-- BEGIN VID -->
 <table align="center">
   <tr>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=196oOAAfduM" target="_blank">
+      <a href="https://www.youtube.com/watch?v=KQTZVuQZ-fU" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=196oOAAfduM&title=Anthropic+investor+expects+human+extinction+%27in+the+next+few+years%27&lang=en&timestamp=1796687755&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=647">
-          <img src="https://ytcards.demolab.com/?id=196oOAAfduM&title=Anthropic+investor+expects+human+extinction+%27in+the+next+few+years%27&lang=en&timestamp=1796687755&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=647" alt="Anthropic investor expects human extinction 'in the next few years'" title="Anthropic investor expects human extinction 'in the next few years'">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=KQTZVuQZ-fU&title=Microsoft+president%27s+AI+warning+%26+other+top+stories+%7C+Dec.+8&lang=en&timestamp=1796754063&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=1481">
+          <img src="https://ytcards.demolab.com/?id=KQTZVuQZ-fU&title=Microsoft+president%27s+AI+warning+%26+other+top+stories+%7C+Dec.+8&lang=en&timestamp=1796754063&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=1481" alt="Microsoft president's AI warning & other top stories | Dec. 8" title="Microsoft president's AI warning & other top stories | Dec. 8">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=Ghc0p2yCsfY" target="_blank">
+      <a href="https://www.youtube.com/watch?v=ReNp2URKqX8" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=Ghc0p2yCsfY&title=What+the+Inside+of+an+AI+Looks+Like&lang=en&timestamp=1796687755&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=944">
-          <img src="https://ytcards.demolab.com/?id=Ghc0p2yCsfY&title=What+the+Inside+of+an+AI+Looks+Like&lang=en&timestamp=1796687755&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=944" alt="What the Inside of an AI Looks Like" title="What the Inside of an AI Looks Like">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=ReNp2URKqX8&title=Microsoft+warns+against+AI&lang=en&timestamp=1796768463&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=26">
+          <img src="https://ytcards.demolab.com/?id=ReNp2URKqX8&title=Microsoft+warns+against+AI&lang=en&timestamp=1796768463&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=26" alt="Microsoft warns against AI" title="Microsoft warns against AI">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=5pt5E1hhI38" target="_blank">
+      <a href="https://www.youtube.com/watch?v=OG4FpPTiM2w" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=5pt5E1hhI38&title=Microsoft+urges+Congress+to+regulate+artificial+intelligence+in+2027&lang=en&timestamp=1796771215&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=30">
-          <img src="https://ytcards.demolab.com/?id=5pt5E1hhI38&title=Microsoft+urges+Congress+to+regulate+artificial+intelligence+in+2027&lang=en&timestamp=1796771215&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=30" alt="Microsoft urges Congress to regulate artificial intelligence in 2027" title="Microsoft urges Congress to regulate artificial intelligence in 2027">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=OG4FpPTiM2w&title=Trump+PANICS+As+Dem+AGs+UNLEASH+BILLION-DOLLAR+Lawsuits+Against+AI+Giants%21%21&lang=en&timestamp=1796757663&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=1365">
+          <img src="https://ytcards.demolab.com/?id=OG4FpPTiM2w&title=Trump+PANICS+As+Dem+AGs+UNLEASH+BILLION-DOLLAR+Lawsuits+Against+AI+Giants%21%21&lang=en&timestamp=1796757663&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=1365" alt="Trump PANICS As Dem AGs UNLEASH BILLION-DOLLAR Lawsuits Against AI Giants!!" title="Trump PANICS As Dem AGs UNLEASH BILLION-DOLLAR Lawsuits Against AI Giants!!">
         </picture>
       </a>
     </td>
   </tr>
   <tr>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=YUJCuBx9g94" target="_blank">
+      <a href="https://www.youtube.com/watch?v=Afjg2MpTJ8Q" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=YUJCuBx9g94&title=Meredith+Whittaker+on+Privacy+%26+Challenging+the+Inevitability+of+AI+%7C+The+Daily+Show&lang=en&timestamp=1796705755&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=1322">
-          <img src="https://ytcards.demolab.com/?id=YUJCuBx9g94&title=Meredith+Whittaker+on+Privacy+%26+Challenging+the+Inevitability+of+AI+%7C+The+Daily+Show&lang=en&timestamp=1796705755&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=1322" alt="Meredith Whittaker on Privacy & Challenging the Inevitability of AI | The Daily Show" title="Meredith Whittaker on Privacy & Challenging the Inevitability of AI | The Daily Show">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=Afjg2MpTJ8Q&title=I+Interviewed+Nora%2C+the+AI%2C+And+She+Said+This+Is+The+Best+Country+To+Move+To+And+Why%21&lang=en&timestamp=1796757663&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=707">
+          <img src="https://ytcards.demolab.com/?id=Afjg2MpTJ8Q&title=I+Interviewed+Nora%2C+the+AI%2C+And+She+Said+This+Is+The+Best+Country+To+Move+To+And+Why%21&lang=en&timestamp=1796757663&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=707" alt="I Interviewed Nora, the AI, And She Said This Is The Best Country To Move To And Why!" title="I Interviewed Nora, the AI, And She Said This Is The Best Country To Move To And Why!">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=tgyAx87JkVU" target="_blank">
+      <a href="https://www.youtube.com/watch?v=YrQNLDVvTFU" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=tgyAx87JkVU&title=Are+we+still+shaping+AI%2C+or+is+it+shaping+us%3F+%7C+Al+Jazeera+Reels&lang=en&timestamp=1796752555&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=1501">
-          <img src="https://ytcards.demolab.com/?id=tgyAx87JkVU&title=Are+we+still+shaping+AI%2C+or+is+it+shaping+us%3F+%7C+Al+Jazeera+Reels&lang=en&timestamp=1796752555&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=1501" alt="Are we still shaping AI, or is it shaping us? | Al Jazeera Reels" title="Are we still shaping AI, or is it shaping us? | Al Jazeera Reels">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=YrQNLDVvTFU&title=Is+AI+the+Future+of+Comedy%3F+%7C+Don+McMillan+Comedy&lang=en&timestamp=1796775663&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=591">
+          <img src="https://ytcards.demolab.com/?id=YrQNLDVvTFU&title=Is+AI+the+Future+of+Comedy%3F+%7C+Don+McMillan+Comedy&lang=en&timestamp=1796775663&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=591" alt="Is AI the Future of Comedy? | Don McMillan Comedy" title="Is AI the Future of Comedy? | Don McMillan Comedy">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=KGltoKdWSic" target="_blank">
+      <a href="https://www.youtube.com/watch?v=pdbxLzFxuTQ" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=KGltoKdWSic&title=The+AI+Singularity+Is+Suddenly+A+LOT+Closer%E2%80%A6&lang=en&timestamp=1796687755&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=1254">
-          <img src="https://ytcards.demolab.com/?id=KGltoKdWSic&title=The+AI+Singularity+Is+Suddenly+A+LOT+Closer%E2%80%A6&lang=en&timestamp=1796687755&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=1254" alt="The AI Singularity Is Suddenly A LOT Closer…" title="The AI Singularity Is Suddenly A LOT Closer…">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=pdbxLzFxuTQ&title=Her+Husband+Is+A.I&lang=en&timestamp=1796757663&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=3134">
+          <img src="https://ytcards.demolab.com/?id=pdbxLzFxuTQ&title=Her+Husband+Is+A.I&lang=en&timestamp=1796757663&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=3134" alt="Her Husband Is A.I" title="Her Husband Is A.I">
         </picture>
       </a>
     </td>
