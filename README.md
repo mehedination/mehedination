@@ -721,56 +721,57 @@
 
 
 
+
 <!-- BEGIN VID -->
 <table align="center">
   <tr>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=KQTZVuQZ-fU" target="_blank">
+      <a href="https://www.youtube.com/watch?v=cviYX4MYPKA" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=KQTZVuQZ-fU&title=Microsoft+president%27s+AI+warning+%26+other+top+stories+%7C+Dec.+8&lang=en&timestamp=1796754063&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=1481">
-          <img src="https://ytcards.demolab.com/?id=KQTZVuQZ-fU&title=Microsoft+president%27s+AI+warning+%26+other+top+stories+%7C+Dec.+8&lang=en&timestamp=1796754063&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=1481" alt="Microsoft president's AI warning & other top stories | Dec. 8" title="Microsoft president's AI warning & other top stories | Dec. 8">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=cviYX4MYPKA&title=%E2%80%98Neuralese%E2%80%99%3A+Expert+unpacks+secret+AI+bot+language+we+can%E2%80%99t+understand&lang=en&timestamp=1796840337&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=971">
+          <img src="https://ytcards.demolab.com/?id=cviYX4MYPKA&title=%E2%80%98Neuralese%E2%80%99%3A+Expert+unpacks+secret+AI+bot+language+we+can%E2%80%99t+understand&lang=en&timestamp=1796840337&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=971" alt="‘Neuralese’: Expert unpacks secret AI bot language we can’t understand" title="‘Neuralese’: Expert unpacks secret AI bot language we can’t understand">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=ReNp2URKqX8" target="_blank">
+      <a href="https://www.youtube.com/watch?v=H52W8bzO40o" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=ReNp2URKqX8&title=Microsoft+warns+against+AI&lang=en&timestamp=1796768463&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=26">
-          <img src="https://ytcards.demolab.com/?id=ReNp2URKqX8&title=Microsoft+warns+against+AI&lang=en&timestamp=1796768463&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=26" alt="Microsoft warns against AI" title="Microsoft warns against AI">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=H52W8bzO40o&title=Life+with+AI%3A+Nobel+Week+Dialogue+2026&lang=en&timestamp=1796829537&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=14678">
+          <img src="https://ytcards.demolab.com/?id=H52W8bzO40o&title=Life+with+AI%3A+Nobel+Week+Dialogue+2026&lang=en&timestamp=1796829537&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=14678" alt="Life with AI: Nobel Week Dialogue 2026" title="Life with AI: Nobel Week Dialogue 2026">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=OG4FpPTiM2w" target="_blank">
+      <a href="https://www.youtube.com/watch?v=nhWSb-KtutE" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=OG4FpPTiM2w&title=Trump+PANICS+As+Dem+AGs+UNLEASH+BILLION-DOLLAR+Lawsuits+Against+AI+Giants%21%21&lang=en&timestamp=1796757663&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=1365">
-          <img src="https://ytcards.demolab.com/?id=OG4FpPTiM2w&title=Trump+PANICS+As+Dem+AGs+UNLEASH+BILLION-DOLLAR+Lawsuits+Against+AI+Giants%21%21&lang=en&timestamp=1796757663&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=1365" alt="Trump PANICS As Dem AGs UNLEASH BILLION-DOLLAR Lawsuits Against AI Giants!!" title="Trump PANICS As Dem AGs UNLEASH BILLION-DOLLAR Lawsuits Against AI Giants!!">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=nhWSb-KtutE&title=The+Fed+Just+Made+the+AI+Boom+More+Expensive.+%7C+Deirdre+Bosa+Live&lang=en&timestamp=1796854737&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=3595">
+          <img src="https://ytcards.demolab.com/?id=nhWSb-KtutE&title=The+Fed+Just+Made+the+AI+Boom+More+Expensive.+%7C+Deirdre+Bosa+Live&lang=en&timestamp=1796854737&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=3595" alt="The Fed Just Made the AI Boom More Expensive. | Deirdre Bosa Live" title="The Fed Just Made the AI Boom More Expensive. | Deirdre Bosa Live">
         </picture>
       </a>
     </td>
   </tr>
   <tr>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=Afjg2MpTJ8Q" target="_blank">
+      <a href="https://www.youtube.com/watch?v=7Hth8RJ8dXk" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=Afjg2MpTJ8Q&title=I+Interviewed+Nora%2C+the+AI%2C+And+She+Said+This+Is+The+Best+Country+To+Move+To+And+Why%21&lang=en&timestamp=1796757663&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=707">
-          <img src="https://ytcards.demolab.com/?id=Afjg2MpTJ8Q&title=I+Interviewed+Nora%2C+the+AI%2C+And+She+Said+This+Is+The+Best+Country+To+Move+To+And+Why%21&lang=en&timestamp=1796757663&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=707" alt="I Interviewed Nora, the AI, And She Said This Is The Best Country To Move To And Why!" title="I Interviewed Nora, the AI, And She Said This Is The Best Country To Move To And Why!">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=7Hth8RJ8dXk&title=Is+AI+Slipping+Out+of+Human+Control%3F+Microsoft%27s+Big+Warning+on+the+Dangers+of+Unregulated+AI&lang=en&timestamp=1796829537&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=902">
+          <img src="https://ytcards.demolab.com/?id=7Hth8RJ8dXk&title=Is+AI+Slipping+Out+of+Human+Control%3F+Microsoft%27s+Big+Warning+on+the+Dangers+of+Unregulated+AI&lang=en&timestamp=1796829537&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=902" alt="Is AI Slipping Out of Human Control? Microsoft's Big Warning on the Dangers of Unregulated AI" title="Is AI Slipping Out of Human Control? Microsoft's Big Warning on the Dangers of Unregulated AI">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=YrQNLDVvTFU" target="_blank">
+      <a href="https://www.youtube.com/watch?v=4s2ZsaABUlY" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=YrQNLDVvTFU&title=Is+AI+the+Future+of+Comedy%3F+%7C+Don+McMillan+Comedy&lang=en&timestamp=1796775663&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=591">
-          <img src="https://ytcards.demolab.com/?id=YrQNLDVvTFU&title=Is+AI+the+Future+of+Comedy%3F+%7C+Don+McMillan+Comedy&lang=en&timestamp=1796775663&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=591" alt="Is AI the Future of Comedy? | Don McMillan Comedy" title="Is AI the Future of Comedy? | Don McMillan Comedy">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=4s2ZsaABUlY&title=Expert+explains+draw+for+tech+bros+to+attend+King+Charles%27+artificial+intelligence+meeting+in+London&lang=en&timestamp=1796836737&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=173">
+          <img src="https://ytcards.demolab.com/?id=4s2ZsaABUlY&title=Expert+explains+draw+for+tech+bros+to+attend+King+Charles%27+artificial+intelligence+meeting+in+London&lang=en&timestamp=1796836737&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=173" alt="Expert explains draw for tech bros to attend King Charles' artificial intelligence meeting in London" title="Expert explains draw for tech bros to attend King Charles' artificial intelligence meeting in London">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=pdbxLzFxuTQ" target="_blank">
+      <a href="https://www.youtube.com/watch?v=1xchJma0HOk" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=pdbxLzFxuTQ&title=Her+Husband+Is+A.I&lang=en&timestamp=1796757663&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=3134">
-          <img src="https://ytcards.demolab.com/?id=pdbxLzFxuTQ&title=Her+Husband+Is+A.I&lang=en&timestamp=1796757663&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=3134" alt="Her Husband Is A.I" title="Her Husband Is A.I">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=1xchJma0HOk&title=AI+PYQs-UGC+NET+2026-2025+%7C+Artificial+Intelligence+UGC+NET+PYQs+%7C+UGC+NET+Computer+Science+PYQs&lang=en&timestamp=1796833137&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=2006">
+          <img src="https://ytcards.demolab.com/?id=1xchJma0HOk&title=AI+PYQs-UGC+NET+2026-2025+%7C+Artificial+Intelligence+UGC+NET+PYQs+%7C+UGC+NET+Computer+Science+PYQs&lang=en&timestamp=1796833137&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=2006" alt="AI PYQs-UGC NET 2026-2025 | Artificial Intelligence UGC NET PYQs | UGC NET Computer Science PYQs" title="AI PYQs-UGC NET 2026-2025 | Artificial Intelligence UGC NET PYQs | UGC NET Computer Science PYQs">
         </picture>
       </a>
     </td>
