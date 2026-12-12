@@ -722,56 +722,57 @@
 
 
 
+
 <!-- BEGIN VID -->
 <table align="center">
   <tr>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=cviYX4MYPKA" target="_blank">
+      <a href="https://www.youtube.com/watch?v=SX5bS9kyXn0" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=cviYX4MYPKA&title=%E2%80%98Neuralese%E2%80%99%3A+Expert+unpacks+secret+AI+bot+language+we+can%E2%80%99t+understand&lang=en&timestamp=1796840337&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=971">
-          <img src="https://ytcards.demolab.com/?id=cviYX4MYPKA&title=%E2%80%98Neuralese%E2%80%99%3A+Expert+unpacks+secret+AI+bot+language+we+can%E2%80%99t+understand&lang=en&timestamp=1796840337&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=971" alt="‘Neuralese’: Expert unpacks secret AI bot language we can’t understand" title="‘Neuralese’: Expert unpacks secret AI bot language we can’t understand">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=SX5bS9kyXn0&title=Water%2C+food%2C+or+electrical+cyber+disruption+possible+in+next+60+days%3A+Microsoft&lang=en&timestamp=1797047298&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=549">
+          <img src="https://ytcards.demolab.com/?id=SX5bS9kyXn0&title=Water%2C+food%2C+or+electrical+cyber+disruption+possible+in+next+60+days%3A+Microsoft&lang=en&timestamp=1797047298&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=549" alt="Water, food, or electrical cyber disruption possible in next 60 days: Microsoft" title="Water, food, or electrical cyber disruption possible in next 60 days: Microsoft">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=H52W8bzO40o" target="_blank">
+      <a href="https://www.youtube.com/watch?v=7AxuYftaTL4" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=H52W8bzO40o&title=Life+with+AI%3A+Nobel+Week+Dialogue+2026&lang=en&timestamp=1796829537&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=14678">
-          <img src="https://ytcards.demolab.com/?id=H52W8bzO40o&title=Life+with+AI%3A+Nobel+Week+Dialogue+2026&lang=en&timestamp=1796829537&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=14678" alt="Life with AI: Nobel Week Dialogue 2026" title="Life with AI: Nobel Week Dialogue 2026">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=7AxuYftaTL4&title=Claude+Model+8%3F+GPT-6.3+Astra%2C+RSI%2C+AI+Misalignment+%26+More+%7C+This+Week+in+AI+LIVE&lang=en&timestamp=1797029298&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=8764">
+          <img src="https://ytcards.demolab.com/?id=7AxuYftaTL4&title=Claude+Model+8%3F+GPT-6.3+Astra%2C+RSI%2C+AI+Misalignment+%26+More+%7C+This+Week+in+AI+LIVE&lang=en&timestamp=1797029298&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=8764" alt="Claude Model 8? GPT-6.3 Astra, RSI, AI Misalignment & More | This Week in AI LIVE" title="Claude Model 8? GPT-6.3 Astra, RSI, AI Misalignment & More | This Week in AI LIVE">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=nhWSb-KtutE" target="_blank">
+      <a href="https://www.youtube.com/watch?v=RK16wu6RoLk" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=nhWSb-KtutE&title=The+Fed+Just+Made+the+AI+Boom+More+Expensive.+%7C+Deirdre+Bosa+Live&lang=en&timestamp=1796854737&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=3595">
-          <img src="https://ytcards.demolab.com/?id=nhWSb-KtutE&title=The+Fed+Just+Made+the+AI+Boom+More+Expensive.+%7C+Deirdre+Bosa+Live&lang=en&timestamp=1796854737&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=3595" alt="The Fed Just Made the AI Boom More Expensive. | Deirdre Bosa Live" title="The Fed Just Made the AI Boom More Expensive. | Deirdre Bosa Live">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=RK16wu6RoLk&title=We+are+close+to+the+point+of+no+return%3A+AI+expert&lang=en&timestamp=1797032898&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=544">
+          <img src="https://ytcards.demolab.com/?id=RK16wu6RoLk&title=We+are+close+to+the+point+of+no+return%3A+AI+expert&lang=en&timestamp=1797032898&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=544" alt="We are close to the point of no return: AI expert" title="We are close to the point of no return: AI expert">
         </picture>
       </a>
     </td>
   </tr>
   <tr>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=7Hth8RJ8dXk" target="_blank">
+      <a href="https://www.youtube.com/watch?v=2RXplxQB1wQ" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=7Hth8RJ8dXk&title=Is+AI+Slipping+Out+of+Human+Control%3F+Microsoft%27s+Big+Warning+on+the+Dangers+of+Unregulated+AI&lang=en&timestamp=1796829537&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=902">
-          <img src="https://ytcards.demolab.com/?id=7Hth8RJ8dXk&title=Is+AI+Slipping+Out+of+Human+Control%3F+Microsoft%27s+Big+Warning+on+the+Dangers+of+Unregulated+AI&lang=en&timestamp=1796829537&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=902" alt="Is AI Slipping Out of Human Control? Microsoft's Big Warning on the Dangers of Unregulated AI" title="Is AI Slipping Out of Human Control? Microsoft's Big Warning on the Dangers of Unregulated AI">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=2RXplxQB1wQ&title=The+REAL+Artificial+Intelligence+%21%21%21&lang=en&timestamp=1797022098&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=1020">
+          <img src="https://ytcards.demolab.com/?id=2RXplxQB1wQ&title=The+REAL+Artificial+Intelligence+%21%21%21&lang=en&timestamp=1797022098&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=1020" alt="The REAL Artificial Intelligence !!!" title="The REAL Artificial Intelligence !!!">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=4s2ZsaABUlY" target="_blank">
+      <a href="https://www.youtube.com/watch?v=89Q2ptfc5RY" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=4s2ZsaABUlY&title=Expert+explains+draw+for+tech+bros+to+attend+King+Charles%27+artificial+intelligence+meeting+in+London&lang=en&timestamp=1796836737&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=173">
-          <img src="https://ytcards.demolab.com/?id=4s2ZsaABUlY&title=Expert+explains+draw+for+tech+bros+to+attend+King+Charles%27+artificial+intelligence+meeting+in+London&lang=en&timestamp=1796836737&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=173" alt="Expert explains draw for tech bros to attend King Charles' artificial intelligence meeting in London" title="Expert explains draw for tech bros to attend King Charles' artificial intelligence meeting in London">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=89Q2ptfc5RY&title=AI+Will+Cut+a+Swathe+Through+The+Workforce+%E2%80%93+I+Should+Know%2C+I%E2%80%99ve+Used+It+%7C+Will+Self&lang=en&timestamp=1797011298&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=381">
+          <img src="https://ytcards.demolab.com/?id=89Q2ptfc5RY&title=AI+Will+Cut+a+Swathe+Through+The+Workforce+%E2%80%93+I+Should+Know%2C+I%E2%80%99ve+Used+It+%7C+Will+Self&lang=en&timestamp=1797011298&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=381" alt="AI Will Cut a Swathe Through The Workforce – I Should Know, I’ve Used It | Will Self" title="AI Will Cut a Swathe Through The Workforce – I Should Know, I’ve Used It | Will Self">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=1xchJma0HOk" target="_blank">
+      <a href="https://www.youtube.com/watch?v=yANot0ZsjvQ" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=1xchJma0HOk&title=AI+PYQs-UGC+NET+2026-2025+%7C+Artificial+Intelligence+UGC+NET+PYQs+%7C+UGC+NET+Computer+Science+PYQs&lang=en&timestamp=1796833137&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=2006">
-          <img src="https://ytcards.demolab.com/?id=1xchJma0HOk&title=AI+PYQs-UGC+NET+2026-2025+%7C+Artificial+Intelligence+UGC+NET+PYQs+%7C+UGC+NET+Computer+Science+PYQs&lang=en&timestamp=1796833137&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=2006" alt="AI PYQs-UGC NET 2026-2025 | Artificial Intelligence UGC NET PYQs | UGC NET Computer Science PYQs" title="AI PYQs-UGC NET 2026-2025 | Artificial Intelligence UGC NET PYQs | UGC NET Computer Science PYQs">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=yANot0ZsjvQ&title=Is+the+Human+Mind+Ceding+Center+Stage%3F+%7C+World+Science+Festival&lang=en&timestamp=1797036498&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=5841">
+          <img src="https://ytcards.demolab.com/?id=yANot0ZsjvQ&title=Is+the+Human+Mind+Ceding+Center+Stage%3F+%7C+World+Science+Festival&lang=en&timestamp=1797036498&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=5841" alt="Is the Human Mind Ceding Center Stage? | World Science Festival" title="Is the Human Mind Ceding Center Stage? | World Science Festival">
         </picture>
       </a>
     </td>
