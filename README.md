@@ -723,56 +723,57 @@
 
 
 
+
 <!-- BEGIN VID -->
 <table align="center">
   <tr>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=SX5bS9kyXn0" target="_blank">
+      <a href="https://www.youtube.com/watch?v=9S0QaGpLg60" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=SX5bS9kyXn0&title=Water%2C+food%2C+or+electrical+cyber+disruption+possible+in+next+60+days%3A+Microsoft&lang=en&timestamp=1797047298&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=549">
-          <img src="https://ytcards.demolab.com/?id=SX5bS9kyXn0&title=Water%2C+food%2C+or+electrical+cyber+disruption+possible+in+next+60+days%3A+Microsoft&lang=en&timestamp=1797047298&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=549" alt="Water, food, or electrical cyber disruption possible in next 60 days: Microsoft" title="Water, food, or electrical cyber disruption possible in next 60 days: Microsoft">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=9S0QaGpLg60&title=Is+China+Racing+to+Super-Intelligent+AI%3F+%7C+Richard+Hames+meets+Kyle+Chan&lang=en&timestamp=1797099694&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=3174">
+          <img src="https://ytcards.demolab.com/?id=9S0QaGpLg60&title=Is+China+Racing+to+Super-Intelligent+AI%3F+%7C+Richard+Hames+meets+Kyle+Chan&lang=en&timestamp=1797099694&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=3174" alt="Is China Racing to Super-Intelligent AI? | Richard Hames meets Kyle Chan" title="Is China Racing to Super-Intelligent AI? | Richard Hames meets Kyle Chan">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=7AxuYftaTL4" target="_blank">
+      <a href="https://www.youtube.com/watch?v=UgOABe8zCOA" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=7AxuYftaTL4&title=Claude+Model+8%3F+GPT-6.3+Astra%2C+RSI%2C+AI+Misalignment+%26+More+%7C+This+Week+in+AI+LIVE&lang=en&timestamp=1797029298&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=8764">
-          <img src="https://ytcards.demolab.com/?id=7AxuYftaTL4&title=Claude+Model+8%3F+GPT-6.3+Astra%2C+RSI%2C+AI+Misalignment+%26+More+%7C+This+Week+in+AI+LIVE&lang=en&timestamp=1797029298&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=8764" alt="Claude Model 8? GPT-6.3 Astra, RSI, AI Misalignment & More | This Week in AI LIVE" title="Claude Model 8? GPT-6.3 Astra, RSI, AI Misalignment & More | This Week in AI LIVE">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=UgOABe8zCOA&title=The+Future+of+AI+Is+Terrifying+%28Unless+You+Understand+THIS%29&lang=en&timestamp=1797085294&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=655">
+          <img src="https://ytcards.demolab.com/?id=UgOABe8zCOA&title=The+Future+of+AI+Is+Terrifying+%28Unless+You+Understand+THIS%29&lang=en&timestamp=1797085294&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=655" alt="The Future of AI Is Terrifying (Unless You Understand THIS)" title="The Future of AI Is Terrifying (Unless You Understand THIS)">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=RK16wu6RoLk" target="_blank">
+      <a href="https://www.youtube.com/watch?v=kQNJqIlaAUc" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=RK16wu6RoLk&title=We+are+close+to+the+point+of+no+return%3A+AI+expert&lang=en&timestamp=1797032898&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=544">
-          <img src="https://ytcards.demolab.com/?id=RK16wu6RoLk&title=We+are+close+to+the+point+of+no+return%3A+AI+expert&lang=en&timestamp=1797032898&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=544" alt="We are close to the point of no return: AI expert" title="We are close to the point of no return: AI expert">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=kQNJqIlaAUc&title=MIT+Just+Discovered+How+AI+Actually+Ends&lang=en&timestamp=1797110494&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=1017">
+          <img src="https://ytcards.demolab.com/?id=kQNJqIlaAUc&title=MIT+Just+Discovered+How+AI+Actually+Ends&lang=en&timestamp=1797110494&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=1017" alt="MIT Just Discovered How AI Actually Ends" title="MIT Just Discovered How AI Actually Ends">
         </picture>
       </a>
     </td>
   </tr>
   <tr>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=2RXplxQB1wQ" target="_blank">
+      <a href="https://www.youtube.com/watch?v=ruNylkx67OI" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=2RXplxQB1wQ&title=The+REAL+Artificial+Intelligence+%21%21%21&lang=en&timestamp=1797022098&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=1020">
-          <img src="https://ytcards.demolab.com/?id=2RXplxQB1wQ&title=The+REAL+Artificial+Intelligence+%21%21%21&lang=en&timestamp=1797022098&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=1020" alt="The REAL Artificial Intelligence !!!" title="The REAL Artificial Intelligence !!!">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=ruNylkx67OI&title=How+close+is+AI+to+cracking+the+encryption+codes+that+keep+the+digital+world+safe%3F+%7C+7.30&lang=en&timestamp=1797121294&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=310">
+          <img src="https://ytcards.demolab.com/?id=ruNylkx67OI&title=How+close+is+AI+to+cracking+the+encryption+codes+that+keep+the+digital+world+safe%3F+%7C+7.30&lang=en&timestamp=1797121294&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=310" alt="How close is AI to cracking the encryption codes that keep the digital world safe? | 7.30" title="How close is AI to cracking the encryption codes that keep the digital world safe? | 7.30">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=89Q2ptfc5RY" target="_blank">
+      <a href="https://www.youtube.com/watch?v=oMPpA_5IiCk" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=89Q2ptfc5RY&title=AI+Will+Cut+a+Swathe+Through+The+Workforce+%E2%80%93+I+Should+Know%2C+I%E2%80%99ve+Used+It+%7C+Will+Self&lang=en&timestamp=1797011298&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=381">
-          <img src="https://ytcards.demolab.com/?id=89Q2ptfc5RY&title=AI+Will+Cut+a+Swathe+Through+The+Workforce+%E2%80%93+I+Should+Know%2C+I%E2%80%99ve+Used+It+%7C+Will+Self&lang=en&timestamp=1797011298&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=381" alt="AI Will Cut a Swathe Through The Workforce – I Should Know, I’ve Used It | Will Self" title="AI Will Cut a Swathe Through The Workforce – I Should Know, I’ve Used It | Will Self">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=oMPpA_5IiCk&title=Can+Congress+save+us+from+AI-pocalypse%3F&lang=en&timestamp=1797096094&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=1438">
+          <img src="https://ytcards.demolab.com/?id=oMPpA_5IiCk&title=Can+Congress+save+us+from+AI-pocalypse%3F&lang=en&timestamp=1797096094&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=1438" alt="Can Congress save us from AI-pocalypse?" title="Can Congress save us from AI-pocalypse?">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=yANot0ZsjvQ" target="_blank">
+      <a href="https://www.youtube.com/watch?v=EXKHBtziSQw" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=yANot0ZsjvQ&title=Is+the+Human+Mind+Ceding+Center+Stage%3F+%7C+World+Science+Festival&lang=en&timestamp=1797036498&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=5841">
-          <img src="https://ytcards.demolab.com/?id=yANot0ZsjvQ&title=Is+the+Human+Mind+Ceding+Center+Stage%3F+%7C+World+Science+Festival&lang=en&timestamp=1797036498&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=5841" alt="Is the Human Mind Ceding Center Stage? | World Science Festival" title="Is the Human Mind Ceding Center Stage? | World Science Festival">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=EXKHBtziSQw&title=AI+Advantage+LIVE+with+Tony+Robbins%2C+Dean+Graziosi+%26+Special+Guests&lang=en&timestamp=1797117694&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=21678">
+          <img src="https://ytcards.demolab.com/?id=EXKHBtziSQw&title=AI+Advantage+LIVE+with+Tony+Robbins%2C+Dean+Graziosi+%26+Special+Guests&lang=en&timestamp=1797117694&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=21678" alt="AI Advantage LIVE with Tony Robbins, Dean Graziosi & Special Guests" title="AI Advantage LIVE with Tony Robbins, Dean Graziosi & Special Guests">
         </picture>
       </a>
     </td>
