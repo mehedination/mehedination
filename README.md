@@ -731,56 +731,57 @@
 
 
 
+
 <!-- BEGIN VID -->
 <table align="center">
   <tr>
     <td valign="top">
       <a href="https://www.youtube.com/watch?v=xGZNsc__mR0" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=xGZNsc__mR0&title=Can+we+survive+an+AI+Cyber+War%3F&lang=en&timestamp=1797553932&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=1768">
-          <img src="https://ytcards.demolab.com/?id=xGZNsc__mR0&title=Can+we+survive+an+AI+Cyber+War%3F&lang=en&timestamp=1797553932&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=1768" alt="Can we survive an AI Cyber War?" title="Can we survive an AI Cyber War?">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=xGZNsc__mR0&title=Can+we+survive+an+AI+Cyber+War%3F&lang=en&timestamp=1797553450&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=1768">
+          <img src="https://ytcards.demolab.com/?id=xGZNsc__mR0&title=Can+we+survive+an+AI+Cyber+War%3F&lang=en&timestamp=1797553450&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=1768" alt="Can we survive an AI Cyber War?" title="Can we survive an AI Cyber War?">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=062trecpJwM" target="_blank">
+      <a href="https://www.youtube.com/watch?v=czFRwQSDkgw" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=062trecpJwM&title=US+states+take+AI+giants+to+court+over+safety+fears+as+US+and+China+race+for+AI+dominance+%7C+DW+News&lang=en&timestamp=1797553932&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=857">
-          <img src="https://ytcards.demolab.com/?id=062trecpJwM&title=US+states+take+AI+giants+to+court+over+safety+fears+as+US+and+China+race+for+AI+dominance+%7C+DW+News&lang=en&timestamp=1797553932&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=857" alt="US states take AI giants to court over safety fears as US and China race for AI dominance | DW News" title="US states take AI giants to court over safety fears as US and China race for AI dominance | DW News">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=czFRwQSDkgw&title=AI+Existential+Risk%3A+Does+Smarter+AI+Mean+Greater+Danger%3F&lang=en&timestamp=1797549850&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=1117">
+          <img src="https://ytcards.demolab.com/?id=czFRwQSDkgw&title=AI+Existential+Risk%3A+Does+Smarter+AI+Mean+Greater+Danger%3F&lang=en&timestamp=1797549850&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=1117" alt="AI Existential Risk: Does Smarter AI Mean Greater Danger?" title="AI Existential Risk: Does Smarter AI Mean Greater Danger?">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=z9FcBVsRc_A" target="_blank">
+      <a href="https://www.youtube.com/watch?v=iHeNMFjQSDE" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=z9FcBVsRc_A&title=MEDJUGORJE%3A+WILL+ARTIFICIAL+INTELLIGENCE+PROVOKE+THE+EVENTS+OF+THE+SECRETS%3F+&lang=en&timestamp=1797543132&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=1774">
-          <img src="https://ytcards.demolab.com/?id=z9FcBVsRc_A&title=MEDJUGORJE%3A+WILL+ARTIFICIAL+INTELLIGENCE+PROVOKE+THE+EVENTS+OF+THE+SECRETS%3F+&lang=en&timestamp=1797543132&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=1774" alt="MEDJUGORJE: WILL ARTIFICIAL INTELLIGENCE PROVOKE THE EVENTS OF THE SECRETS? " title="MEDJUGORJE: WILL ARTIFICIAL INTELLIGENCE PROVOKE THE EVENTS OF THE SECRETS? ">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=iHeNMFjQSDE&title=AI+in+2027+%7C+6+Predictions+About+What%E2%80%99s+next&lang=en&timestamp=1797549850&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=832">
+          <img src="https://ytcards.demolab.com/?id=iHeNMFjQSDE&title=AI+in+2027+%7C+6+Predictions+About+What%E2%80%99s+next&lang=en&timestamp=1797549850&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=832" alt="AI in 2027 | 6 Predictions About What’s next" title="AI in 2027 | 6 Predictions About What’s next">
         </picture>
       </a>
     </td>
   </tr>
   <tr>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=czFRwQSDkgw" target="_blank">
+      <a href="https://www.youtube.com/watch?v=OeiTFLfpvW8" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=czFRwQSDkgw&title=AI+Existential+Risk%3A+Does+Smarter+AI+Mean+Greater+Danger%3F&lang=en&timestamp=1797535932&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=1117">
-          <img src="https://ytcards.demolab.com/?id=czFRwQSDkgw&title=AI+Existential+Risk%3A+Does+Smarter+AI+Mean+Greater+Danger%3F&lang=en&timestamp=1797535932&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=1117" alt="AI Existential Risk: Does Smarter AI Mean Greater Danger?" title="AI Existential Risk: Does Smarter AI Mean Greater Danger?">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=OeiTFLfpvW8&title=Andrew+Garfield+Laughs+Off+His+Fear+for+the+Future+of+AI%2C+Talks+Artificial+and+Wild+Things&lang=en&timestamp=1797549850&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=875">
+          <img src="https://ytcards.demolab.com/?id=OeiTFLfpvW8&title=Andrew+Garfield+Laughs+Off+His+Fear+for+the+Future+of+AI%2C+Talks+Artificial+and+Wild+Things&lang=en&timestamp=1797549850&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=875" alt="Andrew Garfield Laughs Off His Fear for the Future of AI, Talks Artificial and Wild Things" title="Andrew Garfield Laughs Off His Fear for the Future of AI, Talks Artificial and Wild Things">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=pU8ajIXmJq0" target="_blank">
+      <a href="https://www.youtube.com/watch?v=wxa6_HCOGNc" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=pU8ajIXmJq0&title=Lara+Trump+Gives+The+HARSH+Truth+About+Artificial+Intelligence&lang=en&timestamp=1797553932&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=1185">
-          <img src="https://ytcards.demolab.com/?id=pU8ajIXmJq0&title=Lara+Trump+Gives+The+HARSH+Truth+About+Artificial+Intelligence&lang=en&timestamp=1797553932&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=1185" alt="Lara Trump Gives The HARSH Truth About Artificial Intelligence" title="Lara Trump Gives The HARSH Truth About Artificial Intelligence">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=wxa6_HCOGNc&title=%2B3+5th+Semester+VAC+Artificial+Intelligence+%7C+Unit+1+%26+2+%7C+2+%26+5+Mark+Important+Question+2026&lang=en&timestamp=1797593050&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=892">
+          <img src="https://ytcards.demolab.com/?id=wxa6_HCOGNc&title=%2B3+5th+Semester+VAC+Artificial+Intelligence+%7C+Unit+1+%26+2+%7C+2+%26+5+Mark+Important+Question+2026&lang=en&timestamp=1797593050&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=892" alt="+3 5th Semester VAC Artificial Intelligence | Unit 1 & 2 | 2 & 5 Mark Important Question 2026" title="+3 5th Semester VAC Artificial Intelligence | Unit 1 & 2 | 2 & 5 Mark Important Question 2026">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=VMKci092Muc" target="_blank">
+      <a href="https://www.youtube.com/watch?v=RqENnlx5FjQ" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=VMKci092Muc&title=Can+GPT-6.3+Astra+piece+together+shredded+documents%3F+We+tested+it+out&lang=en&timestamp=1797561132&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=214">
-          <img src="https://ytcards.demolab.com/?id=VMKci092Muc&title=Can+GPT-6.3+Astra+piece+together+shredded+documents%3F+We+tested+it+out&lang=en&timestamp=1797561132&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=214" alt="Can GPT-6.3 Astra piece together shredded documents? We tested it out" title="Can GPT-6.3 Astra piece together shredded documents? We tested it out">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=RqENnlx5FjQ&title=WATCH%3A+Sen.+Britt+questions+Lutnick+in+hearing+on+Nvidia+AI+chips+and+China&lang=en&timestamp=1797549850&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=450">
+          <img src="https://ytcards.demolab.com/?id=RqENnlx5FjQ&title=WATCH%3A+Sen.+Britt+questions+Lutnick+in+hearing+on+Nvidia+AI+chips+and+China&lang=en&timestamp=1797549850&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=450" alt="WATCH: Sen. Britt questions Lutnick in hearing on Nvidia AI chips and China" title="WATCH: Sen. Britt questions Lutnick in hearing on Nvidia AI chips and China">
         </picture>
       </a>
     </td>
