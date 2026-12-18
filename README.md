@@ -729,56 +729,57 @@
 
 
 
+
 <!-- BEGIN VID -->
 <table align="center">
   <tr>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=czFRwQSDkgw" target="_blank">
+      <a href="https://www.youtube.com/watch?v=GZ5yON9Bhpk" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=czFRwQSDkgw&title=AI+Existential+Risk%3A+Does+Smarter+AI+Mean+Greater+Danger%3F&lang=en&timestamp=1797511815&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=1117">
-          <img src="https://ytcards.demolab.com/?id=czFRwQSDkgw&title=AI+Existential+Risk%3A+Does+Smarter+AI+Mean+Greater+Danger%3F&lang=en&timestamp=1797511815&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=1117" alt="AI Existential Risk: Does Smarter AI Mean Greater Danger?" title="AI Existential Risk: Does Smarter AI Mean Greater Danger?">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=GZ5yON9Bhpk&title=Anthropic%27s+Big+New+Announcement%2C+with+CEO+Dario+Amodei+%28EXCLUSIVE%29&lang=en&timestamp=1797529488&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=3597">
+          <img src="https://ytcards.demolab.com/?id=GZ5yON9Bhpk&title=Anthropic%27s+Big+New+Announcement%2C+with+CEO+Dario+Amodei+%28EXCLUSIVE%29&lang=en&timestamp=1797529488&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=3597" alt="Anthropic's Big New Announcement, with CEO Dario Amodei (EXCLUSIVE)" title="Anthropic's Big New Announcement, with CEO Dario Amodei (EXCLUSIVE)">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=OeiTFLfpvW8" target="_blank">
+      <a href="https://www.youtube.com/watch?v=z9FcBVsRc_A" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=OeiTFLfpvW8&title=Andrew+Garfield+Laughs+Off+His+Fear+for+the+Future+of+AI%2C+Talks+Artificial+and+Wild+Things&lang=en&timestamp=1797508215&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=875">
-          <img src="https://ytcards.demolab.com/?id=OeiTFLfpvW8&title=Andrew+Garfield+Laughs+Off+His+Fear+for+the+Future+of+AI%2C+Talks+Artificial+and+Wild+Things&lang=en&timestamp=1797508215&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=875" alt="Andrew Garfield Laughs Off His Fear for the Future of AI, Talks Artificial and Wild Things" title="Andrew Garfield Laughs Off His Fear for the Future of AI, Talks Artificial and Wild Things">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=z9FcBVsRc_A&title=MEDJUGORJE%3A+WILL+ARTIFICIAL+INTELLIGENCE+PROVOKE+THE+EVENTS+OF+THE+SECRETS%3F+&lang=en&timestamp=1797543888&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=1774">
+          <img src="https://ytcards.demolab.com/?id=z9FcBVsRc_A&title=MEDJUGORJE%3A+WILL+ARTIFICIAL+INTELLIGENCE+PROVOKE+THE+EVENTS+OF+THE+SECRETS%3F+&lang=en&timestamp=1797543888&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=1774" alt="MEDJUGORJE: WILL ARTIFICIAL INTELLIGENCE PROVOKE THE EVENTS OF THE SECRETS? " title="MEDJUGORJE: WILL ARTIFICIAL INTELLIGENCE PROVOKE THE EVENTS OF THE SECRETS? ">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=irjDj72dBC8" target="_blank">
+      <a href="https://www.youtube.com/watch?v=pU8ajIXmJq0" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=irjDj72dBC8&title=The+publishing+industry%27s+next+chapter%3A+How+AI+is+transforming+the+sector+%E2%80%A2+FRANCE+24+English&lang=en&timestamp=1797540615&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=760">
-          <img src="https://ytcards.demolab.com/?id=irjDj72dBC8&title=The+publishing+industry%27s+next+chapter%3A+How+AI+is+transforming+the+sector+%E2%80%A2+FRANCE+24+English&lang=en&timestamp=1797540615&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=760" alt="The publishing industry's next chapter: How AI is transforming the sector • FRANCE 24 English" title="The publishing industry's next chapter: How AI is transforming the sector • FRANCE 24 English">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=pU8ajIXmJq0&title=Lara+Trump+Gives+The+HARSH+Truth+About+Artificial+Intelligence&lang=en&timestamp=1797554688&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=1185">
+          <img src="https://ytcards.demolab.com/?id=pU8ajIXmJq0&title=Lara+Trump+Gives+The+HARSH+Truth+About+Artificial+Intelligence&lang=en&timestamp=1797554688&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=1185" alt="Lara Trump Gives The HARSH Truth About Artificial Intelligence" title="Lara Trump Gives The HARSH Truth About Artificial Intelligence">
         </picture>
       </a>
     </td>
   </tr>
   <tr>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=xM-b6AS9Y-4" target="_blank">
+      <a href="https://www.youtube.com/watch?v=czFRwQSDkgw" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=xM-b6AS9Y-4&title=The+Intelligence+Explosion+Is+Starting+to+Look+VERY+Real%E2%80%A6&lang=en&timestamp=1797522615&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=889">
-          <img src="https://ytcards.demolab.com/?id=xM-b6AS9Y-4&title=The+Intelligence+Explosion+Is+Starting+to+Look+VERY+Real%E2%80%A6&lang=en&timestamp=1797522615&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=889" alt="The Intelligence Explosion Is Starting to Look VERY Real…" title="The Intelligence Explosion Is Starting to Look VERY Real…">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=czFRwQSDkgw&title=AI+Existential+Risk%3A+Does+Smarter+AI+Mean+Greater+Danger%3F&lang=en&timestamp=1797518688&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=1117">
+          <img src="https://ytcards.demolab.com/?id=czFRwQSDkgw&title=AI+Existential+Risk%3A+Does+Smarter+AI+Mean+Greater+Danger%3F&lang=en&timestamp=1797518688&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=1117" alt="AI Existential Risk: Does Smarter AI Mean Greater Danger?" title="AI Existential Risk: Does Smarter AI Mean Greater Danger?">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=oTWuSvzioWM" target="_blank">
+      <a href="https://www.youtube.com/watch?v=qypUYf94VEM" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=oTWuSvzioWM&title=AI+Is+Making+You+DUMB%21%F0%9F%94%A5%F0%9F%94%A5%F0%9F%94%A5&lang=en&timestamp=1797526215&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=638">
-          <img src="https://ytcards.demolab.com/?id=oTWuSvzioWM&title=AI+Is+Making+You+DUMB%21%F0%9F%94%A5%F0%9F%94%A5%F0%9F%94%A5&lang=en&timestamp=1797526215&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=638" alt="AI Is Making You DUMB!🔥🔥🔥" title="AI Is Making You DUMB!🔥🔥🔥">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=qypUYf94VEM&title=What+96%25+of+Companies+Know+About+AI%2C+But+You+DON%27T&lang=en&timestamp=1797554688&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=1021">
+          <img src="https://ytcards.demolab.com/?id=qypUYf94VEM&title=What+96%25+of+Companies+Know+About+AI%2C+But+You+DON%27T&lang=en&timestamp=1797554688&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=1021" alt="What 96% of Companies Know About AI, But You DON'T" title="What 96% of Companies Know About AI, But You DON'T">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=BgVI3a-UPUU" target="_blank">
+      <a href="https://www.youtube.com/watch?v=DD9maSS435c" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=BgVI3a-UPUU&title=AI+Deals+Frenzy+Fuels+Stock+Rally&lang=en&timestamp=1797497415&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=5768">
-          <img src="https://ytcards.demolab.com/?id=BgVI3a-UPUU&title=AI+Deals+Frenzy+Fuels+Stock+Rally&lang=en&timestamp=1797497415&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=5768" alt="AI Deals Frenzy Fuels Stock Rally" title="AI Deals Frenzy Fuels Stock Rally">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=DD9maSS435c&title=Anthropic+Co+Founder+Warns+Powerful+AI+Could+Unleash+Bioweapons+%7C+WION&lang=en&timestamp=1797518688&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=258">
+          <img src="https://ytcards.demolab.com/?id=DD9maSS435c&title=Anthropic+Co+Founder+Warns+Powerful+AI+Could+Unleash+Bioweapons+%7C+WION&lang=en&timestamp=1797518688&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=258" alt="Anthropic Co Founder Warns Powerful AI Could Unleash Bioweapons | WION" title="Anthropic Co Founder Warns Powerful AI Could Unleash Bioweapons | WION">
         </picture>
       </a>
     </td>
