@@ -733,56 +733,57 @@
 
 
 
+
 <!-- BEGIN VID -->
 <table align="center">
   <tr>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=YJS7fZ_RASw" target="_blank">
+      <a href="https://www.youtube.com/watch?v=THSEZ8YcB5w" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=YJS7fZ_RASw&title=The+Deceitful+Use+of+AI+in+Artist+Coloring+Books+%3A+Color+%26+Chat%2F+Adult+Coloring+&lang=en&timestamp=1797776710&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=895">
-          <img src="https://ytcards.demolab.com/?id=YJS7fZ_RASw&title=The+Deceitful+Use+of+AI+in+Artist+Coloring+Books+%3A+Color+%26+Chat%2F+Adult+Coloring+&lang=en&timestamp=1797776710&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=895" alt="The Deceitful Use of AI in Artist Coloring Books : Color & Chat/ Adult Coloring " title="The Deceitful Use of AI in Artist Coloring Books : Color & Chat/ Adult Coloring ">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=THSEZ8YcB5w&title=AI+2027%3A+End+of+Days%3F+Ex-SAS+Commander+on+What%27s+Coming&lang=en&timestamp=1797835243&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=1674">
+          <img src="https://ytcards.demolab.com/?id=THSEZ8YcB5w&title=AI+2027%3A+End+of+Days%3F+Ex-SAS+Commander+on+What%27s+Coming&lang=en&timestamp=1797835243&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=1674" alt="AI 2027: End of Days? Ex-SAS Commander on What's Coming" title="AI 2027: End of Days? Ex-SAS Commander on What's Coming">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=N5BlCkiw7HQ" target="_blank">
+      <a href="https://www.youtube.com/watch?v=Hh-W4foYCRc" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=N5BlCkiw7HQ&title=Gemini+Neon+Made+Gemma+7x+Faster+on+Its+Own&lang=en&timestamp=1797776710&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=902">
-          <img src="https://ytcards.demolab.com/?id=N5BlCkiw7HQ&title=Gemini+Neon+Made+Gemma+7x+Faster+on+Its+Own&lang=en&timestamp=1797776710&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=902" alt="Gemini Neon Made Gemma 7x Faster on Its Own" title="Gemini Neon Made Gemma 7x Faster on Its Own">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=Hh-W4foYCRc&title=A.I+Advice+on+Surviving+Apocalypse+is+Brutal&lang=en&timestamp=1797795643&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=2068">
+          <img src="https://ytcards.demolab.com/?id=Hh-W4foYCRc&title=A.I+Advice+on+Surviving+Apocalypse+is+Brutal&lang=en&timestamp=1797795643&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=2068" alt="A.I Advice on Surviving Apocalypse is Brutal" title="A.I Advice on Surviving Apocalypse is Brutal">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=uuyMGlzX_qs" target="_blank">
+      <a href="https://www.youtube.com/watch?v=3yPfZdrsxbs" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=uuyMGlzX_qs&title=Hi3D+Agent%3A+I+Tried+the+World%E2%80%99s+First+All-in-One+AI+3D+Agent+%28Beyond+GPT-6%3F%29&lang=en&timestamp=1797773110&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=751">
-          <img src="https://ytcards.demolab.com/?id=uuyMGlzX_qs&title=Hi3D+Agent%3A+I+Tried+the+World%E2%80%99s+First+All-in-One+AI+3D+Agent+%28Beyond+GPT-6%3F%29&lang=en&timestamp=1797773110&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=751" alt="Hi3D Agent: I Tried the World’s First All-in-One AI 3D Agent (Beyond GPT-6?)" title="Hi3D Agent: I Tried the World’s First All-in-One AI 3D Agent (Beyond GPT-6?)">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=3yPfZdrsxbs&title=The+AI+Bailout+Has+Begun&lang=en&timestamp=1797792043&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=1115">
+          <img src="https://ytcards.demolab.com/?id=3yPfZdrsxbs&title=The+AI+Bailout+Has+Begun&lang=en&timestamp=1797792043&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=1115" alt="The AI Bailout Has Begun" title="The AI Bailout Has Begun">
         </picture>
       </a>
     </td>
   </tr>
   <tr>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=wyqmyp4a1to" target="_blank">
+      <a href="https://www.youtube.com/watch?v=XworqnHFCUI" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=wyqmyp4a1to&title=I+Created+a+Luxury+Perfume+Commercial+Using+Only+AI&lang=en&timestamp=1797776710&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=346">
-          <img src="https://ytcards.demolab.com/?id=wyqmyp4a1to&title=I+Created+a+Luxury+Perfume+Commercial+Using+Only+AI&lang=en&timestamp=1797776710&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=346" alt="I Created a Luxury Perfume Commercial Using Only AI" title="I Created a Luxury Perfume Commercial Using Only AI">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=XworqnHFCUI&title=Millions+of+Americans+Are+Losing+Jobs+to+AI+%E2%80%94+And+It%E2%80%99s+Absolutely+Brutal&lang=en&timestamp=1797799243&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=1008">
+          <img src="https://ytcards.demolab.com/?id=XworqnHFCUI&title=Millions+of+Americans+Are+Losing+Jobs+to+AI+%E2%80%94+And+It%E2%80%99s+Absolutely+Brutal&lang=en&timestamp=1797799243&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=1008" alt="Millions of Americans Are Losing Jobs to AI — And It’s Absolutely Brutal" title="Millions of Americans Are Losing Jobs to AI — And It’s Absolutely Brutal">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=85NvGb4BcVc" target="_blank">
+      <a href="https://www.youtube.com/watch?v=KUFmXdv46MQ" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=85NvGb4BcVc&title=Class+10+IT%2FAI+-+Part+A+%7C+Entrepreneurship+Skills+II+%7C+Complete+Chapter+One+Shot&lang=en&timestamp=1797758710&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=1402">
-          <img src="https://ytcards.demolab.com/?id=85NvGb4BcVc&title=Class+10+IT%2FAI+-+Part+A+%7C+Entrepreneurship+Skills+II+%7C+Complete+Chapter+One+Shot&lang=en&timestamp=1797758710&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=1402" alt="Class 10 IT/AI - Part A | Entrepreneurship Skills II | Complete Chapter One Shot" title="Class 10 IT/AI - Part A | Entrepreneurship Skills II | Complete Chapter One Shot">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=KUFmXdv46MQ&title=Anthropic+CEO+WARNS%3A+%22AI+Could+Advance+Beyond+Human+Understanding%22&lang=en&timestamp=1797795643&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=1087">
+          <img src="https://ytcards.demolab.com/?id=KUFmXdv46MQ&title=Anthropic+CEO+WARNS%3A+%22AI+Could+Advance+Beyond+Human+Understanding%22&lang=en&timestamp=1797795643&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=1087" alt="Anthropic CEO WARNS: &quot;AI Could Advance Beyond Human Understanding&quot;" title="Anthropic CEO WARNS: &quot;AI Could Advance Beyond Human Understanding&quot;">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=YnJpq7ZjEro" target="_blank">
+      <a href="https://www.youtube.com/watch?v=kilSfIDyHKs" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=YnJpq7ZjEro&title=I+Gave+GPT-6+Astra+BAD+Engineering+Designs.+This+Test+Scared+Me.&lang=en&timestamp=1797780310&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=1054">
-          <img src="https://ytcards.demolab.com/?id=YnJpq7ZjEro&title=I+Gave+GPT-6+Astra+BAD+Engineering+Designs.+This+Test+Scared+Me.&lang=en&timestamp=1797780310&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=1054" alt="I Gave GPT-6 Astra BAD Engineering Designs. This Test Scared Me." title="I Gave GPT-6 Astra BAD Engineering Designs. This Test Scared Me.">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=kilSfIDyHKs&title=The+Dark+Side+of+Anthropic&lang=en&timestamp=1797792043&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=511">
+          <img src="https://ytcards.demolab.com/?id=kilSfIDyHKs&title=The+Dark+Side+of+Anthropic&lang=en&timestamp=1797792043&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=511" alt="The Dark Side of Anthropic" title="The Dark Side of Anthropic">
         </picture>
       </a>
     </td>
