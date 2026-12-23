@@ -734,56 +734,57 @@
 
 
 
+
 <!-- BEGIN VID -->
 <table align="center">
   <tr>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=THSEZ8YcB5w" target="_blank">
+      <a href="https://www.youtube.com/watch?v=hOkV83Vod1M" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=THSEZ8YcB5w&title=AI+2027%3A+End+of+Days%3F+Ex-SAS+Commander+on+What%27s+Coming&lang=en&timestamp=1797835243&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=1674">
-          <img src="https://ytcards.demolab.com/?id=THSEZ8YcB5w&title=AI+2027%3A+End+of+Days%3F+Ex-SAS+Commander+on+What%27s+Coming&lang=en&timestamp=1797835243&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=1674" alt="AI 2027: End of Days? Ex-SAS Commander on What's Coming" title="AI 2027: End of Days? Ex-SAS Commander on What's Coming">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=hOkV83Vod1M&title=Microsoft+CEO%E2%80%99s+new+warning+on+AI%2C+as+insiders+call+Anthropic%E2%80%99s+pause+%E2%80%98hollow%E2%80%99&lang=en&timestamp=1797951822&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=761">
+          <img src="https://ytcards.demolab.com/?id=hOkV83Vod1M&title=Microsoft+CEO%E2%80%99s+new+warning+on+AI%2C+as+insiders+call+Anthropic%E2%80%99s+pause+%E2%80%98hollow%E2%80%99&lang=en&timestamp=1797951822&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=761" alt="Microsoft CEO’s new warning on AI, as insiders call Anthropic’s pause ‘hollow’" title="Microsoft CEO’s new warning on AI, as insiders call Anthropic’s pause ‘hollow’">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=Hh-W4foYCRc" target="_blank">
+      <a href="https://www.youtube.com/watch?v=uecytIlcnLo" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=Hh-W4foYCRc&title=A.I+Advice+on+Surviving+Apocalypse+is+Brutal&lang=en&timestamp=1797795643&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=2068">
-          <img src="https://ytcards.demolab.com/?id=Hh-W4foYCRc&title=A.I+Advice+on+Surviving+Apocalypse+is+Brutal&lang=en&timestamp=1797795643&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=2068" alt="A.I Advice on Surviving Apocalypse is Brutal" title="A.I Advice on Surviving Apocalypse is Brutal">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=uecytIlcnLo&title=The+Nvidia+scandal+is+rattling+the+US+in+the+race+for+AI.+Here%27s+why.+%E2%80%A2+FRANCE+24+English&lang=en&timestamp=1797966222&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=1122">
+          <img src="https://ytcards.demolab.com/?id=uecytIlcnLo&title=The+Nvidia+scandal+is+rattling+the+US+in+the+race+for+AI.+Here%27s+why.+%E2%80%A2+FRANCE+24+English&lang=en&timestamp=1797966222&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=1122" alt="The Nvidia scandal is rattling the US in the race for AI. Here's why. • FRANCE 24 English" title="The Nvidia scandal is rattling the US in the race for AI. Here's why. • FRANCE 24 English">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=3yPfZdrsxbs" target="_blank">
+      <a href="https://www.youtube.com/watch?v=asHmcvYfzRk" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=3yPfZdrsxbs&title=The+AI+Bailout+Has+Begun&lang=en&timestamp=1797792043&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=1115">
-          <img src="https://ytcards.demolab.com/?id=3yPfZdrsxbs&title=The+AI+Bailout+Has+Begun&lang=en&timestamp=1797792043&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=1115" alt="The AI Bailout Has Begun" title="The AI Bailout Has Begun">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=asHmcvYfzRk&title=Cognition%27s+Alex+Stamos+on+AI%2C+cybersecurity%3A+Hundreds+of+companies+are+being+broken+into+every+day&lang=en&timestamp=1797955422&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=258">
+          <img src="https://ytcards.demolab.com/?id=asHmcvYfzRk&title=Cognition%27s+Alex+Stamos+on+AI%2C+cybersecurity%3A+Hundreds+of+companies+are+being+broken+into+every+day&lang=en&timestamp=1797955422&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=258" alt="Cognition's Alex Stamos on AI, cybersecurity: Hundreds of companies are being broken into every day" title="Cognition's Alex Stamos on AI, cybersecurity: Hundreds of companies are being broken into every day">
         </picture>
       </a>
     </td>
   </tr>
   <tr>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=XworqnHFCUI" target="_blank">
+      <a href="https://www.youtube.com/watch?v=KuPltDwilEY" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=XworqnHFCUI&title=Millions+of+Americans+Are+Losing+Jobs+to+AI+%E2%80%94+And+It%E2%80%99s+Absolutely+Brutal&lang=en&timestamp=1797799243&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=1008">
-          <img src="https://ytcards.demolab.com/?id=XworqnHFCUI&title=Millions+of+Americans+Are+Losing+Jobs+to+AI+%E2%80%94+And+It%E2%80%99s+Absolutely+Brutal&lang=en&timestamp=1797799243&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=1008" alt="Millions of Americans Are Losing Jobs to AI — And It’s Absolutely Brutal" title="Millions of Americans Are Losing Jobs to AI — And It’s Absolutely Brutal">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=KuPltDwilEY&title=Office+Jobs+Are+Disappearing...+This+Is+Only+the+Start&lang=en&timestamp=1797977022&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=1206">
+          <img src="https://ytcards.demolab.com/?id=KuPltDwilEY&title=Office+Jobs+Are+Disappearing...+This+Is+Only+the+Start&lang=en&timestamp=1797977022&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=1206" alt="Office Jobs Are Disappearing... This Is Only the Start" title="Office Jobs Are Disappearing... This Is Only the Start">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=KUFmXdv46MQ" target="_blank">
+      <a href="https://www.youtube.com/watch?v=2vAIH0arTlc" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=KUFmXdv46MQ&title=Anthropic+CEO+WARNS%3A+%22AI+Could+Advance+Beyond+Human+Understanding%22&lang=en&timestamp=1797795643&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=1087">
-          <img src="https://ytcards.demolab.com/?id=KUFmXdv46MQ&title=Anthropic+CEO+WARNS%3A+%22AI+Could+Advance+Beyond+Human+Understanding%22&lang=en&timestamp=1797795643&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=1087" alt="Anthropic CEO WARNS: &quot;AI Could Advance Beyond Human Understanding&quot;" title="Anthropic CEO WARNS: &quot;AI Could Advance Beyond Human Understanding&quot;">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=2vAIH0arTlc&title=I+Asked+Nora+AI+Where+Americans+Should+Live+When+AI+Takes+Over%21&lang=en&timestamp=1797951822&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=749">
+          <img src="https://ytcards.demolab.com/?id=2vAIH0arTlc&title=I+Asked+Nora+AI+Where+Americans+Should+Live+When+AI+Takes+Over%21&lang=en&timestamp=1797951822&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=749" alt="I Asked Nora AI Where Americans Should Live When AI Takes Over!" title="I Asked Nora AI Where Americans Should Live When AI Takes Over!">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=kilSfIDyHKs" target="_blank">
+      <a href="https://www.youtube.com/watch?v=xVgPD4R5teI" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=kilSfIDyHKs&title=The+Dark+Side+of+Anthropic&lang=en&timestamp=1797792043&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=511">
-          <img src="https://ytcards.demolab.com/?id=kilSfIDyHKs&title=The+Dark+Side+of+Anthropic&lang=en&timestamp=1797792043&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=511" alt="The Dark Side of Anthropic" title="The Dark Side of Anthropic">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=xVgPD4R5teI&title=7+AI+Predictions+for+2027+That+Should+TERRIFY+You%3F&lang=en&timestamp=1797937422&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=970">
+          <img src="https://ytcards.demolab.com/?id=xVgPD4R5teI&title=7+AI+Predictions+for+2027+That+Should+TERRIFY+You%3F&lang=en&timestamp=1797937422&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=970" alt="7 AI Predictions for 2027 That Should TERRIFY You?" title="7 AI Predictions for 2027 That Should TERRIFY You?">
         </picture>
       </a>
     </td>
