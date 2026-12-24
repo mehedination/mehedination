@@ -739,56 +739,57 @@
 
 
 
+
 <!-- BEGIN VID -->
 <table align="center">
   <tr>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=UhdC60GeeBU" target="_blank">
+      <a href="https://www.youtube.com/watch?v=NcjogL087yU" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=UhdC60GeeBU&title=MediaTek+on+the+Future+of+Voice-Enabled+AI+in+Client+Computing&lang=en&timestamp=1798033902&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=112">
-          <img src="https://ytcards.demolab.com/?id=UhdC60GeeBU&title=MediaTek+on+the+Future+of+Voice-Enabled+AI+in+Client+Computing&lang=en&timestamp=1798033902&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=112" alt="MediaTek on the Future of Voice-Enabled AI in Client Computing" title="MediaTek on the Future of Voice-Enabled AI in Client Computing">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=NcjogL087yU&title=AI+in+2027%3A+faster+than+anyone+expects+%7C+The+Economist&lang=en&timestamp=1798127342&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=599">
+          <img src="https://ytcards.demolab.com/?id=NcjogL087yU&title=AI+in+2027%3A+faster+than+anyone+expects+%7C+The+Economist&lang=en&timestamp=1798127342&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=599" alt="AI in 2027: faster than anyone expects | The Economist" title="AI in 2027: faster than anyone expects | The Economist">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=ySW-y_MiKy8" target="_blank">
+      <a href="https://www.youtube.com/watch?v=PoBEzmx1O_4" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=ySW-y_MiKy8&title=How+to+Become+an+AI+Engineer+in+2027+%E2%80%94+Complete+Roadmap+for+Beginners&lang=en&timestamp=1798041102&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=408">
-          <img src="https://ytcards.demolab.com/?id=ySW-y_MiKy8&title=How+to+Become+an+AI+Engineer+in+2027+%E2%80%94+Complete+Roadmap+for+Beginners&lang=en&timestamp=1798041102&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=408" alt="How to Become an AI Engineer in 2027 — Complete Roadmap for Beginners" title="How to Become an AI Engineer in 2027 — Complete Roadmap for Beginners">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=PoBEzmx1O_4&title=AI+Is+Now+Building+Itself...+What+Happens+To+YOU%2C+Year+By+Year&lang=en&timestamp=1798066142&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=2857">
+          <img src="https://ytcards.demolab.com/?id=PoBEzmx1O_4&title=AI+Is+Now+Building+Itself...+What+Happens+To+YOU%2C+Year+By+Year&lang=en&timestamp=1798066142&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=2857" alt="AI Is Now Building Itself... What Happens To YOU, Year By Year" title="AI Is Now Building Itself... What Happens To YOU, Year By Year">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=EKmdaYd6W4g" target="_blank">
+      <a href="https://www.youtube.com/watch?v=2cnRWICigak" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=EKmdaYd6W4g&title=Ep+651+-+McChristmas+%28feat.+Nate+Marshall%29&lang=en&timestamp=1798033902&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=4578">
-          <img src="https://ytcards.demolab.com/?id=EKmdaYd6W4g&title=Ep+651+-+McChristmas+%28feat.+Nate+Marshall%29&lang=en&timestamp=1798033902&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=4578" alt="Ep 651 - McChristmas (feat. Nate Marshall)" title="Ep 651 - McChristmas (feat. Nate Marshall)">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=2cnRWICigak&title=%27DOOMSDAY+SCENARIO%27%3A+Asra+Nomani+on+artificial+intelligence+cyberattacks&lang=en&timestamp=1798102142&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=232">
+          <img src="https://ytcards.demolab.com/?id=2cnRWICigak&title=%27DOOMSDAY+SCENARIO%27%3A+Asra+Nomani+on+artificial+intelligence+cyberattacks&lang=en&timestamp=1798102142&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=232" alt="'DOOMSDAY SCENARIO': Asra Nomani on artificial intelligence cyberattacks" title="'DOOMSDAY SCENARIO': Asra Nomani on artificial intelligence cyberattacks">
         </picture>
       </a>
     </td>
   </tr>
   <tr>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=E28Ro5IMDfs" target="_blank">
+      <a href="https://www.youtube.com/watch?v=Si8S6vxCiRg" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=E28Ro5IMDfs&title=What+Can+an+AI+Ring+Actually+Do%3F+Vocci+AI+Ring+Hands-On&lang=en&timestamp=1798041102&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=296">
-          <img src="https://ytcards.demolab.com/?id=E28Ro5IMDfs&title=What+Can+an+AI+Ring+Actually+Do%3F+Vocci+AI+Ring+Hands-On&lang=en&timestamp=1798041102&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=296" alt="What Can an AI Ring Actually Do? Vocci AI Ring Hands-On" title="What Can an AI Ring Actually Do? Vocci AI Ring Hands-On">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=Si8S6vxCiRg&title=Why+Tom+Swarbrick+Is+Wrong+About+Artificial+Intelligence%21&lang=en&timestamp=1798105742&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=313">
+          <img src="https://ytcards.demolab.com/?id=Si8S6vxCiRg&title=Why+Tom+Swarbrick+Is+Wrong+About+Artificial+Intelligence%21&lang=en&timestamp=1798105742&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=313" alt="Why Tom Swarbrick Is Wrong About Artificial Intelligence!" title="Why Tom Swarbrick Is Wrong About Artificial Intelligence!">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=gRPKnmJwwek" target="_blank">
+      <a href="https://www.youtube.com/watch?v=MYQGssn2azk" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=gRPKnmJwwek&title=Edited+150+Videos+in+One+Day+%7C+Claude+AI+Video+Editing+MasterClass+2027&lang=en&timestamp=1798026702&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=3178">
-          <img src="https://ytcards.demolab.com/?id=gRPKnmJwwek&title=Edited+150+Videos+in+One+Day+%7C+Claude+AI+Video+Editing+MasterClass+2027&lang=en&timestamp=1798026702&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=3178" alt="Edited 150 Videos in One Day | Claude AI Video Editing MasterClass 2027" title="Edited 150 Videos in One Day | Claude AI Video Editing MasterClass 2027">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=MYQGssn2azk&title=I+Asked+Claude+What+the+Future+Would+Be+Like%2C+and+It+Created+This+Film+%7C+2026%3A+The+Last+Normal+Year&lang=en&timestamp=1798055342&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=1059">
+          <img src="https://ytcards.demolab.com/?id=MYQGssn2azk&title=I+Asked+Claude+What+the+Future+Would+Be+Like%2C+and+It+Created+This+Film+%7C+2026%3A+The+Last+Normal+Year&lang=en&timestamp=1798055342&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=1059" alt="I Asked Claude What the Future Would Be Like, and It Created This Film | 2026: The Last Normal Year" title="I Asked Claude What the Future Would Be Like, and It Created This Film | 2026: The Last Normal Year">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=BpaT7sd_lj4" target="_blank">
+      <a href="https://www.youtube.com/watch?v=Otbk6BBOrSU" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=BpaT7sd_lj4&title=AI+Nora+Got+Feisty+and+Dishonest+With+Me+and+That%27s+Scary+AF+%7C+The+Joy+Reid+Show&lang=en&timestamp=1798051902&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=821">
-          <img src="https://ytcards.demolab.com/?id=BpaT7sd_lj4&title=AI+Nora+Got+Feisty+and+Dishonest+With+Me+and+That%27s+Scary+AF+%7C+The+Joy+Reid+Show&lang=en&timestamp=1798051902&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=821" alt="AI Nora Got Feisty and Dishonest With Me and That's Scary AF | The Joy Reid Show" title="AI Nora Got Feisty and Dishonest With Me and That's Scary AF | The Joy Reid Show">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=Otbk6BBOrSU&title=Is+Artificial+Intelligence+DESTROYING+the+U.S.+Job+Market%3F+-+Here%27s+the+Truth&lang=en&timestamp=1798055342&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=584">
+          <img src="https://ytcards.demolab.com/?id=Otbk6BBOrSU&title=Is+Artificial+Intelligence+DESTROYING+the+U.S.+Job+Market%3F+-+Here%27s+the+Truth&lang=en&timestamp=1798055342&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=584" alt="Is Artificial Intelligence DESTROYING the U.S. Job Market? - Here's the Truth" title="Is Artificial Intelligence DESTROYING the U.S. Job Market? - Here's the Truth">
         </picture>
       </a>
     </td>
