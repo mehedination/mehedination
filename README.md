@@ -738,56 +738,57 @@
 
 
 
+
 <!-- BEGIN VID -->
 <table align="center">
   <tr>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=hOkV83Vod1M" target="_blank">
+      <a href="https://www.youtube.com/watch?v=UhdC60GeeBU" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=hOkV83Vod1M&title=%E2%80%98Vulnerabilities+everywhere%E2%80%99%3A+Microsoft+CEO%E2%80%99s+new+AI+cyber+attack+warning&lang=en&timestamp=1797983932&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=761">
-          <img src="https://ytcards.demolab.com/?id=hOkV83Vod1M&title=%E2%80%98Vulnerabilities+everywhere%E2%80%99%3A+Microsoft+CEO%E2%80%99s+new+AI+cyber+attack+warning&lang=en&timestamp=1797983932&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=761" alt="‘Vulnerabilities everywhere’: Microsoft CEO’s new AI cyber attack warning" title="‘Vulnerabilities everywhere’: Microsoft CEO’s new AI cyber attack warning">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=UhdC60GeeBU&title=MediaTek+on+the+Future+of+Voice-Enabled+AI+in+Client+Computing&lang=en&timestamp=1798033902&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=112">
+          <img src="https://ytcards.demolab.com/?id=UhdC60GeeBU&title=MediaTek+on+the+Future+of+Voice-Enabled+AI+in+Client+Computing&lang=en&timestamp=1798033902&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=112" alt="MediaTek on the Future of Voice-Enabled AI in Client Computing" title="MediaTek on the Future of Voice-Enabled AI in Client Computing">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=NsmJ12ad9Zw" target="_blank">
+      <a href="https://www.youtube.com/watch?v=ySW-y_MiKy8" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=NsmJ12ad9Zw&title=AI+Is+Getting+Out+of+Control&lang=en&timestamp=1798037932&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=536">
-          <img src="https://ytcards.demolab.com/?id=NsmJ12ad9Zw&title=AI+Is+Getting+Out+of+Control&lang=en&timestamp=1798037932&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=536" alt="AI Is Getting Out of Control" title="AI Is Getting Out of Control">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=ySW-y_MiKy8&title=How+to+Become+an+AI+Engineer+in+2027+%E2%80%94+Complete+Roadmap+for+Beginners&lang=en&timestamp=1798041102&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=408">
+          <img src="https://ytcards.demolab.com/?id=ySW-y_MiKy8&title=How+to+Become+an+AI+Engineer+in+2027+%E2%80%94+Complete+Roadmap+for+Beginners&lang=en&timestamp=1798041102&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=408" alt="How to Become an AI Engineer in 2027 — Complete Roadmap for Beginners" title="How to Become an AI Engineer in 2027 — Complete Roadmap for Beginners">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=RW2ExRs1U3o" target="_blank">
+      <a href="https://www.youtube.com/watch?v=EKmdaYd6W4g" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=RW2ExRs1U3o&title=A+Conversation+with+Jensen+Huang%3A+Rebuilding+Trust+Through+Action&lang=en&timestamp=1797983932&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=2357">
-          <img src="https://ytcards.demolab.com/?id=RW2ExRs1U3o&title=A+Conversation+with+Jensen+Huang%3A+Rebuilding+Trust+Through+Action&lang=en&timestamp=1797983932&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=2357" alt="A Conversation with Jensen Huang: Rebuilding Trust Through Action" title="A Conversation with Jensen Huang: Rebuilding Trust Through Action">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=EKmdaYd6W4g&title=Ep+651+-+McChristmas+%28feat.+Nate+Marshall%29&lang=en&timestamp=1798033902&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=4578">
+          <img src="https://ytcards.demolab.com/?id=EKmdaYd6W4g&title=Ep+651+-+McChristmas+%28feat.+Nate+Marshall%29&lang=en&timestamp=1798033902&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=4578" alt="Ep 651 - McChristmas (feat. Nate Marshall)" title="Ep 651 - McChristmas (feat. Nate Marshall)">
         </picture>
       </a>
     </td>
   </tr>
   <tr>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=uecytIlcnLo" target="_blank">
+      <a href="https://www.youtube.com/watch?v=E28Ro5IMDfs" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=uecytIlcnLo&title=The+Nvidia+scandal+is+rattling+the+US+in+the+race+for+AI.+Here%27s+why.+%E2%80%A2+FRANCE+24+English&lang=en&timestamp=1797983932&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=1122">
-          <img src="https://ytcards.demolab.com/?id=uecytIlcnLo&title=The+Nvidia+scandal+is+rattling+the+US+in+the+race+for+AI.+Here%27s+why.+%E2%80%A2+FRANCE+24+English&lang=en&timestamp=1797983932&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=1122" alt="The Nvidia scandal is rattling the US in the race for AI. Here's why. • FRANCE 24 English" title="The Nvidia scandal is rattling the US in the race for AI. Here's why. • FRANCE 24 English">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=E28Ro5IMDfs&title=What+Can+an+AI+Ring+Actually+Do%3F+Vocci+AI+Ring+Hands-On&lang=en&timestamp=1798041102&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=296">
+          <img src="https://ytcards.demolab.com/?id=E28Ro5IMDfs&title=What+Can+an+AI+Ring+Actually+Do%3F+Vocci+AI+Ring+Hands-On&lang=en&timestamp=1798041102&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=296" alt="What Can an AI Ring Actually Do? Vocci AI Ring Hands-On" title="What Can an AI Ring Actually Do? Vocci AI Ring Hands-On">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=yKIGm3t3bb8" target="_blank">
+      <a href="https://www.youtube.com/watch?v=gRPKnmJwwek" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=yKIGm3t3bb8&title=Anthropic%2C+OpenAI+unveil+new+AI+models+amid+AI+safety+debate&lang=en&timestamp=1797983932&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=202">
-          <img src="https://ytcards.demolab.com/?id=yKIGm3t3bb8&title=Anthropic%2C+OpenAI+unveil+new+AI+models+amid+AI+safety+debate&lang=en&timestamp=1797983932&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=202" alt="Anthropic, OpenAI unveil new AI models amid AI safety debate" title="Anthropic, OpenAI unveil new AI models amid AI safety debate">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=gRPKnmJwwek&title=Edited+150+Videos+in+One+Day+%7C+Claude+AI+Video+Editing+MasterClass+2027&lang=en&timestamp=1798026702&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=3178">
+          <img src="https://ytcards.demolab.com/?id=gRPKnmJwwek&title=Edited+150+Videos+in+One+Day+%7C+Claude+AI+Video+Editing+MasterClass+2027&lang=en&timestamp=1798026702&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=3178" alt="Edited 150 Videos in One Day | Claude AI Video Editing MasterClass 2027" title="Edited 150 Videos in One Day | Claude AI Video Editing MasterClass 2027">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=2vAIH0arTlc" target="_blank">
+      <a href="https://www.youtube.com/watch?v=BpaT7sd_lj4" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=2vAIH0arTlc&title=I+Asked+Nora+AI+Where+Americans+Should+Live+When+AI+Takes+Over%21&lang=en&timestamp=1797983932&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=749">
-          <img src="https://ytcards.demolab.com/?id=2vAIH0arTlc&title=I+Asked+Nora+AI+Where+Americans+Should+Live+When+AI+Takes+Over%21&lang=en&timestamp=1797983932&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=749" alt="I Asked Nora AI Where Americans Should Live When AI Takes Over!" title="I Asked Nora AI Where Americans Should Live When AI Takes Over!">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=BpaT7sd_lj4&title=AI+Nora+Got+Feisty+and+Dishonest+With+Me+and+That%27s+Scary+AF+%7C+The+Joy+Reid+Show&lang=en&timestamp=1798051902&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=821">
+          <img src="https://ytcards.demolab.com/?id=BpaT7sd_lj4&title=AI+Nora+Got+Feisty+and+Dishonest+With+Me+and+That%27s+Scary+AF+%7C+The+Joy+Reid+Show&lang=en&timestamp=1798051902&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=821" alt="AI Nora Got Feisty and Dishonest With Me and That's Scary AF | The Joy Reid Show" title="AI Nora Got Feisty and Dishonest With Me and That's Scary AF | The Joy Reid Show">
         </picture>
       </a>
     </td>
