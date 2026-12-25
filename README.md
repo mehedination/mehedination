@@ -743,56 +743,57 @@
 
 
 
+
 <!-- BEGIN VID -->
 <table align="center">
   <tr>
     <td valign="top">
       <a href="https://www.youtube.com/watch?v=NcjogL087yU" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=NcjogL087yU&title=AI+in+2027%3A+faster+than+anyone+expects+%7C+The+Economist&lang=en&timestamp=1798125162&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=599">
-          <img src="https://ytcards.demolab.com/?id=NcjogL087yU&title=AI+in+2027%3A+faster+than+anyone+expects+%7C+The+Economist&lang=en&timestamp=1798125162&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=599" alt="AI in 2027: faster than anyone expects | The Economist" title="AI in 2027: faster than anyone expects | The Economist">
-        </picture>
-      </a>
-    </td>
-    <td valign="top">
-      <a href="https://www.youtube.com/watch?v=2cnRWICigak" target="_blank">
-        <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=2cnRWICigak&title=%27DOOMSDAY+SCENARIO%27%3A+Asra+Nomani+on+artificial+intelligence+cyberattacks&lang=en&timestamp=1798117962&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=232">
-          <img src="https://ytcards.demolab.com/?id=2cnRWICigak&title=%27DOOMSDAY+SCENARIO%27%3A+Asra+Nomani+on+artificial+intelligence+cyberattacks&lang=en&timestamp=1798117962&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=232" alt="'DOOMSDAY SCENARIO': Asra Nomani on artificial intelligence cyberattacks" title="'DOOMSDAY SCENARIO': Asra Nomani on artificial intelligence cyberattacks">
-        </picture>
-      </a>
-    </td>
-    <td valign="top">
-      <a href="https://www.youtube.com/watch?v=gNyceR67wOg" target="_blank">
-        <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=gNyceR67wOg&title=Chomsky%27s+Mentee+on+Language+and+AI+%E2%80%94+Yosef+Grodzinsky&lang=en&timestamp=1798135962&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=4825">
-          <img src="https://ytcards.demolab.com/?id=gNyceR67wOg&title=Chomsky%27s+Mentee+on+Language+and+AI+%E2%80%94+Yosef+Grodzinsky&lang=en&timestamp=1798135962&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=4825" alt="Chomsky's Mentee on Language and AI — Yosef Grodzinsky" title="Chomsky's Mentee on Language and AI — Yosef Grodzinsky">
-        </picture>
-      </a>
-    </td>
-  </tr>
-  <tr>
-    <td valign="top">
-      <a href="https://www.youtube.com/watch?v=k-aGgK3FyJ8" target="_blank">
-        <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=k-aGgK3FyJ8&title=OpenAI+CEO+issues+dire+warning+on+AI%2C+urges+US+government+to+oversee+development&lang=en&timestamp=1798146762&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=107">
-          <img src="https://ytcards.demolab.com/?id=k-aGgK3FyJ8&title=OpenAI+CEO+issues+dire+warning+on+AI%2C+urges+US+government+to+oversee+development&lang=en&timestamp=1798146762&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=107" alt="OpenAI CEO issues dire warning on AI, urges US government to oversee development" title="OpenAI CEO issues dire warning on AI, urges US government to oversee development">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=NcjogL087yU&title=AI+in+2027%3A+faster+than+anyone+expects+%7C+The+Economist&lang=en&timestamp=1798140966&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=599">
+          <img src="https://ytcards.demolab.com/?id=NcjogL087yU&title=AI+in+2027%3A+faster+than+anyone+expects+%7C+The+Economist&lang=en&timestamp=1798140966&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=599" alt="AI in 2027: faster than anyone expects | The Economist" title="AI in 2027: faster than anyone expects | The Economist">
         </picture>
       </a>
     </td>
     <td valign="top">
       <a href="https://www.youtube.com/watch?v=1aiFYHiADNo" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=1aiFYHiADNo&title=OpenAI+boss+makes+urgent+call+for+action+on+advanced+AI+%7C+Simon+Marks&lang=en&timestamp=1798121562&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=453">
-          <img src="https://ytcards.demolab.com/?id=1aiFYHiADNo&title=OpenAI+boss+makes+urgent+call+for+action+on+advanced+AI+%7C+Simon+Marks&lang=en&timestamp=1798121562&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=453" alt="OpenAI boss makes urgent call for action on advanced AI | Simon Marks" title="OpenAI boss makes urgent call for action on advanced AI | Simon Marks">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=1aiFYHiADNo&title=OpenAI+boss+makes+urgent+call+for+action+on+advanced+AI+%7C+Simon+Marks&lang=en&timestamp=1798140966&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=453">
+          <img src="https://ytcards.demolab.com/?id=1aiFYHiADNo&title=OpenAI+boss+makes+urgent+call+for+action+on+advanced+AI+%7C+Simon+Marks&lang=en&timestamp=1798140966&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=453" alt="OpenAI boss makes urgent call for action on advanced AI | Simon Marks" title="OpenAI boss makes urgent call for action on advanced AI | Simon Marks">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=Si8S6vxCiRg" target="_blank">
+      <a href="https://www.youtube.com/watch?v=gnu19oapAd4" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=Si8S6vxCiRg&title=Why+Tom+Swarbrick+Is+Wrong+About+Artificial+Intelligence%21&lang=en&timestamp=1798117962&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=313">
-          <img src="https://ytcards.demolab.com/?id=Si8S6vxCiRg&title=Why+Tom+Swarbrick+Is+Wrong+About+Artificial+Intelligence%21&lang=en&timestamp=1798117962&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=313" alt="Why Tom Swarbrick Is Wrong About Artificial Intelligence!" title="Why Tom Swarbrick Is Wrong About Artificial Intelligence!">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=gnu19oapAd4&title=The+insane+progress+of+AI&lang=en&timestamp=1798169766&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=1619">
+          <img src="https://ytcards.demolab.com/?id=gnu19oapAd4&title=The+insane+progress+of+AI&lang=en&timestamp=1798169766&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=1619" alt="The insane progress of AI" title="The insane progress of AI">
+        </picture>
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td valign="top">
+      <a href="https://www.youtube.com/watch?v=oNfugEalCAY" target="_blank">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=oNfugEalCAY&title=OpenAI+reveals+new+details+about+unusual+experiment+involving+AI+%26+other+top+news+stories+%7C+Dec.+24&lang=en&timestamp=1798140966&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=1449">
+          <img src="https://ytcards.demolab.com/?id=oNfugEalCAY&title=OpenAI+reveals+new+details+about+unusual+experiment+involving+AI+%26+other+top+news+stories+%7C+Dec.+24&lang=en&timestamp=1798140966&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=1449" alt="OpenAI reveals new details about unusual experiment involving AI & other top news stories | Dec. 24" title="OpenAI reveals new details about unusual experiment involving AI & other top news stories | Dec. 24">
+        </picture>
+      </a>
+    </td>
+    <td valign="top">
+      <a href="https://www.youtube.com/watch?v=eHoHmcT4Pbo" target="_blank">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=eHoHmcT4Pbo&title=Artificially+created+intelligence+speaks+-+12%2F24%2F2026%EF%BF%BC&lang=en&timestamp=1798140966&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=799">
+          <img src="https://ytcards.demolab.com/?id=eHoHmcT4Pbo&title=Artificially+created+intelligence+speaks+-+12%2F24%2F2026%EF%BF%BC&lang=en&timestamp=1798140966&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=799" alt="Artificially created intelligence speaks - 12/24/2026￼" title="Artificially created intelligence speaks - 12/24/2026￼">
+        </picture>
+      </a>
+    </td>
+    <td valign="top">
+      <a href="https://www.youtube.com/watch?v=ml3L5X0tMto" target="_blank">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=ml3L5X0tMto&title=2nd+INTERNATIONAL+WORKSHOP+ON+ARTIFICIAL+INTELLIGENCE+%28AI%29+2026+%F0%9F%8C%8D&lang=en&timestamp=1798216566&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=7016">
+          <img src="https://ytcards.demolab.com/?id=ml3L5X0tMto&title=2nd+INTERNATIONAL+WORKSHOP+ON+ARTIFICIAL+INTELLIGENCE+%28AI%29+2026+%F0%9F%8C%8D&lang=en&timestamp=1798216566&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=7016" alt="2nd INTERNATIONAL WORKSHOP ON ARTIFICIAL INTELLIGENCE (AI) 2026 🌍" title="2nd INTERNATIONAL WORKSHOP ON ARTIFICIAL INTELLIGENCE (AI) 2026 🌍">
         </picture>
       </a>
     </td>
