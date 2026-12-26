@@ -745,56 +745,57 @@
 
 
 
+
 <!-- BEGIN VID -->
 <table align="center">
   <tr>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=NcjogL087yU" target="_blank">
+      <a href="https://www.youtube.com/watch?v=AsiIya5HanU" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=NcjogL087yU&title=AI+in+2027%3A+faster+than+anyone+expects+%7C+The+Economist&lang=en&timestamp=1798155866&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=599">
-          <img src="https://ytcards.demolab.com/?id=NcjogL087yU&title=AI+in+2027%3A+faster+than+anyone+expects+%7C+The+Economist&lang=en&timestamp=1798155866&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=599" alt="AI in 2027: faster than anyone expects | The Economist" title="AI in 2027: faster than anyone expects | The Economist">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=AsiIya5HanU&title=What+to+expect+from+AI+in+2027&lang=en&timestamp=1798246472&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=1607">
+          <img src="https://ytcards.demolab.com/?id=AsiIya5HanU&title=What+to+expect+from+AI+in+2027&lang=en&timestamp=1798246472&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=1607" alt="What to expect from AI in 2027" title="What to expect from AI in 2027">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=2cnRWICigak" target="_blank">
+      <a href="https://www.youtube.com/watch?v=UO-52B0O-hk" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=2cnRWICigak&title=%27DOOMSDAY+SCENARIO%27%3A+Asra+Nomani+on+artificial+intelligence+cyberattacks&lang=en&timestamp=1798155866&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=232">
-          <img src="https://ytcards.demolab.com/?id=2cnRWICigak&title=%27DOOMSDAY+SCENARIO%27%3A+Asra+Nomani+on+artificial+intelligence+cyberattacks&lang=en&timestamp=1798155866&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=232" alt="'DOOMSDAY SCENARIO': Asra Nomani on artificial intelligence cyberattacks" title="'DOOMSDAY SCENARIO': Asra Nomani on artificial intelligence cyberattacks">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=UO-52B0O-hk&title=Pope+Leo+XIV+is+sounding+the+alarm+on+artificial+intelligence+risks+during+his+Christmas+address+Urb&lang=en&timestamp=1798258952&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=44">
+          <img src="https://ytcards.demolab.com/?id=UO-52B0O-hk&title=Pope+Leo+XIV+is+sounding+the+alarm+on+artificial+intelligence+risks+during+his+Christmas+address+Urb&lang=en&timestamp=1798258952&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=44" alt="Pope Leo XIV is sounding the alarm on artificial intelligence risks during his Christmas address Urb" title="Pope Leo XIV is sounding the alarm on artificial intelligence risks during his Christmas address Urb">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=1aiFYHiADNo" target="_blank">
+      <a href="https://www.youtube.com/watch?v=iktWI2XlXcQ" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=1aiFYHiADNo&title=OpenAI+boss+makes+urgent+call+for+action+on+advanced+AI+%7C+Simon+Marks&lang=en&timestamp=1798155866&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=453">
-          <img src="https://ytcards.demolab.com/?id=1aiFYHiADNo&title=OpenAI+boss+makes+urgent+call+for+action+on+advanced+AI+%7C+Simon+Marks&lang=en&timestamp=1798155866&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=453" alt="OpenAI boss makes urgent call for action on advanced AI | Simon Marks" title="OpenAI boss makes urgent call for action on advanced AI | Simon Marks">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=iktWI2XlXcQ&title=AI+in+2026%3A+a+retrospective+on+digital+disruptions+and+development&lang=en&timestamp=1798221272&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=179">
+          <img src="https://ytcards.demolab.com/?id=iktWI2XlXcQ&title=AI+in+2026%3A+a+retrospective+on+digital+disruptions+and+development&lang=en&timestamp=1798221272&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=179" alt="AI in 2026: a retrospective on digital disruptions and development" title="AI in 2026: a retrospective on digital disruptions and development">
         </picture>
       </a>
     </td>
   </tr>
   <tr>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=HZSI0NxhhFY" target="_blank">
+      <a href="https://www.youtube.com/watch?v=Lu9BDYBUQrk" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=HZSI0NxhhFY&title=Humans+aren%27t+out+of+the+loop+yet%3A+4+AI+predictions+for+2027&lang=en&timestamp=1798191866&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=2357">
-          <img src="https://ytcards.demolab.com/?id=HZSI0NxhhFY&title=Humans+aren%27t+out+of+the+loop+yet%3A+4+AI+predictions+for+2027&lang=en&timestamp=1798191866&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=2357" alt="Humans aren't out of the loop yet: 4 AI predictions for 2027" title="Humans aren't out of the loop yet: 4 AI predictions for 2027">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=Lu9BDYBUQrk&title=2027+Will+Be+Brutal.+You+Need+To+Be+Ready%21&lang=en&timestamp=1798221272&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=1452">
+          <img src="https://ytcards.demolab.com/?id=Lu9BDYBUQrk&title=2027+Will+Be+Brutal.+You+Need+To+Be+Ready%21&lang=en&timestamp=1798221272&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=1452" alt="2027 Will Be Brutal. You Need To Be Ready!" title="2027 Will Be Brutal. You Need To Be Ready!">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=bCbN_lYxhhc" target="_blank">
+      <a href="https://www.youtube.com/watch?v=ssV4K7wIlk4" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=bCbN_lYxhhc&title=OpenAI+doesn%E2%80%99t+look+like+the+future+of+AI+anymore+%7C+Will+Guyatt&lang=en&timestamp=1798155866&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=1292">
-          <img src="https://ytcards.demolab.com/?id=bCbN_lYxhhc&title=OpenAI+doesn%E2%80%99t+look+like+the+future+of+AI+anymore+%7C+Will+Guyatt&lang=en&timestamp=1798155866&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=1292" alt="OpenAI doesn’t look like the future of AI anymore | Will Guyatt" title="OpenAI doesn’t look like the future of AI anymore | Will Guyatt">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=ssV4K7wIlk4&title=LBC+reaction%3A+The+King+warns+AI+could+%E2%80%98eclipse+the+light+of+humanity%E2%80%99&lang=en&timestamp=1798217672&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=1751">
+          <img src="https://ytcards.demolab.com/?id=ssV4K7wIlk4&title=LBC+reaction%3A+The+King+warns+AI+could+%E2%80%98eclipse+the+light+of+humanity%E2%80%99&lang=en&timestamp=1798217672&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=1751" alt="LBC reaction: The King warns AI could ‘eclipse the light of humanity’" title="LBC reaction: The King warns AI could ‘eclipse the light of humanity’">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=gNyceR67wOg" target="_blank">
+      <a href="https://www.youtube.com/watch?v=SxHFIvZ_0VU" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=gNyceR67wOg&title=How+Deeply+Human+Is+Language%3F+%E2%80%94+Yosef+Grodzinsky&lang=en&timestamp=1798155866&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=4825">
-          <img src="https://ytcards.demolab.com/?id=gNyceR67wOg&title=How+Deeply+Human+Is+Language%3F+%E2%80%94+Yosef+Grodzinsky&lang=en&timestamp=1798155866&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=4825" alt="How Deeply Human Is Language? — Yosef Grodzinsky" title="How Deeply Human Is Language? — Yosef Grodzinsky">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=SxHFIvZ_0VU&title=AI+Anxiety+or+Layoff+Fears%3FJapan%27s+Name+For+World%27s+Artificial+Intelligence+Slop+%7C+Firstpost+America&lang=en&timestamp=1798217672&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=348">
+          <img src="https://ytcards.demolab.com/?id=SxHFIvZ_0VU&title=AI+Anxiety+or+Layoff+Fears%3FJapan%27s+Name+For+World%27s+Artificial+Intelligence+Slop+%7C+Firstpost+America&lang=en&timestamp=1798217672&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=348" alt="AI Anxiety or Layoff Fears?Japan's Name For World's Artificial Intelligence Slop | Firstpost America" title="AI Anxiety or Layoff Fears?Japan's Name For World's Artificial Intelligence Slop | Firstpost America">
         </picture>
       </a>
     </td>
