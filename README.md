@@ -750,56 +750,57 @@
 
 
 
+
 <!-- BEGIN VID -->
 <table align="center">
   <tr>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=IGtJ_O40qXY" target="_blank">
+      <a href="https://www.youtube.com/watch?v=V90CcCTt3E4" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=IGtJ_O40qXY&title=The+Best+AI+Is+Being+Kept+From+You+Says+Eric+Weinstein&lang=en&timestamp=1798316760&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=2330">
-          <img src="https://ytcards.demolab.com/?id=IGtJ_O40qXY&title=The+Best+AI+Is+Being+Kept+From+You+Says+Eric+Weinstein&lang=en&timestamp=1798316760&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=2330" alt="The Best AI Is Being Kept From You Says Eric Weinstein" title="The Best AI Is Being Kept From You Says Eric Weinstein">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=V90CcCTt3E4&title=WARNING+as+ATTACK+Will+Happen+in+Just+6+Months&lang=en&timestamp=1798393234&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=625">
+          <img src="https://ytcards.demolab.com/?id=V90CcCTt3E4&title=WARNING+as+ATTACK+Will+Happen+in+Just+6+Months&lang=en&timestamp=1798393234&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=625" alt="WARNING as ATTACK Will Happen in Just 6 Months" title="WARNING as ATTACK Will Happen in Just 6 Months">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=QHnCyfTEmV4" target="_blank">
+      <a href="https://www.youtube.com/watch?v=zylnSrcHwWo" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=QHnCyfTEmV4&title=AI+reports+from+2026+%7C+60+Minutes+Full+Episodes&lang=en&timestamp=1798316760&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=6408">
-          <img src="https://ytcards.demolab.com/?id=QHnCyfTEmV4&title=AI+reports+from+2026+%7C+60+Minutes+Full+Episodes&lang=en&timestamp=1798316760&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=6408" alt="AI reports from 2026 | 60 Minutes Full Episodes" title="AI reports from 2026 | 60 Minutes Full Episodes">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=zylnSrcHwWo&title=Cuneflow+AI+Note+-+AI+eMeeting+Organizer+With+Issues&lang=en&timestamp=1798364434&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=3422">
+          <img src="https://ytcards.demolab.com/?id=zylnSrcHwWo&title=Cuneflow+AI+Note+-+AI+eMeeting+Organizer+With+Issues&lang=en&timestamp=1798364434&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=3422" alt="Cuneflow AI Note - AI eMeeting Organizer With Issues" title="Cuneflow AI Note - AI eMeeting Organizer With Issues">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=8Wbm0avdtic" target="_blank">
+      <a href="https://www.youtube.com/watch?v=QJV6nkx6uWs" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=8Wbm0avdtic&title=Artificial+Intelligence+Must+Die.&lang=en&timestamp=1798316760&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=1639">
-          <img src="https://ytcards.demolab.com/?id=8Wbm0avdtic&title=Artificial+Intelligence+Must+Die.&lang=en&timestamp=1798316760&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=1639" alt="Artificial Intelligence Must Die." title="Artificial Intelligence Must Die.">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=QJV6nkx6uWs&title=GPU+Shortage+Coming%3F+AI+Getting+Scary%2C+RTX+3070+Ti+is+Back%2C+750Hz+OLED%2C+Arc+B580+Boost+%7C+PTU+Ep.+11&lang=en&timestamp=1798360834&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=1077">
+          <img src="https://ytcards.demolab.com/?id=QJV6nkx6uWs&title=GPU+Shortage+Coming%3F+AI+Getting+Scary%2C+RTX+3070+Ti+is+Back%2C+750Hz+OLED%2C+Arc+B580+Boost+%7C+PTU+Ep.+11&lang=en&timestamp=1798360834&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=1077" alt="GPU Shortage Coming? AI Getting Scary, RTX 3070 Ti is Back, 750Hz OLED, Arc B580 Boost | PTU Ep. 11" title="GPU Shortage Coming? AI Getting Scary, RTX 3070 Ti is Back, 750Hz OLED, Arc B580 Boost | PTU Ep. 11">
         </picture>
       </a>
     </td>
   </tr>
   <tr>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=N2xLK22bAhs" target="_blank">
+      <a href="https://www.youtube.com/watch?v=aeQLM6fEpG4" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=N2xLK22bAhs&title=What+Exactly+Is+Artificial+Intelligence%3F+And+How+Does+It+Really+Work%3F&lang=en&timestamp=1798323960&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=499">
-          <img src="https://ytcards.demolab.com/?id=N2xLK22bAhs&title=What+Exactly+Is+Artificial+Intelligence%3F+And+How+Does+It+Really+Work%3F&lang=en&timestamp=1798323960&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=499" alt="What Exactly Is Artificial Intelligence? And How Does It Really Work?" title="What Exactly Is Artificial Intelligence? And How Does It Really Work?">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=aeQLM6fEpG4&title=Royal+commission+into+artificial+intelligence+underway&lang=en&timestamp=1798375234&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=267">
+          <img src="https://ytcards.demolab.com/?id=aeQLM6fEpG4&title=Royal+commission+into+artificial+intelligence+underway&lang=en&timestamp=1798375234&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=267" alt="Royal commission into artificial intelligence underway" title="Royal commission into artificial intelligence underway">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=snNN0h6enT8" target="_blank">
+      <a href="https://www.youtube.com/watch?v=kwMrsNN25uM" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=snNN0h6enT8&title=OpenAI+reveals+astonishing+new+AI+technology+coming+in+2027&lang=en&timestamp=1798320360&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=356">
-          <img src="https://ytcards.demolab.com/?id=snNN0h6enT8&title=OpenAI+reveals+astonishing+new+AI+technology+coming+in+2027&lang=en&timestamp=1798320360&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=356" alt="OpenAI reveals astonishing new AI technology coming in 2027" title="OpenAI reveals astonishing new AI technology coming in 2027">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=kwMrsNN25uM&title=Why+ChatGpt+Is+Getting+Absolutely+Fu%2A%2Aed+by+Claude&lang=en&timestamp=1798386034&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=1007">
+          <img src="https://ytcards.demolab.com/?id=kwMrsNN25uM&title=Why+ChatGpt+Is+Getting+Absolutely+Fu%2A%2Aed+by+Claude&lang=en&timestamp=1798386034&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=1007" alt="Why ChatGpt Is Getting Absolutely Fu**ed by Claude" title="Why ChatGpt Is Getting Absolutely Fu**ed by Claude">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=sKakSRGdYHs" target="_blank">
+      <a href="https://www.youtube.com/watch?v=rOWAvbzMKL8" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=sKakSRGdYHs&title=Pope+Leo+warns+about+artificial+intelligence+in+Christmas+message&lang=en&timestamp=1798316760&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=46">
-          <img src="https://ytcards.demolab.com/?id=sKakSRGdYHs&title=Pope+Leo+warns+about+artificial+intelligence+in+Christmas+message&lang=en&timestamp=1798316760&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=46" alt="Pope Leo warns about artificial intelligence in Christmas message" title="Pope Leo warns about artificial intelligence in Christmas message">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=rOWAvbzMKL8&title=OpenAI+CEO%27s+MASSIVE+%27Doomsday%27+Compound+EXPOSED&lang=en&timestamp=1798400434&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=979">
+          <img src="https://ytcards.demolab.com/?id=rOWAvbzMKL8&title=OpenAI+CEO%27s+MASSIVE+%27Doomsday%27+Compound+EXPOSED&lang=en&timestamp=1798400434&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=979" alt="OpenAI CEO's MASSIVE 'Doomsday' Compound EXPOSED" title="OpenAI CEO's MASSIVE 'Doomsday' Compound EXPOSED">
         </picture>
       </a>
     </td>
