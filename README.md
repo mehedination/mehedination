@@ -751,56 +751,57 @@
 
 
 
+
 <!-- BEGIN VID -->
 <table align="center">
   <tr>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=V90CcCTt3E4" target="_blank">
+      <a href="https://www.youtube.com/watch?v=8VaxRMgN2EM" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=V90CcCTt3E4&title=WARNING+as+ATTACK+Will+Happen+in+Just+6+Months&lang=en&timestamp=1798393234&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=625">
-          <img src="https://ytcards.demolab.com/?id=V90CcCTt3E4&title=WARNING+as+ATTACK+Will+Happen+in+Just+6+Months&lang=en&timestamp=1798393234&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=625" alt="WARNING as ATTACK Will Happen in Just 6 Months" title="WARNING as ATTACK Will Happen in Just 6 Months">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=8VaxRMgN2EM&title=%E2%80%98We+can+create+beings+that+aren%27t+the+results+of+evolution%E2%80%99%3A+Hinton+on+AI&lang=en&timestamp=1798396843&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=648">
+          <img src="https://ytcards.demolab.com/?id=8VaxRMgN2EM&title=%E2%80%98We+can+create+beings+that+aren%27t+the+results+of+evolution%E2%80%99%3A+Hinton+on+AI&lang=en&timestamp=1798396843&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=648" alt="‘We can create beings that aren't the results of evolution’: Hinton on AI" title="‘We can create beings that aren't the results of evolution’: Hinton on AI">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=zylnSrcHwWo" target="_blank">
+      <a href="https://www.youtube.com/watch?v=PwEQuQYn0ZY" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=zylnSrcHwWo&title=Cuneflow+AI+Note+-+AI+eMeeting+Organizer+With+Issues&lang=en&timestamp=1798364434&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=3422">
-          <img src="https://ytcards.demolab.com/?id=zylnSrcHwWo&title=Cuneflow+AI+Note+-+AI+eMeeting+Organizer+With+Issues&lang=en&timestamp=1798364434&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=3422" alt="Cuneflow AI Note - AI eMeeting Organizer With Issues" title="Cuneflow AI Note - AI eMeeting Organizer With Issues">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=PwEQuQYn0ZY&title=Is+the+AI+race+a+Prisoner%E2%80%99s+Dilemma%3F&lang=en&timestamp=1798404043&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=448">
+          <img src="https://ytcards.demolab.com/?id=PwEQuQYn0ZY&title=Is+the+AI+race+a+Prisoner%E2%80%99s+Dilemma%3F&lang=en&timestamp=1798404043&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=448" alt="Is the AI race a Prisoner’s Dilemma?" title="Is the AI race a Prisoner’s Dilemma?">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=QJV6nkx6uWs" target="_blank">
+      <a href="https://www.youtube.com/watch?v=JB5VULMRP5I" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=QJV6nkx6uWs&title=GPU+Shortage+Coming%3F+AI+Getting+Scary%2C+RTX+3070+Ti+is+Back%2C+750Hz+OLED%2C+Arc+B580+Boost+%7C+PTU+Ep.+11&lang=en&timestamp=1798360834&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=1077">
-          <img src="https://ytcards.demolab.com/?id=QJV6nkx6uWs&title=GPU+Shortage+Coming%3F+AI+Getting+Scary%2C+RTX+3070+Ti+is+Back%2C+750Hz+OLED%2C+Arc+B580+Boost+%7C+PTU+Ep.+11&lang=en&timestamp=1798360834&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=1077" alt="GPU Shortage Coming? AI Getting Scary, RTX 3070 Ti is Back, 750Hz OLED, Arc B580 Boost | PTU Ep. 11" title="GPU Shortage Coming? AI Getting Scary, RTX 3070 Ti is Back, 750Hz OLED, Arc B580 Boost | PTU Ep. 11">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=JB5VULMRP5I&title=This+Week+with+George+Stephanopoulos+Full+Broadcast+-+Sunday%2C+December+27%2C+2026&lang=en&timestamp=1798400443&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=2826">
+          <img src="https://ytcards.demolab.com/?id=JB5VULMRP5I&title=This+Week+with+George+Stephanopoulos+Full+Broadcast+-+Sunday%2C+December+27%2C+2026&lang=en&timestamp=1798400443&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=2826" alt="This Week with George Stephanopoulos Full Broadcast - Sunday, December 27, 2026" title="This Week with George Stephanopoulos Full Broadcast - Sunday, December 27, 2026">
         </picture>
       </a>
     </td>
   </tr>
   <tr>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=aeQLM6fEpG4" target="_blank">
+      <a href="https://www.youtube.com/watch?v=UMSb_Ent454" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=aeQLM6fEpG4&title=Royal+commission+into+artificial+intelligence+underway&lang=en&timestamp=1798375234&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=267">
-          <img src="https://ytcards.demolab.com/?id=aeQLM6fEpG4&title=Royal+commission+into+artificial+intelligence+underway&lang=en&timestamp=1798375234&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=267" alt="Royal commission into artificial intelligence underway" title="Royal commission into artificial intelligence underway">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=UMSb_Ent454&title=Why+AI+Safety+Requires+More+Than+Behavioral+Testing+%7C+Nick+Bostrom&lang=en&timestamp=1798396843&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=1641">
+          <img src="https://ytcards.demolab.com/?id=UMSb_Ent454&title=Why+AI+Safety+Requires+More+Than+Behavioral+Testing+%7C+Nick+Bostrom&lang=en&timestamp=1798396843&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=1641" alt="Why AI Safety Requires More Than Behavioral Testing | Nick Bostrom" title="Why AI Safety Requires More Than Behavioral Testing | Nick Bostrom">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=kwMrsNN25uM" target="_blank">
+      <a href="https://www.youtube.com/watch?v=eRaa9M2IstI" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=kwMrsNN25uM&title=Why+ChatGpt+Is+Getting+Absolutely+Fu%2A%2Aed+by+Claude&lang=en&timestamp=1798386034&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=1007">
-          <img src="https://ytcards.demolab.com/?id=kwMrsNN25uM&title=Why+ChatGpt+Is+Getting+Absolutely+Fu%2A%2Aed+by+Claude&lang=en&timestamp=1798386034&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=1007" alt="Why ChatGpt Is Getting Absolutely Fu**ed by Claude" title="Why ChatGpt Is Getting Absolutely Fu**ed by Claude">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=eRaa9M2IstI&title=Why+Is+Sam+Altman+Preparing+for+Doomsday%3F+%7C+AI+Apocalypse+%7C+OpenAI&lang=en&timestamp=1798450843&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=294">
+          <img src="https://ytcards.demolab.com/?id=eRaa9M2IstI&title=Why+Is+Sam+Altman+Preparing+for+Doomsday%3F+%7C+AI+Apocalypse+%7C+OpenAI&lang=en&timestamp=1798450843&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=294" alt="Why Is Sam Altman Preparing for Doomsday? | AI Apocalypse | OpenAI" title="Why Is Sam Altman Preparing for Doomsday? | AI Apocalypse | OpenAI">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=rOWAvbzMKL8" target="_blank">
+      <a href="https://www.youtube.com/watch?v=AyG9y95ZJpk" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=rOWAvbzMKL8&title=OpenAI+CEO%27s+MASSIVE+%27Doomsday%27+Compound+EXPOSED&lang=en&timestamp=1798400434&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=979">
-          <img src="https://ytcards.demolab.com/?id=rOWAvbzMKL8&title=OpenAI+CEO%27s+MASSIVE+%27Doomsday%27+Compound+EXPOSED&lang=en&timestamp=1798400434&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=979" alt="OpenAI CEO's MASSIVE 'Doomsday' Compound EXPOSED" title="OpenAI CEO's MASSIVE 'Doomsday' Compound EXPOSED">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=AyG9y95ZJpk&title=If+humans+lose+control+of+AI%2C+%E2%80%98the+results+could+be+cataclysmic%E2%80%99%3A+Sanders&lang=en&timestamp=1798396843&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=428">
+          <img src="https://ytcards.demolab.com/?id=AyG9y95ZJpk&title=If+humans+lose+control+of+AI%2C+%E2%80%98the+results+could+be+cataclysmic%E2%80%99%3A+Sanders&lang=en&timestamp=1798396843&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=428" alt="If humans lose control of AI, ‘the results could be cataclysmic’: Sanders" title="If humans lose control of AI, ‘the results could be cataclysmic’: Sanders">
         </picture>
       </a>
     </td>
