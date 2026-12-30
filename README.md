@@ -757,56 +757,57 @@
 
 
 
+
 <!-- BEGIN VID -->
 <table align="center">
   <tr>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=PU8ylean7vM" target="_blank">
-        <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=PU8ylean7vM&title=AI+SHOCKED+The+World+This+Year...+40+Biggest+Moments+Of+2026&lang=en&timestamp=1798595408&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=3770">
-          <img src="https://ytcards.demolab.com/?id=PU8ylean7vM&title=AI+SHOCKED+The+World+This+Year...+40+Biggest+Moments+Of+2026&lang=en&timestamp=1798595408&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=3770" alt="AI SHOCKED The World This Year... 40 Biggest Moments Of 2026" title="AI SHOCKED The World This Year... 40 Biggest Moments Of 2026">
-        </picture>
-      </a>
-    </td>
-    <td valign="top">
       <a href="https://www.youtube.com/watch?v=lWG8zCMhNQU" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=lWG8zCMhNQU&title=Microsoft%27s+AI+Chief+Warns+AI+Could+Outsmart+Every+Human+By+End+Of+2027&lang=en&timestamp=1798635008&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=200">
-          <img src="https://ytcards.demolab.com/?id=lWG8zCMhNQU&title=Microsoft%27s+AI+Chief+Warns+AI+Could+Outsmart+Every+Human+By+End+Of+2027&lang=en&timestamp=1798635008&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=200" alt="Microsoft's AI Chief Warns AI Could Outsmart Every Human By End Of 2027" title="Microsoft's AI Chief Warns AI Could Outsmart Every Human By End Of 2027">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=lWG8zCMhNQU&title=Microsoft%27s+AI+Chief+Warns+AI+Could+Outsmart+Every+Human+By+End+Of+2027&lang=en&timestamp=1798635090&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=200">
+          <img src="https://ytcards.demolab.com/?id=lWG8zCMhNQU&title=Microsoft%27s+AI+Chief+Warns+AI+Could+Outsmart+Every+Human+By+End+Of+2027&lang=en&timestamp=1798635090&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=200" alt="Microsoft's AI Chief Warns AI Could Outsmart Every Human By End Of 2027" title="Microsoft's AI Chief Warns AI Could Outsmart Every Human By End Of 2027">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=yUDw7Og3DRU" target="_blank">
+      <a href="https://www.youtube.com/watch?v=PU8ylean7vM" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=yUDw7Og3DRU&title=AI+Was+Supposed+to+Make+Our+Lives+Easier&lang=en&timestamp=1798559408&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=652">
-          <img src="https://ytcards.demolab.com/?id=yUDw7Og3DRU&title=AI+Was+Supposed+to+Make+Our+Lives+Easier&lang=en&timestamp=1798559408&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=652" alt="AI Was Supposed to Make Our Lives Easier" title="AI Was Supposed to Make Our Lives Easier">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=PU8ylean7vM&title=AI+SHOCKED+The+World+This+Year...+40+Biggest+Moments+Of+2026&lang=en&timestamp=1798595490&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=3770">
+          <img src="https://ytcards.demolab.com/?id=PU8ylean7vM&title=AI+SHOCKED+The+World+This+Year...+40+Biggest+Moments+Of+2026&lang=en&timestamp=1798595490&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=3770" alt="AI SHOCKED The World This Year... 40 Biggest Moments Of 2026" title="AI SHOCKED The World This Year... 40 Biggest Moments Of 2026">
+        </picture>
+      </a>
+    </td>
+    <td valign="top">
+      <a href="https://www.youtube.com/watch?v=N52YUbTi6JY" target="_blank">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=N52YUbTi6JY&title=%E2%80%98This+is+the+new+normal%E2%80%99%3A+AI+expert+on+increasing+cyberattacks&lang=en&timestamp=1798581090&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=675">
+          <img src="https://ytcards.demolab.com/?id=N52YUbTi6JY&title=%E2%80%98This+is+the+new+normal%E2%80%99%3A+AI+expert+on+increasing+cyberattacks&lang=en&timestamp=1798581090&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=675" alt="‘This is the new normal’: AI expert on increasing cyberattacks" title="‘This is the new normal’: AI expert on increasing cyberattacks">
         </picture>
       </a>
     </td>
   </tr>
   <tr>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=m_gk3_2IJYU" target="_blank">
-        <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=m_gk3_2IJYU&title=Launching+Our+Ai+Robot+Before+Elon&lang=en&timestamp=1798577408&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=156">
-          <img src="https://ytcards.demolab.com/?id=m_gk3_2IJYU&title=Launching+Our+Ai+Robot+Before+Elon&lang=en&timestamp=1798577408&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=156" alt="Launching Our Ai Robot Before Elon" title="Launching Our Ai Robot Before Elon">
-        </picture>
-      </a>
-    </td>
-    <td valign="top">
-      <a href="https://www.youtube.com/watch?v=sD68RE2Bwl4" target="_blank">
-        <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=sD68RE2Bwl4&title=%E2%80%9C2027+COULD+BE+A+YEAR+IN+WHICH+AI+TRIES+TO+TAKE+OVER%21%E2%80%9D+%E2%80%93+Godfather+of+AI+Warns&lang=en&timestamp=1798570208&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=673">
-          <img src="https://ytcards.demolab.com/?id=sD68RE2Bwl4&title=%E2%80%9C2027+COULD+BE+A+YEAR+IN+WHICH+AI+TRIES+TO+TAKE+OVER%21%E2%80%9D+%E2%80%93+Godfather+of+AI+Warns&lang=en&timestamp=1798570208&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=673" alt="“2027 COULD BE A YEAR IN WHICH AI TRIES TO TAKE OVER!” – Godfather of AI Warns" title="“2027 COULD BE A YEAR IN WHICH AI TRIES TO TAKE OVER!” – Godfather of AI Warns">
-        </picture>
-      </a>
-    </td>
-    <td valign="top">
       <a href="https://www.youtube.com/watch?v=VDQ8BYJCIfk" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=VDQ8BYJCIfk&title=Microsoft+AI+CEO+Predicts+AI+Could+Surpass+Human+Intelligence+By+2027%3A+What+Lies+Ahead%3F&lang=en&timestamp=1798635008&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=568">
-          <img src="https://ytcards.demolab.com/?id=VDQ8BYJCIfk&title=Microsoft+AI+CEO+Predicts+AI+Could+Surpass+Human+Intelligence+By+2027%3A+What+Lies+Ahead%3F&lang=en&timestamp=1798635008&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=568" alt="Microsoft AI CEO Predicts AI Could Surpass Human Intelligence By 2027: What Lies Ahead?" title="Microsoft AI CEO Predicts AI Could Surpass Human Intelligence By 2027: What Lies Ahead?">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=VDQ8BYJCIfk&title=Microsoft+AI+CEO+Predicts+AI+Could+Surpass+Human+Intelligence+By+2027%3A+What+Lies+Ahead%3F&lang=en&timestamp=1798635090&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=568">
+          <img src="https://ytcards.demolab.com/?id=VDQ8BYJCIfk&title=Microsoft+AI+CEO+Predicts+AI+Could+Surpass+Human+Intelligence+By+2027%3A+What+Lies+Ahead%3F&lang=en&timestamp=1798635090&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=568" alt="Microsoft AI CEO Predicts AI Could Surpass Human Intelligence By 2027: What Lies Ahead?" title="Microsoft AI CEO Predicts AI Could Surpass Human Intelligence By 2027: What Lies Ahead?">
+        </picture>
+      </a>
+    </td>
+    <td valign="top">
+      <a href="https://www.youtube.com/watch?v=yUDw7Og3DRU" target="_blank">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=yUDw7Og3DRU&title=AI+Was+Supposed+to+Make+Our+Lives+Easier&lang=en&timestamp=1798581090&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=652">
+          <img src="https://ytcards.demolab.com/?id=yUDw7Og3DRU&title=AI+Was+Supposed+to+Make+Our+Lives+Easier&lang=en&timestamp=1798581090&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=652" alt="AI Was Supposed to Make Our Lives Easier" title="AI Was Supposed to Make Our Lives Easier">
+        </picture>
+      </a>
+    </td>
+    <td valign="top">
+      <a href="https://www.youtube.com/watch?v=dYzvXaHegIQ" target="_blank">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=dYzvXaHegIQ&title=What+Neil+deGrasse+Tyson+Thinks+AI+Can%27t+Do+%7C+Sam+Harris&lang=en&timestamp=1798581090&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=869">
+          <img src="https://ytcards.demolab.com/?id=dYzvXaHegIQ&title=What+Neil+deGrasse+Tyson+Thinks+AI+Can%27t+Do+%7C+Sam+Harris&lang=en&timestamp=1798581090&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=869" alt="What Neil deGrasse Tyson Thinks AI Can't Do | Sam Harris" title="What Neil deGrasse Tyson Thinks AI Can't Do | Sam Harris">
         </picture>
       </a>
     </td>
