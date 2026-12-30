@@ -755,56 +755,57 @@
 
 
 
+
 <!-- BEGIN VID -->
 <table align="center">
   <tr>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=nQ9qt7BSNz4" target="_blank">
+      <a href="https://www.youtube.com/watch?v=PU8ylean7vM" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=nQ9qt7BSNz4&title=AI+is+Lumpy+and+It%27s+Scaring+People&lang=en&timestamp=1798546246&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=696">
-          <img src="https://ytcards.demolab.com/?id=nQ9qt7BSNz4&title=AI+is+Lumpy+and+It%27s+Scaring+People&lang=en&timestamp=1798546246&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=696" alt="AI is Lumpy and It's Scaring People" title="AI is Lumpy and It's Scaring People">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=PU8ylean7vM&title=AI+SHOCKED+The+World+This+Year...+40+Biggest+Moments+Of+2026&lang=en&timestamp=1798594830&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=3770">
+          <img src="https://ytcards.demolab.com/?id=PU8ylean7vM&title=AI+SHOCKED+The+World+This+Year...+40+Biggest+Moments+Of+2026&lang=en&timestamp=1798594830&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=3770" alt="AI SHOCKED The World This Year... 40 Biggest Moments Of 2026" title="AI SHOCKED The World This Year... 40 Biggest Moments Of 2026">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=Z3rvGt5TVTM" target="_blank">
+      <a href="https://www.youtube.com/watch?v=GA_4colbNWo" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=Z3rvGt5TVTM&title=AI+APIs+vs.+Self+Hosted+AI%3A+Which+Should+You+Use%3F&lang=en&timestamp=1798546246&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=275">
-          <img src="https://ytcards.demolab.com/?id=Z3rvGt5TVTM&title=AI+APIs+vs.+Self+Hosted+AI%3A+Which+Should+You+Use%3F&lang=en&timestamp=1798546246&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=275" alt="AI APIs vs. Self Hosted AI: Which Should You Use?" title="AI APIs vs. Self Hosted AI: Which Should You Use?">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=GA_4colbNWo&title=Jamie+Raskin+Asks+Experts%3A+What+Is+The+Difference+Between+Open+Source+And+Open+Weight+AI+Models%3F&lang=en&timestamp=1798555230&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=309">
+          <img src="https://ytcards.demolab.com/?id=GA_4colbNWo&title=Jamie+Raskin+Asks+Experts%3A+What+Is+The+Difference+Between+Open+Source+And+Open+Weight+AI+Models%3F&lang=en&timestamp=1798555230&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=309" alt="Jamie Raskin Asks Experts: What Is The Difference Between Open Source And Open Weight AI Models?" title="Jamie Raskin Asks Experts: What Is The Difference Between Open Source And Open Weight AI Models?">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=u3TQ3q_olxg" target="_blank">
+      <a href="https://www.youtube.com/watch?v=yUDw7Og3DRU" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=u3TQ3q_olxg&title=Tech+Decoded%3A+Artificial+Intelligence&lang=en&timestamp=1798567846&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=355">
-          <img src="https://ytcards.demolab.com/?id=u3TQ3q_olxg&title=Tech+Decoded%3A+Artificial+Intelligence&lang=en&timestamp=1798567846&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=355" alt="Tech Decoded: Artificial Intelligence" title="Tech Decoded: Artificial Intelligence">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=yUDw7Og3DRU&title=The+AI+Productivity+Scam&lang=en&timestamp=1798558830&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=652">
+          <img src="https://ytcards.demolab.com/?id=yUDw7Og3DRU&title=The+AI+Productivity+Scam&lang=en&timestamp=1798558830&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=652" alt="The AI Productivity Scam" title="The AI Productivity Scam">
         </picture>
       </a>
     </td>
   </tr>
   <tr>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=11tW4uLB1XU" target="_blank">
+      <a href="https://www.youtube.com/watch?v=UzRMtFu-AMY" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=11tW4uLB1XU&title=Can+AI+Understand+Pain+Without+Feeling+It%3F+%7C+Joscha+Bach&lang=en&timestamp=1798582246&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=6329">
-          <img src="https://ytcards.demolab.com/?id=11tW4uLB1XU&title=Can+AI+Understand+Pain+Without+Feeling+It%3F+%7C+Joscha+Bach&lang=en&timestamp=1798582246&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=6329" alt="Can AI Understand Pain Without Feeling It? | Joscha Bach" title="Can AI Understand Pain Without Feeling It? | Joscha Bach">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=UzRMtFu-AMY&title=Anthropic+Runs+on+AI%2C+Not+People%3F+Claude+Opus+5.6%2C+India%27s+Own+AI+Plan%2C+Kimi+K3.2+%3A+Tech+News&lang=en&timestamp=1798558830&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=1328">
+          <img src="https://ytcards.demolab.com/?id=UzRMtFu-AMY&title=Anthropic+Runs+on+AI%2C+Not+People%3F+Claude+Opus+5.6%2C+India%27s+Own+AI+Plan%2C+Kimi+K3.2+%3A+Tech+News&lang=en&timestamp=1798558830&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=1328" alt="Anthropic Runs on AI, Not People? Claude Opus 5.6, India's Own AI Plan, Kimi K3.2 : Tech News" title="Anthropic Runs on AI, Not People? Claude Opus 5.6, India's Own AI Plan, Kimi K3.2 : Tech News">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=IE8a7Yqg8yE" target="_blank">
+      <a href="https://www.youtube.com/watch?v=zeiaiG3zZNs" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=IE8a7Yqg8yE&title=What+is+ISO%2FIEC+42001%3F+The+Standard+for+Managing+Artificial+Intelligence+%7C+CertiProf&lang=en&timestamp=1798557046&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=63">
-          <img src="https://ytcards.demolab.com/?id=IE8a7Yqg8yE&title=What+is+ISO%2FIEC+42001%3F+The+Standard+for+Managing+Artificial+Intelligence+%7C+CertiProf&lang=en&timestamp=1798557046&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=63" alt="What is ISO/IEC 42001? The Standard for Managing Artificial Intelligence | CertiProf" title="What is ISO/IEC 42001? The Standard for Managing Artificial Intelligence | CertiProf">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=zeiaiG3zZNs&title=I+Thought+512GB+of+RAM+Was+Enough&lang=en&timestamp=1798573230&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=948">
+          <img src="https://ytcards.demolab.com/?id=zeiaiG3zZNs&title=I+Thought+512GB+of+RAM+Was+Enough&lang=en&timestamp=1798573230&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=948" alt="I Thought 512GB of RAM Was Enough" title="I Thought 512GB of RAM Was Enough">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=YcML0rXTCBE" target="_blank">
+      <a href="https://www.youtube.com/watch?v=2HRGsBdCryM" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=YcML0rXTCBE&title=1.++From+AI+to+Generative+AI+%28GenAI%29+%7C+Evolution+of+Artificial+Intelligence+Explained+%7C+GenAI+Course&lang=en&timestamp=1798560646&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=2504">
-          <img src="https://ytcards.demolab.com/?id=YcML0rXTCBE&title=1.++From+AI+to+Generative+AI+%28GenAI%29+%7C+Evolution+of+Artificial+Intelligence+Explained+%7C+GenAI+Course&lang=en&timestamp=1798560646&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=2504" alt="1.  From AI to Generative AI (GenAI) | Evolution of Artificial Intelligence Explained | GenAI Course" title="1.  From AI to Generative AI (GenAI) | Evolution of Artificial Intelligence Explained | GenAI Course">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=2HRGsBdCryM&title=If+you%27re+a+filmmaker+worried+about+AI%2C+watch+this&lang=en&timestamp=1798551630&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=1222">
+          <img src="https://ytcards.demolab.com/?id=2HRGsBdCryM&title=If+you%27re+a+filmmaker+worried+about+AI%2C+watch+this&lang=en&timestamp=1798551630&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=1222" alt="If you're a filmmaker worried about AI, watch this" title="If you're a filmmaker worried about AI, watch this">
         </picture>
       </a>
     </td>
