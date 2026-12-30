@@ -756,56 +756,57 @@
 
 
 
+
 <!-- BEGIN VID -->
 <table align="center">
   <tr>
     <td valign="top">
       <a href="https://www.youtube.com/watch?v=PU8ylean7vM" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=PU8ylean7vM&title=AI+SHOCKED+The+World+This+Year...+40+Biggest+Moments+Of+2026&lang=en&timestamp=1798594830&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=3770">
-          <img src="https://ytcards.demolab.com/?id=PU8ylean7vM&title=AI+SHOCKED+The+World+This+Year...+40+Biggest+Moments+Of+2026&lang=en&timestamp=1798594830&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=3770" alt="AI SHOCKED The World This Year... 40 Biggest Moments Of 2026" title="AI SHOCKED The World This Year... 40 Biggest Moments Of 2026">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=PU8ylean7vM&title=AI+SHOCKED+The+World+This+Year...+40+Biggest+Moments+Of+2026&lang=en&timestamp=1798595408&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=3770">
+          <img src="https://ytcards.demolab.com/?id=PU8ylean7vM&title=AI+SHOCKED+The+World+This+Year...+40+Biggest+Moments+Of+2026&lang=en&timestamp=1798595408&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=3770" alt="AI SHOCKED The World This Year... 40 Biggest Moments Of 2026" title="AI SHOCKED The World This Year... 40 Biggest Moments Of 2026">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=GA_4colbNWo" target="_blank">
+      <a href="https://www.youtube.com/watch?v=lWG8zCMhNQU" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=GA_4colbNWo&title=Jamie+Raskin+Asks+Experts%3A+What+Is+The+Difference+Between+Open+Source+And+Open+Weight+AI+Models%3F&lang=en&timestamp=1798555230&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=309">
-          <img src="https://ytcards.demolab.com/?id=GA_4colbNWo&title=Jamie+Raskin+Asks+Experts%3A+What+Is+The+Difference+Between+Open+Source+And+Open+Weight+AI+Models%3F&lang=en&timestamp=1798555230&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=309" alt="Jamie Raskin Asks Experts: What Is The Difference Between Open Source And Open Weight AI Models?" title="Jamie Raskin Asks Experts: What Is The Difference Between Open Source And Open Weight AI Models?">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=lWG8zCMhNQU&title=Microsoft%27s+AI+Chief+Warns+AI+Could+Outsmart+Every+Human+By+End+Of+2027&lang=en&timestamp=1798635008&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=200">
+          <img src="https://ytcards.demolab.com/?id=lWG8zCMhNQU&title=Microsoft%27s+AI+Chief+Warns+AI+Could+Outsmart+Every+Human+By+End+Of+2027&lang=en&timestamp=1798635008&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=200" alt="Microsoft's AI Chief Warns AI Could Outsmart Every Human By End Of 2027" title="Microsoft's AI Chief Warns AI Could Outsmart Every Human By End Of 2027">
         </picture>
       </a>
     </td>
     <td valign="top">
       <a href="https://www.youtube.com/watch?v=yUDw7Og3DRU" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=yUDw7Og3DRU&title=The+AI+Productivity+Scam&lang=en&timestamp=1798558830&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=652">
-          <img src="https://ytcards.demolab.com/?id=yUDw7Og3DRU&title=The+AI+Productivity+Scam&lang=en&timestamp=1798558830&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=652" alt="The AI Productivity Scam" title="The AI Productivity Scam">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=yUDw7Og3DRU&title=AI+Was+Supposed+to+Make+Our+Lives+Easier&lang=en&timestamp=1798559408&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=652">
+          <img src="https://ytcards.demolab.com/?id=yUDw7Og3DRU&title=AI+Was+Supposed+to+Make+Our+Lives+Easier&lang=en&timestamp=1798559408&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=652" alt="AI Was Supposed to Make Our Lives Easier" title="AI Was Supposed to Make Our Lives Easier">
         </picture>
       </a>
     </td>
   </tr>
   <tr>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=UzRMtFu-AMY" target="_blank">
+      <a href="https://www.youtube.com/watch?v=m_gk3_2IJYU" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=UzRMtFu-AMY&title=Anthropic+Runs+on+AI%2C+Not+People%3F+Claude+Opus+5.6%2C+India%27s+Own+AI+Plan%2C+Kimi+K3.2+%3A+Tech+News&lang=en&timestamp=1798558830&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=1328">
-          <img src="https://ytcards.demolab.com/?id=UzRMtFu-AMY&title=Anthropic+Runs+on+AI%2C+Not+People%3F+Claude+Opus+5.6%2C+India%27s+Own+AI+Plan%2C+Kimi+K3.2+%3A+Tech+News&lang=en&timestamp=1798558830&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=1328" alt="Anthropic Runs on AI, Not People? Claude Opus 5.6, India's Own AI Plan, Kimi K3.2 : Tech News" title="Anthropic Runs on AI, Not People? Claude Opus 5.6, India's Own AI Plan, Kimi K3.2 : Tech News">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=m_gk3_2IJYU&title=Launching+Our+Ai+Robot+Before+Elon&lang=en&timestamp=1798577408&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=156">
+          <img src="https://ytcards.demolab.com/?id=m_gk3_2IJYU&title=Launching+Our+Ai+Robot+Before+Elon&lang=en&timestamp=1798577408&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=156" alt="Launching Our Ai Robot Before Elon" title="Launching Our Ai Robot Before Elon">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=zeiaiG3zZNs" target="_blank">
+      <a href="https://www.youtube.com/watch?v=sD68RE2Bwl4" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=zeiaiG3zZNs&title=I+Thought+512GB+of+RAM+Was+Enough&lang=en&timestamp=1798573230&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=948">
-          <img src="https://ytcards.demolab.com/?id=zeiaiG3zZNs&title=I+Thought+512GB+of+RAM+Was+Enough&lang=en&timestamp=1798573230&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=948" alt="I Thought 512GB of RAM Was Enough" title="I Thought 512GB of RAM Was Enough">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=sD68RE2Bwl4&title=%E2%80%9C2027+COULD+BE+A+YEAR+IN+WHICH+AI+TRIES+TO+TAKE+OVER%21%E2%80%9D+%E2%80%93+Godfather+of+AI+Warns&lang=en&timestamp=1798570208&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=673">
+          <img src="https://ytcards.demolab.com/?id=sD68RE2Bwl4&title=%E2%80%9C2027+COULD+BE+A+YEAR+IN+WHICH+AI+TRIES+TO+TAKE+OVER%21%E2%80%9D+%E2%80%93+Godfather+of+AI+Warns&lang=en&timestamp=1798570208&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=673" alt="“2027 COULD BE A YEAR IN WHICH AI TRIES TO TAKE OVER!” – Godfather of AI Warns" title="“2027 COULD BE A YEAR IN WHICH AI TRIES TO TAKE OVER!” – Godfather of AI Warns">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=2HRGsBdCryM" target="_blank">
+      <a href="https://www.youtube.com/watch?v=VDQ8BYJCIfk" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=2HRGsBdCryM&title=If+you%27re+a+filmmaker+worried+about+AI%2C+watch+this&lang=en&timestamp=1798551630&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=1222">
-          <img src="https://ytcards.demolab.com/?id=2HRGsBdCryM&title=If+you%27re+a+filmmaker+worried+about+AI%2C+watch+this&lang=en&timestamp=1798551630&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=1222" alt="If you're a filmmaker worried about AI, watch this" title="If you're a filmmaker worried about AI, watch this">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=VDQ8BYJCIfk&title=Microsoft+AI+CEO+Predicts+AI+Could+Surpass+Human+Intelligence+By+2027%3A+What+Lies+Ahead%3F&lang=en&timestamp=1798635008&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=568">
+          <img src="https://ytcards.demolab.com/?id=VDQ8BYJCIfk&title=Microsoft+AI+CEO+Predicts+AI+Could+Surpass+Human+Intelligence+By+2027%3A+What+Lies+Ahead%3F&lang=en&timestamp=1798635008&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=568" alt="Microsoft AI CEO Predicts AI Could Surpass Human Intelligence By 2027: What Lies Ahead?" title="Microsoft AI CEO Predicts AI Could Surpass Human Intelligence By 2027: What Lies Ahead?">
         </picture>
       </a>
     </td>
