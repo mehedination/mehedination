@@ -754,56 +754,57 @@
 
 
 
+
 <!-- BEGIN VID -->
 <table align="center">
   <tr>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=q3MnMQ8ttLY" target="_blank">
+      <a href="https://www.youtube.com/watch?v=nQ9qt7BSNz4" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=q3MnMQ8ttLY&title=AI+was+HARD+Until+I+Learned+these+Fundamentals+%7C+AI+System+Design+Course+%231&lang=en&timestamp=1798479063&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=1807">
-          <img src="https://ytcards.demolab.com/?id=q3MnMQ8ttLY&title=AI+was+HARD+Until+I+Learned+these+Fundamentals+%7C+AI+System+Design+Course+%231&lang=en&timestamp=1798479063&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=1807" alt="AI was HARD Until I Learned these Fundamentals | AI System Design Course #1" title="AI was HARD Until I Learned these Fundamentals | AI System Design Course #1">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=nQ9qt7BSNz4&title=AI+is+Lumpy+and+It%27s+Scaring+People&lang=en&timestamp=1798546246&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=696">
+          <img src="https://ytcards.demolab.com/?id=nQ9qt7BSNz4&title=AI+is+Lumpy+and+It%27s+Scaring+People&lang=en&timestamp=1798546246&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=696" alt="AI is Lumpy and It's Scaring People" title="AI is Lumpy and It's Scaring People">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=NHsenko3kR8" target="_blank">
+      <a href="https://www.youtube.com/watch?v=Z3rvGt5TVTM" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=NHsenko3kR8&title=19+AI+Hacks+That+Make+Your+ADHD+an+Advantage+in+2027&lang=en&timestamp=1798479063&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=1752">
-          <img src="https://ytcards.demolab.com/?id=NHsenko3kR8&title=19+AI+Hacks+That+Make+Your+ADHD+an+Advantage+in+2027&lang=en&timestamp=1798479063&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=1752" alt="19 AI Hacks That Make Your ADHD an Advantage in 2027" title="19 AI Hacks That Make Your ADHD an Advantage in 2027">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=Z3rvGt5TVTM&title=AI+APIs+vs.+Self+Hosted+AI%3A+Which+Should+You+Use%3F&lang=en&timestamp=1798546246&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=275">
+          <img src="https://ytcards.demolab.com/?id=Z3rvGt5TVTM&title=AI+APIs+vs.+Self+Hosted+AI%3A+Which+Should+You+Use%3F&lang=en&timestamp=1798546246&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=275" alt="AI APIs vs. Self Hosted AI: Which Should You Use?" title="AI APIs vs. Self Hosted AI: Which Should You Use?">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=Yw-A3DE1V0w" target="_blank">
+      <a href="https://www.youtube.com/watch?v=u3TQ3q_olxg" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=Yw-A3DE1V0w&title=Cybersecurity+Trends+2027%3A+What%27s+Next+for+AI+%26+Quantum+Security%3F&lang=en&timestamp=1798461063&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=1229">
-          <img src="https://ytcards.demolab.com/?id=Yw-A3DE1V0w&title=Cybersecurity+Trends+2027%3A+What%27s+Next+for+AI+%26+Quantum+Security%3F&lang=en&timestamp=1798461063&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=1229" alt="Cybersecurity Trends 2027: What's Next for AI & Quantum Security?" title="Cybersecurity Trends 2027: What's Next for AI & Quantum Security?">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=u3TQ3q_olxg&title=Tech+Decoded%3A+Artificial+Intelligence&lang=en&timestamp=1798567846&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=355">
+          <img src="https://ytcards.demolab.com/?id=u3TQ3q_olxg&title=Tech+Decoded%3A+Artificial+Intelligence&lang=en&timestamp=1798567846&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=355" alt="Tech Decoded: Artificial Intelligence" title="Tech Decoded: Artificial Intelligence">
         </picture>
       </a>
     </td>
   </tr>
   <tr>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=bF3ZsAV4_hY" target="_blank">
+      <a href="https://www.youtube.com/watch?v=11tW4uLB1XU" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=bF3ZsAV4_hY&title=AI+vs.+human+writers%3A+Is+artificial+intelligence+taking+away+writing+jobs%3F+%7C+Pola+del+Monte&lang=en&timestamp=1798453863&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=1691">
-          <img src="https://ytcards.demolab.com/?id=bF3ZsAV4_hY&title=AI+vs.+human+writers%3A+Is+artificial+intelligence+taking+away+writing+jobs%3F+%7C+Pola+del+Monte&lang=en&timestamp=1798453863&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=1691" alt="AI vs. human writers: Is artificial intelligence taking away writing jobs? | Pola del Monte" title="AI vs. human writers: Is artificial intelligence taking away writing jobs? | Pola del Monte">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=11tW4uLB1XU&title=Can+AI+Understand+Pain+Without+Feeling+It%3F+%7C+Joscha+Bach&lang=en&timestamp=1798582246&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=6329">
+          <img src="https://ytcards.demolab.com/?id=11tW4uLB1XU&title=Can+AI+Understand+Pain+Without+Feeling+It%3F+%7C+Joscha+Bach&lang=en&timestamp=1798582246&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=6329" alt="Can AI Understand Pain Without Feeling It? | Joscha Bach" title="Can AI Understand Pain Without Feeling It? | Joscha Bach">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=SizP1QTbH-k" target="_blank">
+      <a href="https://www.youtube.com/watch?v=IE8a7Yqg8yE" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=SizP1QTbH-k&title=Dan+Niles%3A+The+AI+Reset+Is+Coming+In+Early+2027&lang=en&timestamp=1798489863&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=3344">
-          <img src="https://ytcards.demolab.com/?id=SizP1QTbH-k&title=Dan+Niles%3A+The+AI+Reset+Is+Coming+In+Early+2027&lang=en&timestamp=1798489863&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=3344" alt="Dan Niles: The AI Reset Is Coming In Early 2027" title="Dan Niles: The AI Reset Is Coming In Early 2027">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=IE8a7Yqg8yE&title=What+is+ISO%2FIEC+42001%3F+The+Standard+for+Managing+Artificial+Intelligence+%7C+CertiProf&lang=en&timestamp=1798557046&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=63">
+          <img src="https://ytcards.demolab.com/?id=IE8a7Yqg8yE&title=What+is+ISO%2FIEC+42001%3F+The+Standard+for+Managing+Artificial+Intelligence+%7C+CertiProf&lang=en&timestamp=1798557046&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=63" alt="What is ISO/IEC 42001? The Standard for Managing Artificial Intelligence | CertiProf" title="What is ISO/IEC 42001? The Standard for Managing Artificial Intelligence | CertiProf">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=tLFhshtda44" target="_blank">
+      <a href="https://www.youtube.com/watch?v=YcML0rXTCBE" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=tLFhshtda44&title=AI+Ka+Sabse+Bara+Khatra+Kya+Hai%3F+%7C+Cyber+Security+%26+Future+of+Humanity+%7C+Dr.+Javed+Iqbal&lang=en&timestamp=1798457463&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=2218">
-          <img src="https://ytcards.demolab.com/?id=tLFhshtda44&title=AI+Ka+Sabse+Bara+Khatra+Kya+Hai%3F+%7C+Cyber+Security+%26+Future+of+Humanity+%7C+Dr.+Javed+Iqbal&lang=en&timestamp=1798457463&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=2218" alt="AI Ka Sabse Bara Khatra Kya Hai? | Cyber Security & Future of Humanity | Dr. Javed Iqbal" title="AI Ka Sabse Bara Khatra Kya Hai? | Cyber Security & Future of Humanity | Dr. Javed Iqbal">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=YcML0rXTCBE&title=1.++From+AI+to+Generative+AI+%28GenAI%29+%7C+Evolution+of+Artificial+Intelligence+Explained+%7C+GenAI+Course&lang=en&timestamp=1798560646&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=2504">
+          <img src="https://ytcards.demolab.com/?id=YcML0rXTCBE&title=1.++From+AI+to+Generative+AI+%28GenAI%29+%7C+Evolution+of+Artificial+Intelligence+Explained+%7C+GenAI+Course&lang=en&timestamp=1798560646&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=2504" alt="1.  From AI to Generative AI (GenAI) | Evolution of Artificial Intelligence Explained | GenAI Course" title="1.  From AI to Generative AI (GenAI) | Evolution of Artificial Intelligence Explained | GenAI Course">
         </picture>
       </a>
     </td>
