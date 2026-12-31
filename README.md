@@ -758,56 +758,57 @@
 
 
 
+
 <!-- BEGIN VID -->
 <table align="center">
   <tr>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=lWG8zCMhNQU" target="_blank">
+      <a href="https://www.youtube.com/watch?v=SvCtEXsr0lo" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=lWG8zCMhNQU&title=Microsoft%27s+AI+Chief+Warns+AI+Could+Outsmart+Every+Human+By+End+Of+2027&lang=en&timestamp=1798635090&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=200">
-          <img src="https://ytcards.demolab.com/?id=lWG8zCMhNQU&title=Microsoft%27s+AI+Chief+Warns+AI+Could+Outsmart+Every+Human+By+End+Of+2027&lang=en&timestamp=1798635090&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=200" alt="Microsoft's AI Chief Warns AI Could Outsmart Every Human By End Of 2027" title="Microsoft's AI Chief Warns AI Could Outsmart Every Human By End Of 2027">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=SvCtEXsr0lo&title=Artificial+Intelligence+Is+Good%2C+Cool+and+Safe+%28COMPILATION%29&lang=en&timestamp=1798640047&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=4976">
+          <img src="https://ytcards.demolab.com/?id=SvCtEXsr0lo&title=Artificial+Intelligence+Is+Good%2C+Cool+and+Safe+%28COMPILATION%29&lang=en&timestamp=1798640047&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=4976" alt="Artificial Intelligence Is Good, Cool and Safe (COMPILATION)" title="Artificial Intelligence Is Good, Cool and Safe (COMPILATION)">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=PU8ylean7vM" target="_blank">
+      <a href="https://www.youtube.com/watch?v=wppnMmDReNc" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=PU8ylean7vM&title=AI+SHOCKED+The+World+This+Year...+40+Biggest+Moments+Of+2026&lang=en&timestamp=1798595490&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=3770">
-          <img src="https://ytcards.demolab.com/?id=PU8ylean7vM&title=AI+SHOCKED+The+World+This+Year...+40+Biggest+Moments+Of+2026&lang=en&timestamp=1798595490&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=3770" alt="AI SHOCKED The World This Year... 40 Biggest Moments Of 2026" title="AI SHOCKED The World This Year... 40 Biggest Moments Of 2026">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=wppnMmDReNc&title=Did+AI+Just+Make+the+Biggest+Math+Breakthrough+in+History%3F%21&lang=en&timestamp=1798647247&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=661">
+          <img src="https://ytcards.demolab.com/?id=wppnMmDReNc&title=Did+AI+Just+Make+the+Biggest+Math+Breakthrough+in+History%3F%21&lang=en&timestamp=1798647247&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=661" alt="Did AI Just Make the Biggest Math Breakthrough in History?!" title="Did AI Just Make the Biggest Math Breakthrough in History?!">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=N52YUbTi6JY" target="_blank">
+      <a href="https://www.youtube.com/watch?v=ztnbUATsk3k" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=N52YUbTi6JY&title=%E2%80%98This+is+the+new+normal%E2%80%99%3A+AI+expert+on+increasing+cyberattacks&lang=en&timestamp=1798581090&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=675">
-          <img src="https://ytcards.demolab.com/?id=N52YUbTi6JY&title=%E2%80%98This+is+the+new+normal%E2%80%99%3A+AI+expert+on+increasing+cyberattacks&lang=en&timestamp=1798581090&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=675" alt="‘This is the new normal’: AI expert on increasing cyberattacks" title="‘This is the new normal’: AI expert on increasing cyberattacks">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=ztnbUATsk3k&title=2027%3A+The+Global+Power+Struggle+Between+Money%2C+AI+%26+Military+Power+%7C+Simon+Dixon+%26+Daniel+Estulin&lang=en&timestamp=1798654447&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=2422">
+          <img src="https://ytcards.demolab.com/?id=ztnbUATsk3k&title=2027%3A+The+Global+Power+Struggle+Between+Money%2C+AI+%26+Military+Power+%7C+Simon+Dixon+%26+Daniel+Estulin&lang=en&timestamp=1798654447&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=2422" alt="2027: The Global Power Struggle Between Money, AI & Military Power | Simon Dixon & Daniel Estulin" title="2027: The Global Power Struggle Between Money, AI & Military Power | Simon Dixon & Daniel Estulin">
         </picture>
       </a>
     </td>
   </tr>
   <tr>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=VDQ8BYJCIfk" target="_blank">
+      <a href="https://www.youtube.com/watch?v=2oZyY1ZseYM" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=VDQ8BYJCIfk&title=Microsoft+AI+CEO+Predicts+AI+Could+Surpass+Human+Intelligence+By+2027%3A+What+Lies+Ahead%3F&lang=en&timestamp=1798635090&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=568">
-          <img src="https://ytcards.demolab.com/?id=VDQ8BYJCIfk&title=Microsoft+AI+CEO+Predicts+AI+Could+Surpass+Human+Intelligence+By+2027%3A+What+Lies+Ahead%3F&lang=en&timestamp=1798635090&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=568" alt="Microsoft AI CEO Predicts AI Could Surpass Human Intelligence By 2027: What Lies Ahead?" title="Microsoft AI CEO Predicts AI Could Surpass Human Intelligence By 2027: What Lies Ahead?">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=2oZyY1ZseYM&title=What+the+HELL+is+happening+at+Anthropic%3F&lang=en&timestamp=1798632847&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=1549">
+          <img src="https://ytcards.demolab.com/?id=2oZyY1ZseYM&title=What+the+HELL+is+happening+at+Anthropic%3F&lang=en&timestamp=1798632847&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=1549" alt="What the HELL is happening at Anthropic?" title="What the HELL is happening at Anthropic?">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=yUDw7Og3DRU" target="_blank">
+      <a href="https://www.youtube.com/watch?v=H496kX8_zmA" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=yUDw7Og3DRU&title=AI+Was+Supposed+to+Make+Our+Lives+Easier&lang=en&timestamp=1798581090&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=652">
-          <img src="https://ytcards.demolab.com/?id=yUDw7Og3DRU&title=AI+Was+Supposed+to+Make+Our+Lives+Easier&lang=en&timestamp=1798581090&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=652" alt="AI Was Supposed to Make Our Lives Easier" title="AI Was Supposed to Make Our Lives Easier">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=H496kX8_zmA&title=TOP+300+Breakthroughs+of+2026+in+Technology%2C+Science+And+Artificial+Intelligence&lang=en&timestamp=1798650847&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=7981">
+          <img src="https://ytcards.demolab.com/?id=H496kX8_zmA&title=TOP+300+Breakthroughs+of+2026+in+Technology%2C+Science+And+Artificial+Intelligence&lang=en&timestamp=1798650847&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=7981" alt="TOP 300 Breakthroughs of 2026 in Technology, Science And Artificial Intelligence" title="TOP 300 Breakthroughs of 2026 in Technology, Science And Artificial Intelligence">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=dYzvXaHegIQ" target="_blank">
+      <a href="https://www.youtube.com/watch?v=9D1vvrEDBHM" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=dYzvXaHegIQ&title=What+Neil+deGrasse+Tyson+Thinks+AI+Can%27t+Do+%7C+Sam+Harris&lang=en&timestamp=1798581090&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=869">
-          <img src="https://ytcards.demolab.com/?id=dYzvXaHegIQ&title=What+Neil+deGrasse+Tyson+Thinks+AI+Can%27t+Do+%7C+Sam+Harris&lang=en&timestamp=1798581090&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=869" alt="What Neil deGrasse Tyson Thinks AI Can't Do | Sam Harris" title="What Neil deGrasse Tyson Thinks AI Can't Do | Sam Harris">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=9D1vvrEDBHM&title=This+disaster+shows+we+have+%22months%22+%E2%80%93+Harvard&lang=en&timestamp=1798643647&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=1396">
+          <img src="https://ytcards.demolab.com/?id=9D1vvrEDBHM&title=This+disaster+shows+we+have+%22months%22+%E2%80%93+Harvard&lang=en&timestamp=1798643647&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=1396" alt="This disaster shows we have &quot;months&quot; – Harvard" title="This disaster shows we have &quot;months&quot; – Harvard">
         </picture>
       </a>
     </td>
