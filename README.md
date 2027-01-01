@@ -760,56 +760,57 @@
 
 
 
+
 <!-- BEGIN VID -->
 <table align="center">
   <tr>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=QUca-q2Y8TA" target="_blank">
+      <a href="https://www.youtube.com/watch?v=EAzGx65lo7A" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=QUca-q2Y8TA&title=How+artificial+intelligence+evolved%3A+The+Year+2026&lang=en&timestamp=1798740132&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=347">
-          <img src="https://ytcards.demolab.com/?id=QUca-q2Y8TA&title=How+artificial+intelligence+evolved%3A+The+Year+2026&lang=en&timestamp=1798740132&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=347" alt="How artificial intelligence evolved: The Year 2026" title="How artificial intelligence evolved: The Year 2026">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=EAzGx65lo7A&title=Tesla+Must+Solve+This+Before+Optimus+Ships&lang=en&timestamp=1798763156&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=954">
+          <img src="https://ytcards.demolab.com/?id=EAzGx65lo7A&title=Tesla+Must+Solve+This+Before+Optimus+Ships&lang=en&timestamp=1798763156&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=954" alt="Tesla Must Solve This Before Optimus Ships" title="Tesla Must Solve This Before Optimus Ships">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=Q6xjtCMiLPI" target="_blank">
+      <a href="https://www.youtube.com/watch?v=49tQU4oochw" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=Q6xjtCMiLPI&title=What+AI+Could+Do+in+2027%2C+Month+by+Month+%28Wait+for+December%29&lang=en&timestamp=1798743732&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=355">
-          <img src="https://ytcards.demolab.com/?id=Q6xjtCMiLPI&title=What+AI+Could+Do+in+2027%2C+Month+by+Month+%28Wait+for+December%29&lang=en&timestamp=1798743732&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=355" alt="What AI Could Do in 2027, Month by Month (Wait for December)" title="What AI Could Do in 2027, Month by Month (Wait for December)">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=49tQU4oochw&title=They+Keep+Banning+Me...&lang=en&timestamp=1798763156&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=1207">
+          <img src="https://ytcards.demolab.com/?id=49tQU4oochw&title=They+Keep+Banning+Me...&lang=en&timestamp=1798763156&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=1207" alt="They Keep Banning Me..." title="They Keep Banning Me...">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=HmZEEQolseM" target="_blank">
+      <a href="https://www.youtube.com/watch?v=TVi39CZMqW8" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=HmZEEQolseM&title=The+Lil+Baby+AI+Allegations&lang=en&timestamp=1798736532&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=818">
-          <img src="https://ytcards.demolab.com/?id=HmZEEQolseM&title=The+Lil+Baby+AI+Allegations&lang=en&timestamp=1798736532&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=818" alt="The Lil Baby AI Allegations" title="The Lil Baby AI Allegations">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=TVi39CZMqW8&title=%F0%9F%9A%A8Glenn+Beck+%E2%80%9CI+Was+Scared%E2%80%A6Now+I%E2%80%99m+TERRIFIED%21%E2%80%9D&lang=en&timestamp=1798737956&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=1206">
+          <img src="https://ytcards.demolab.com/?id=TVi39CZMqW8&title=%F0%9F%9A%A8Glenn+Beck+%E2%80%9CI+Was+Scared%E2%80%A6Now+I%E2%80%99m+TERRIFIED%21%E2%80%9D&lang=en&timestamp=1798737956&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=1206" alt="🚨Glenn Beck “I Was Scared…Now I’m TERRIFIED!”" title="🚨Glenn Beck “I Was Scared…Now I’m TERRIFIED!”">
         </picture>
       </a>
     </td>
   </tr>
   <tr>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=wWlc_HJZrew" target="_blank">
+      <a href="https://www.youtube.com/watch?v=2W8ctFRgR5k" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=wWlc_HJZrew&title=SpaceX+Just+Filed+Something+INSANE&lang=en&timestamp=1798732932&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=911">
-          <img src="https://ytcards.demolab.com/?id=wWlc_HJZrew&title=SpaceX+Just+Filed+Something+INSANE&lang=en&timestamp=1798732932&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=911" alt="SpaceX Just Filed Something INSANE" title="SpaceX Just Filed Something INSANE">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=2W8ctFRgR5k&title=NSA+issues+rare+public+warning+on+AI%27s+threat+to+digital+security&lang=en&timestamp=1798759556&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=308">
+          <img src="https://ytcards.demolab.com/?id=2W8ctFRgR5k&title=NSA+issues+rare+public+warning+on+AI%27s+threat+to+digital+security&lang=en&timestamp=1798759556&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=308" alt="NSA issues rare public warning on AI's threat to digital security" title="NSA issues rare public warning on AI's threat to digital security">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=gIIbkLLFrwc" target="_blank">
+      <a href="https://www.youtube.com/watch?v=HjdF0BAvbB4" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=gIIbkLLFrwc&title=Ex+Pepsico+CEO%27s+Bullish+Take+On+AI%2C+Says+AI+Boom+Will+Dampen+India%27s+IT+Workforce+In+2027&lang=en&timestamp=1798707732&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=536">
-          <img src="https://ytcards.demolab.com/?id=gIIbkLLFrwc&title=Ex+Pepsico+CEO%27s+Bullish+Take+On+AI%2C+Says+AI+Boom+Will+Dampen+India%27s+IT+Workforce+In+2027&lang=en&timestamp=1798707732&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=536" alt="Ex Pepsico CEO's Bullish Take On AI, Says AI Boom Will Dampen India's IT Workforce In 2027" title="Ex Pepsico CEO's Bullish Take On AI, Says AI Boom Will Dampen India's IT Workforce In 2027">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=HjdF0BAvbB4&title=Tesla%27s+Optimus+Gen+3+Looks+Like+a+Human+in+a+Suit&lang=en&timestamp=1798745156&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=215">
+          <img src="https://ytcards.demolab.com/?id=HjdF0BAvbB4&title=Tesla%27s+Optimus+Gen+3+Looks+Like+a+Human+in+a+Suit&lang=en&timestamp=1798745156&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=215" alt="Tesla's Optimus Gen 3 Looks Like a Human in a Suit" title="Tesla's Optimus Gen 3 Looks Like a Human in a Suit">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=3gbF5YqYdFk" target="_blank">
+      <a href="https://www.youtube.com/watch?v=FqduZDkhpxY" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=3gbF5YqYdFk&title=Why+didn%27t+the+global+economy+crash+in+2026%3F+%7C+Counting+the+Cost&lang=en&timestamp=1798736532&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=1561">
-          <img src="https://ytcards.demolab.com/?id=3gbF5YqYdFk&title=Why+didn%27t+the+global+economy+crash+in+2026%3F+%7C+Counting+the+Cost&lang=en&timestamp=1798736532&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=1561" alt="Why didn't the global economy crash in 2026? | Counting the Cost" title="Why didn't the global economy crash in 2026? | Counting the Cost">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=FqduZDkhpxY&title=Optimus+Gen+3+Is+Here.+The+Age+of+Abundance+Begins.&lang=en&timestamp=1798745156&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=601">
+          <img src="https://ytcards.demolab.com/?id=FqduZDkhpxY&title=Optimus+Gen+3+Is+Here.+The+Age+of+Abundance+Begins.&lang=en&timestamp=1798745156&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=601" alt="Optimus Gen 3 Is Here. The Age of Abundance Begins." title="Optimus Gen 3 Is Here. The Age of Abundance Begins.">
         </picture>
       </a>
     </td>
