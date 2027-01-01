@@ -759,56 +759,57 @@
 
 
 
+
 <!-- BEGIN VID -->
 <table align="center">
   <tr>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=SvCtEXsr0lo" target="_blank">
+      <a href="https://www.youtube.com/watch?v=QUca-q2Y8TA" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=SvCtEXsr0lo&title=Artificial+Intelligence+Is+Good%2C+Cool+and+Safe+%28COMPILATION%29&lang=en&timestamp=1798640047&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=4976">
-          <img src="https://ytcards.demolab.com/?id=SvCtEXsr0lo&title=Artificial+Intelligence+Is+Good%2C+Cool+and+Safe+%28COMPILATION%29&lang=en&timestamp=1798640047&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=4976" alt="Artificial Intelligence Is Good, Cool and Safe (COMPILATION)" title="Artificial Intelligence Is Good, Cool and Safe (COMPILATION)">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=QUca-q2Y8TA&title=How+artificial+intelligence+evolved%3A+The+Year+2026&lang=en&timestamp=1798740132&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=347">
+          <img src="https://ytcards.demolab.com/?id=QUca-q2Y8TA&title=How+artificial+intelligence+evolved%3A+The+Year+2026&lang=en&timestamp=1798740132&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=347" alt="How artificial intelligence evolved: The Year 2026" title="How artificial intelligence evolved: The Year 2026">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=wppnMmDReNc" target="_blank">
+      <a href="https://www.youtube.com/watch?v=Q6xjtCMiLPI" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=wppnMmDReNc&title=Did+AI+Just+Make+the+Biggest+Math+Breakthrough+in+History%3F%21&lang=en&timestamp=1798647247&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=661">
-          <img src="https://ytcards.demolab.com/?id=wppnMmDReNc&title=Did+AI+Just+Make+the+Biggest+Math+Breakthrough+in+History%3F%21&lang=en&timestamp=1798647247&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=661" alt="Did AI Just Make the Biggest Math Breakthrough in History?!" title="Did AI Just Make the Biggest Math Breakthrough in History?!">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=Q6xjtCMiLPI&title=What+AI+Could+Do+in+2027%2C+Month+by+Month+%28Wait+for+December%29&lang=en&timestamp=1798743732&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=355">
+          <img src="https://ytcards.demolab.com/?id=Q6xjtCMiLPI&title=What+AI+Could+Do+in+2027%2C+Month+by+Month+%28Wait+for+December%29&lang=en&timestamp=1798743732&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=355" alt="What AI Could Do in 2027, Month by Month (Wait for December)" title="What AI Could Do in 2027, Month by Month (Wait for December)">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=ztnbUATsk3k" target="_blank">
+      <a href="https://www.youtube.com/watch?v=HmZEEQolseM" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=ztnbUATsk3k&title=2027%3A+The+Global+Power+Struggle+Between+Money%2C+AI+%26+Military+Power+%7C+Simon+Dixon+%26+Daniel+Estulin&lang=en&timestamp=1798654447&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=2422">
-          <img src="https://ytcards.demolab.com/?id=ztnbUATsk3k&title=2027%3A+The+Global+Power+Struggle+Between+Money%2C+AI+%26+Military+Power+%7C+Simon+Dixon+%26+Daniel+Estulin&lang=en&timestamp=1798654447&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=2422" alt="2027: The Global Power Struggle Between Money, AI & Military Power | Simon Dixon & Daniel Estulin" title="2027: The Global Power Struggle Between Money, AI & Military Power | Simon Dixon & Daniel Estulin">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=HmZEEQolseM&title=The+Lil+Baby+AI+Allegations&lang=en&timestamp=1798736532&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=818">
+          <img src="https://ytcards.demolab.com/?id=HmZEEQolseM&title=The+Lil+Baby+AI+Allegations&lang=en&timestamp=1798736532&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=818" alt="The Lil Baby AI Allegations" title="The Lil Baby AI Allegations">
         </picture>
       </a>
     </td>
   </tr>
   <tr>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=2oZyY1ZseYM" target="_blank">
+      <a href="https://www.youtube.com/watch?v=wWlc_HJZrew" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=2oZyY1ZseYM&title=What+the+HELL+is+happening+at+Anthropic%3F&lang=en&timestamp=1798632847&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=1549">
-          <img src="https://ytcards.demolab.com/?id=2oZyY1ZseYM&title=What+the+HELL+is+happening+at+Anthropic%3F&lang=en&timestamp=1798632847&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=1549" alt="What the HELL is happening at Anthropic?" title="What the HELL is happening at Anthropic?">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=wWlc_HJZrew&title=SpaceX+Just+Filed+Something+INSANE&lang=en&timestamp=1798732932&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=911">
+          <img src="https://ytcards.demolab.com/?id=wWlc_HJZrew&title=SpaceX+Just+Filed+Something+INSANE&lang=en&timestamp=1798732932&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=911" alt="SpaceX Just Filed Something INSANE" title="SpaceX Just Filed Something INSANE">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=H496kX8_zmA" target="_blank">
+      <a href="https://www.youtube.com/watch?v=gIIbkLLFrwc" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=H496kX8_zmA&title=TOP+300+Breakthroughs+of+2026+in+Technology%2C+Science+And+Artificial+Intelligence&lang=en&timestamp=1798650847&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=7981">
-          <img src="https://ytcards.demolab.com/?id=H496kX8_zmA&title=TOP+300+Breakthroughs+of+2026+in+Technology%2C+Science+And+Artificial+Intelligence&lang=en&timestamp=1798650847&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=7981" alt="TOP 300 Breakthroughs of 2026 in Technology, Science And Artificial Intelligence" title="TOP 300 Breakthroughs of 2026 in Technology, Science And Artificial Intelligence">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=gIIbkLLFrwc&title=Ex+Pepsico+CEO%27s+Bullish+Take+On+AI%2C+Says+AI+Boom+Will+Dampen+India%27s+IT+Workforce+In+2027&lang=en&timestamp=1798707732&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=536">
+          <img src="https://ytcards.demolab.com/?id=gIIbkLLFrwc&title=Ex+Pepsico+CEO%27s+Bullish+Take+On+AI%2C+Says+AI+Boom+Will+Dampen+India%27s+IT+Workforce+In+2027&lang=en&timestamp=1798707732&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=536" alt="Ex Pepsico CEO's Bullish Take On AI, Says AI Boom Will Dampen India's IT Workforce In 2027" title="Ex Pepsico CEO's Bullish Take On AI, Says AI Boom Will Dampen India's IT Workforce In 2027">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=9D1vvrEDBHM" target="_blank">
+      <a href="https://www.youtube.com/watch?v=3gbF5YqYdFk" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=9D1vvrEDBHM&title=This+disaster+shows+we+have+%22months%22+%E2%80%93+Harvard&lang=en&timestamp=1798643647&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=1396">
-          <img src="https://ytcards.demolab.com/?id=9D1vvrEDBHM&title=This+disaster+shows+we+have+%22months%22+%E2%80%93+Harvard&lang=en&timestamp=1798643647&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=1396" alt="This disaster shows we have &quot;months&quot; – Harvard" title="This disaster shows we have &quot;months&quot; – Harvard">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=3gbF5YqYdFk&title=Why+didn%27t+the+global+economy+crash+in+2026%3F+%7C+Counting+the+Cost&lang=en&timestamp=1798736532&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=1561">
+          <img src="https://ytcards.demolab.com/?id=3gbF5YqYdFk&title=Why+didn%27t+the+global+economy+crash+in+2026%3F+%7C+Counting+the+Cost&lang=en&timestamp=1798736532&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=1561" alt="Why didn't the global economy crash in 2026? | Counting the Cost" title="Why didn't the global economy crash in 2026? | Counting the Cost">
         </picture>
       </a>
     </td>
