@@ -761,56 +761,57 @@
 
 
 
+
 <!-- BEGIN VID -->
 <table align="center">
   <tr>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=EAzGx65lo7A" target="_blank">
+      <a href="https://www.youtube.com/watch?v=QUca-q2Y8TA" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=EAzGx65lo7A&title=Tesla+Must+Solve+This+Before+Optimus+Ships&lang=en&timestamp=1798763156&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=954">
-          <img src="https://ytcards.demolab.com/?id=EAzGx65lo7A&title=Tesla+Must+Solve+This+Before+Optimus+Ships&lang=en&timestamp=1798763156&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=954" alt="Tesla Must Solve This Before Optimus Ships" title="Tesla Must Solve This Before Optimus Ships">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=QUca-q2Y8TA&title=How+artificial+intelligence+evolved%3A+The+Year+2026&lang=en&timestamp=1798756461&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=347">
+          <img src="https://ytcards.demolab.com/?id=QUca-q2Y8TA&title=How+artificial+intelligence+evolved%3A+The+Year+2026&lang=en&timestamp=1798756461&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=347" alt="How artificial intelligence evolved: The Year 2026" title="How artificial intelligence evolved: The Year 2026">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=49tQU4oochw" target="_blank">
+      <a href="https://www.youtube.com/watch?v=HeXoEYUPt4w" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=49tQU4oochw&title=They+Keep+Banning+Me...&lang=en&timestamp=1798763156&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=1207">
-          <img src="https://ytcards.demolab.com/?id=49tQU4oochw&title=They+Keep+Banning+Me...&lang=en&timestamp=1798763156&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=1207" alt="They Keep Banning Me..." title="They Keep Banning Me...">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=HeXoEYUPt4w&title=Adam+Grant%3A+CEOs+Who+Golf+Run+Worse+Companies&lang=en&timestamp=1798810461&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=559">
+          <img src="https://ytcards.demolab.com/?id=HeXoEYUPt4w&title=Adam+Grant%3A+CEOs+Who+Golf+Run+Worse+Companies&lang=en&timestamp=1798810461&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=559" alt="Adam Grant: CEOs Who Golf Run Worse Companies" title="Adam Grant: CEOs Who Golf Run Worse Companies">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=TVi39CZMqW8" target="_blank">
+      <a href="https://www.youtube.com/watch?v=79D9Ay3ARdA" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=TVi39CZMqW8&title=%F0%9F%9A%A8Glenn+Beck+%E2%80%9CI+Was+Scared%E2%80%A6Now+I%E2%80%99m+TERRIFIED%21%E2%80%9D&lang=en&timestamp=1798737956&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=1206">
-          <img src="https://ytcards.demolab.com/?id=TVi39CZMqW8&title=%F0%9F%9A%A8Glenn+Beck+%E2%80%9CI+Was+Scared%E2%80%A6Now+I%E2%80%99m+TERRIFIED%21%E2%80%9D&lang=en&timestamp=1798737956&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=1206" alt="🚨Glenn Beck “I Was Scared…Now I’m TERRIFIED!”" title="🚨Glenn Beck “I Was Scared…Now I’m TERRIFIED!”">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=79D9Ay3ARdA&title=Eckhart+Tolle+on+the+Arrival+of+a+New+Consciousness%3A+Artificial+Intelligence&lang=en&timestamp=1798756461&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=1722">
+          <img src="https://ytcards.demolab.com/?id=79D9Ay3ARdA&title=Eckhart+Tolle+on+the+Arrival+of+a+New+Consciousness%3A+Artificial+Intelligence&lang=en&timestamp=1798756461&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=1722" alt="Eckhart Tolle on the Arrival of a New Consciousness: Artificial Intelligence" title="Eckhart Tolle on the Arrival of a New Consciousness: Artificial Intelligence">
         </picture>
       </a>
     </td>
   </tr>
   <tr>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=2W8ctFRgR5k" target="_blank">
+      <a href="https://www.youtube.com/watch?v=V0F-nY5TC-8" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=2W8ctFRgR5k&title=NSA+issues+rare+public+warning+on+AI%27s+threat+to+digital+security&lang=en&timestamp=1798759556&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=308">
-          <img src="https://ytcards.demolab.com/?id=2W8ctFRgR5k&title=NSA+issues+rare+public+warning+on+AI%27s+threat+to+digital+security&lang=en&timestamp=1798759556&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=308" alt="NSA issues rare public warning on AI's threat to digital security" title="NSA issues rare public warning on AI's threat to digital security">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=V0F-nY5TC-8&title=The+10+Questions+Every+Company+Should+Answer+Before+2027&lang=en&timestamp=1798756461&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=3727">
+          <img src="https://ytcards.demolab.com/?id=V0F-nY5TC-8&title=The+10+Questions+Every+Company+Should+Answer+Before+2027&lang=en&timestamp=1798756461&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=3727" alt="The 10 Questions Every Company Should Answer Before 2027" title="The 10 Questions Every Company Should Answer Before 2027">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=HjdF0BAvbB4" target="_blank">
+      <a href="https://www.youtube.com/watch?v=NljjYWP_4g0" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=HjdF0BAvbB4&title=Tesla%27s+Optimus+Gen+3+Looks+Like+a+Human+in+a+Suit&lang=en&timestamp=1798745156&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=215">
-          <img src="https://ytcards.demolab.com/?id=HjdF0BAvbB4&title=Tesla%27s+Optimus+Gen+3+Looks+Like+a+Human+in+a+Suit&lang=en&timestamp=1798745156&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=215" alt="Tesla's Optimus Gen 3 Looks Like a Human in a Suit" title="Tesla's Optimus Gen 3 Looks Like a Human in a Suit">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=NljjYWP_4g0&title=AI+Breaking+Cryptography%2C+Encryption%2C+Security%2C+Hacking%2C+Spying+%26+Privacy+%7C+Lex+Fridman+Podcast+%23508&lang=en&timestamp=1798760061&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=9581">
+          <img src="https://ytcards.demolab.com/?id=NljjYWP_4g0&title=AI+Breaking+Cryptography%2C+Encryption%2C+Security%2C+Hacking%2C+Spying+%26+Privacy+%7C+Lex+Fridman+Podcast+%23508&lang=en&timestamp=1798760061&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=9581" alt="AI Breaking Cryptography, Encryption, Security, Hacking, Spying & Privacy | Lex Fridman Podcast #508" title="AI Breaking Cryptography, Encryption, Security, Hacking, Spying & Privacy | Lex Fridman Podcast #508">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=FqduZDkhpxY" target="_blank">
+      <a href="https://www.youtube.com/watch?v=HmZEEQolseM" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=FqduZDkhpxY&title=Optimus+Gen+3+Is+Here.+The+Age+of+Abundance+Begins.&lang=en&timestamp=1798745156&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=601">
-          <img src="https://ytcards.demolab.com/?id=FqduZDkhpxY&title=Optimus+Gen+3+Is+Here.+The+Age+of+Abundance+Begins.&lang=en&timestamp=1798745156&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=601" alt="Optimus Gen 3 Is Here. The Age of Abundance Begins." title="Optimus Gen 3 Is Here. The Age of Abundance Begins.">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=HmZEEQolseM&title=The+Lil+Baby+AI+Allegations&lang=en&timestamp=1798756461&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=818">
+          <img src="https://ytcards.demolab.com/?id=HmZEEQolseM&title=The+Lil+Baby+AI+Allegations&lang=en&timestamp=1798756461&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=818" alt="The Lil Baby AI Allegations" title="The Lil Baby AI Allegations">
         </picture>
       </a>
     </td>
