@@ -762,56 +762,57 @@
 
 
 
+
 <!-- BEGIN VID -->
 <table align="center">
   <tr>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=QUca-q2Y8TA" target="_blank">
+      <a href="https://www.youtube.com/watch?v=pafyKgNVj5w" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=QUca-q2Y8TA&title=How+artificial+intelligence+evolved%3A+The+Year+2026&lang=en&timestamp=1798756461&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=347">
-          <img src="https://ytcards.demolab.com/?id=QUca-q2Y8TA&title=How+artificial+intelligence+evolved%3A+The+Year+2026&lang=en&timestamp=1798756461&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=347" alt="How artificial intelligence evolved: The Year 2026" title="How artificial intelligence evolved: The Year 2026">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=pafyKgNVj5w&title=Microsoft%E2%80%99s+AI+Boss+Makes+15+TERRIFYING+Predictions+for+2027&lang=en&timestamp=1798812465&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=790">
+          <img src="https://ytcards.demolab.com/?id=pafyKgNVj5w&title=Microsoft%E2%80%99s+AI+Boss+Makes+15+TERRIFYING+Predictions+for+2027&lang=en&timestamp=1798812465&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=790" alt="Microsoft’s AI Boss Makes 15 TERRIFYING Predictions for 2027" title="Microsoft’s AI Boss Makes 15 TERRIFYING Predictions for 2027">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=HeXoEYUPt4w" target="_blank">
+      <a href="https://www.youtube.com/watch?v=qIaN_5XeLzE" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=HeXoEYUPt4w&title=Adam+Grant%3A+CEOs+Who+Golf+Run+Worse+Companies&lang=en&timestamp=1798810461&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=559">
-          <img src="https://ytcards.demolab.com/?id=HeXoEYUPt4w&title=Adam+Grant%3A+CEOs+Who+Golf+Run+Worse+Companies&lang=en&timestamp=1798810461&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=559" alt="Adam Grant: CEOs Who Golf Run Worse Companies" title="Adam Grant: CEOs Who Golf Run Worse Companies">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=qIaN_5XeLzE&title=Big+Technology%27s+2027+Predictions%3A+Cyberattacks%2C+Anthropic+Backlash%2C+End+of+the+Interface%3F&lang=en&timestamp=1798826865&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=1712">
+          <img src="https://ytcards.demolab.com/?id=qIaN_5XeLzE&title=Big+Technology%27s+2027+Predictions%3A+Cyberattacks%2C+Anthropic+Backlash%2C+End+of+the+Interface%3F&lang=en&timestamp=1798826865&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=1712" alt="Big Technology's 2027 Predictions: Cyberattacks, Anthropic Backlash, End of the Interface?" title="Big Technology's 2027 Predictions: Cyberattacks, Anthropic Backlash, End of the Interface?">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=79D9Ay3ARdA" target="_blank">
+      <a href="https://www.youtube.com/watch?v=2xu4xjJkHSc" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=79D9Ay3ARdA&title=Eckhart+Tolle+on+the+Arrival+of+a+New+Consciousness%3A+Artificial+Intelligence&lang=en&timestamp=1798756461&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=1722">
-          <img src="https://ytcards.demolab.com/?id=79D9Ay3ARdA&title=Eckhart+Tolle+on+the+Arrival+of+a+New+Consciousness%3A+Artificial+Intelligence&lang=en&timestamp=1798756461&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=1722" alt="Eckhart Tolle on the Arrival of a New Consciousness: Artificial Intelligence" title="Eckhart Tolle on the Arrival of a New Consciousness: Artificial Intelligence">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=2xu4xjJkHSc&title=New+laws+going+into+place+across+the+country+%7C+What+to+know&lang=en&timestamp=1798848465&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=205">
+          <img src="https://ytcards.demolab.com/?id=2xu4xjJkHSc&title=New+laws+going+into+place+across+the+country+%7C+What+to+know&lang=en&timestamp=1798848465&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=205" alt="New laws going into place across the country | What to know" title="New laws going into place across the country | What to know">
         </picture>
       </a>
     </td>
   </tr>
   <tr>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=V0F-nY5TC-8" target="_blank">
+      <a href="https://www.youtube.com/watch?v=6M6NGnJP1WA" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=V0F-nY5TC-8&title=The+10+Questions+Every+Company+Should+Answer+Before+2027&lang=en&timestamp=1798756461&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=3727">
-          <img src="https://ytcards.demolab.com/?id=V0F-nY5TC-8&title=The+10+Questions+Every+Company+Should+Answer+Before+2027&lang=en&timestamp=1798756461&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=3727" alt="The 10 Questions Every Company Should Answer Before 2027" title="The 10 Questions Every Company Should Answer Before 2027">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=6M6NGnJP1WA&title=Inside+AI%27s+black+box%3A+The+year+in+interpretability&lang=en&timestamp=1798798065&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=2703">
+          <img src="https://ytcards.demolab.com/?id=6M6NGnJP1WA&title=Inside+AI%27s+black+box%3A+The+year+in+interpretability&lang=en&timestamp=1798798065&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=2703" alt="Inside AI's black box: The year in interpretability" title="Inside AI's black box: The year in interpretability">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=NljjYWP_4g0" target="_blank">
+      <a href="https://www.youtube.com/watch?v=HeXoEYUPt4w" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=NljjYWP_4g0&title=AI+Breaking+Cryptography%2C+Encryption%2C+Security%2C+Hacking%2C+Spying+%26+Privacy+%7C+Lex+Fridman+Podcast+%23508&lang=en&timestamp=1798760061&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=9581">
-          <img src="https://ytcards.demolab.com/?id=NljjYWP_4g0&title=AI+Breaking+Cryptography%2C+Encryption%2C+Security%2C+Hacking%2C+Spying+%26+Privacy+%7C+Lex+Fridman+Podcast+%23508&lang=en&timestamp=1798760061&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=9581" alt="AI Breaking Cryptography, Encryption, Security, Hacking, Spying & Privacy | Lex Fridman Podcast #508" title="AI Breaking Cryptography, Encryption, Security, Hacking, Spying & Privacy | Lex Fridman Podcast #508">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=HeXoEYUPt4w&title=How+AI+Pushed+Adam+Grant+Back+to+Handwritten+Exams&lang=en&timestamp=1798808865&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=559">
+          <img src="https://ytcards.demolab.com/?id=HeXoEYUPt4w&title=How+AI+Pushed+Adam+Grant+Back+to+Handwritten+Exams&lang=en&timestamp=1798808865&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=559" alt="How AI Pushed Adam Grant Back to Handwritten Exams" title="How AI Pushed Adam Grant Back to Handwritten Exams">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=HmZEEQolseM" target="_blank">
+      <a href="https://www.youtube.com/watch?v=cAcDNfKZfXQ" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=HmZEEQolseM&title=The+Lil+Baby+AI+Allegations&lang=en&timestamp=1798756461&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=818">
-          <img src="https://ytcards.demolab.com/?id=HmZEEQolseM&title=The+Lil+Baby+AI+Allegations&lang=en&timestamp=1798756461&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=818" alt="The Lil Baby AI Allegations" title="The Lil Baby AI Allegations">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=cAcDNfKZfXQ&title=Elon+Musk%27s+Weirdest+AI+Move+Yet+Is+Starting+to+Look+300+IQ&lang=en&timestamp=1798816065&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=1252">
+          <img src="https://ytcards.demolab.com/?id=cAcDNfKZfXQ&title=Elon+Musk%27s+Weirdest+AI+Move+Yet+Is+Starting+to+Look+300+IQ&lang=en&timestamp=1798816065&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=1252" alt="Elon Musk's Weirdest AI Move Yet Is Starting to Look 300 IQ" title="Elon Musk's Weirdest AI Move Yet Is Starting to Look 300 IQ">
         </picture>
       </a>
     </td>
